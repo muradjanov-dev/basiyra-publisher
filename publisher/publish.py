@@ -41,6 +41,21 @@ def notify(text):
             print("Telegram xabari yuborilmadi:", e)
 
 
+def clean_token(raw):
+    t = (raw or "").strip().strip('"').strip("'").strip()
+    if t.lower().startswith("bearer "):
+        t = t[7:].strip()
+    return "".join(t.split())  # ichidagi bo'sh joy va qator ko'chishlarini olib tashlaydi
+
+
+def describe_token(t):
+    """Tokenni oshkor qilmasdan tashxis: uzunligi va formati."""
+    ok_prefix = t.startswith("EAA")
+    return (f"uzunligi {len(t)} belgi, 'EAA' bilan boshlanadi: {'ha' if ok_prefix else 'YO‘Q'}"
+            + ("" if ok_prefix and len(t) > 100 else
+               " — bu Meta tokeniga o'xshamaydi, qayta nusxalab qo'ying"))
+
+
 def check_account(name, acc, token):
     info = http("GET", f"{GRAPH}/{acc['ig_user_id']}",
                 {"fields": "username", "access_token": token})
@@ -100,7 +115,7 @@ def main():
     for name, acc in accounts.items():
         if a.account and a.account != name:
             continue
-        token = os.environ.get(acc["token_secret"])
+        token = clean_token(os.environ.get(acc["token_secret"]))
         if not token:
             notify(f"[{name}] {acc['token_secret']} secret topilmadi — o'tkazib yuborildi.")
             failed = True
@@ -127,7 +142,8 @@ def main():
             notify(f"[{name}] Joylandi: {d.name}\n{link}\nNavbatda qoldi: {left}")
         except Exception as e:
             failed = True
-            notify(f"[{name}] XATO: {e}")
+            hint = f"\nToken: {describe_token(token)}" if "access token" in str(e).lower() else ""
+            notify(f"[{name}] XATO: {e}{hint}")
     sys.exit(1 if failed else 0)
 
 
