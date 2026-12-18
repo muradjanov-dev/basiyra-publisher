@@ -1,0 +1,135 @@
+"""Navbatdagi Reels videoni Instagram'ga joylaydi (Meta Graph API, resumable upload).
+
+Har bir akkauntning navbati: queue/<akkaunt>/<NNN-nom>/video.mp4 + post.json
+post.json: {"caption": "...", "not_before": "2026-12-20T09:00:00+05:00" (ixtiyoriy)}
+Chiqqan post done/<akkaunt>/<papka>/ ga ko'chadi (video o'chiriladi, natija saqlanadi).
+
+Ishlatish:
+  python publisher/publish.py            # har akkauntdan 1 tadan post
+  python publisher/publish.py --check    # faqat tokenni tekshiradi
+  python publisher/publish.py --account basiyra_mind
+"""
+import argparse, datetime as dt, json, os, shutil, sys, time
+from pathlib import Path
+import urllib.request, urllib.parse, urllib.error
+
+ROOT = Path(__file__).resolve().parent.parent
+API = os.environ.get("GRAPH_API_VERSION", "v25.0")
+GRAPH = f"https://graph.facebook.com/{API}"
+
+
+def http(method, url, params=None, data=None, headers=None, timeout=120):
+    if params:
+        url += ("&" if "?" in url else "?") + urllib.parse.urlencode(params)
+    req = urllib.request.Request(url, data=data, method=method, headers=headers or {})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return json.loads(r.read().decode() or "{}")
+    except urllib.error.HTTPError as e:
+        body = e.read().decode(errors="replace")
+        raise RuntimeError(f"{method} {url.split('?')[0]} -> {e.code}: {body}") from None
+
+
+def notify(text):
+    tok, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    print(text)
+    if tok and chat:
+        try:
+            http("POST", f"https://api.telegram.org/bot{tok}/sendMessage",
+                 data=urllib.parse.urlencode({"chat_id": chat, "text": text}).encode())
+        except Exception as e:  # xabar ketmasa ham post to'xtamasin
+            print("Telegram xabari yuborilmadi:", e)
+
+
+def check_account(name, acc, token):
+    info = http("GET", f"{GRAPH}/{acc['ig_user_id']}",
+                {"fields": "username", "access_token": token})
+    if info.get("username", "").lower() != acc["username"].lower():
+        raise RuntimeError(f"[{name}] XAVF: token '{info.get('username')}' akkauntiga tegishli, "
+                           f"kutilgan '{acc['username']}'. Post to'xtatildi.")
+    return info
+
+
+def next_item(name):
+    qdir = ROOT / "queue" / name
+    now = dt.datetime.now(dt.timezone.utc)
+    for d in sorted(p for p in qdir.iterdir() if p.is_dir()) if qdir.exists() else []:
+        meta_f, video = d / "post.json", d / "video.mp4"
+        if not (meta_f.exists() and video.exists()):
+            continue
+        meta = json.loads(meta_f.read_text(encoding="utf-8"))
+        nb = meta.get("not_before")
+        if nb and dt.datetime.fromisoformat(nb) > now:
+            continue
+        return d, meta, video
+    return None
+
+
+def publish_reel(acc, token, video, caption):
+    size = video.stat().st_size
+    c = http("POST", f"{GRAPH}/{acc['ig_user_id']}/media", {
+        "media_type": "REELS", "upload_type": "resumable", "caption": caption,
+        "share_to_feed": "true", "access_token": token})
+    cid = c["id"]
+    up = c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{API}/{cid}"
+    http("POST", up, data=video.read_bytes(), timeout=600, headers={
+        "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size)})
+    for _ in range(60):  # 10 daqiqagacha kutadi
+        st = http("GET", f"{GRAPH}/{cid}", {"fields": "status_code,status", "access_token": token})
+        code = st.get("status_code")
+        if code == "FINISHED":
+            break
+        if code in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Video qayta ishlanmadi: {st}")
+        time.sleep(10)
+    else:
+        raise RuntimeError("Video 10 daqiqada tayyor bo'lmadi")
+    res = http("POST", f"{GRAPH}/{acc['ig_user_id']}/media_publish",
+               {"creation_id": cid, "access_token": token})
+    link = http("GET", f"{GRAPH}/{res['id']}", {"fields": "permalink", "access_token": token})
+    return res["id"], link.get("permalink", "")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--check", action="store_true")
+    ap.add_argument("--account")
+    a = ap.parse_args()
+    accounts = json.loads((ROOT / "config" / "accounts.json").read_text(encoding="utf-8"))
+    failed = False
+    for name, acc in accounts.items():
+        if a.account and a.account != name:
+            continue
+        token = os.environ.get(acc["token_secret"])
+        if not token:
+            notify(f"[{name}] {acc['token_secret']} secret topilmadi — o'tkazib yuborildi.")
+            failed = True
+            continue
+        try:
+            info = check_account(name, acc, token)
+            if a.check:
+                notify(f"[{name}] Token ishlayapti: @{info['username']}")
+                continue
+            item = next_item(name)
+            if not item:
+                print(f"[{name}] Navbat bo'sh.")
+                continue
+            d, meta, video = item
+            media_id, link = publish_reel(acc, token, video, meta.get("caption", ""))
+            dest = ROOT / "done" / name / d.name
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            shutil.move(str(d), str(dest))
+            (dest / "video.mp4").unlink(missing_ok=True)
+            (dest / "result.json").write_text(json.dumps({
+                "media_id": media_id, "permalink": link,
+                "published_at": dt.datetime.now(dt.timezone.utc).isoformat()}, indent=2))
+            left = len([p for p in (ROOT / "queue" / name).iterdir() if p.is_dir()])
+            notify(f"[{name}] Joylandi: {d.name}\n{link}\nNavbatda qoldi: {left}")
+        except Exception as e:
+            failed = True
+            notify(f"[{name}] XATO: {e}")
+    sys.exit(1 if failed else 0)
+
+
+if __name__ == "__main__":
+    main()
