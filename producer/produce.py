@@ -232,6 +232,8 @@ def produce(script_path, out_dir, fake=False):
     silent = work / "silent.mp4"
     asyncio.run(render(script, durs, caps, silent))
     info = mix(silent, mp3s, durs, out_dir / "video.mp4", script, work)
+    if info.get("credit"):
+        script["caption"] = script["caption"].rstrip() + f"\n\n🎵 {info['credit']}"
     post = {"caption": script["caption"], "share_to_feed": True, "source": Path(script_path).name, "sound": info}
     if dm:
         post["dm"] = {k: dm[k] for k in ("keyword", "reply", "public_reply") if k in dm}

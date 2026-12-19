@@ -1,0 +1,81 @@
+{
+ "credit": "Musiqa: Tanner Helland (CC BY 4.0)",
+ "tracks": {
+  "wonder": [
+   {
+    "file": "a-memory-away.ogg",
+    "title": "A Memory Away"
+   },
+   {
+    "file": "daybreak.ogg",
+    "title": "Daybreak"
+   },
+   {
+    "file": "deserve-to-be-loved.ogg",
+    "title": "Deserve to be Loved"
+   },
+   {
+    "file": "from-here.ogg",
+    "title": "From Here"
+   },
+   {
+    "file": "the-forest-awakes.ogg",
+    "title": "The Forest Awakes"
+   }
+  ],
+  "calm": [
+   {
+    "file": "home.ogg",
+    "title": "Home"
+   },
+   {
+    "file": "find-you.ogg",
+    "title": "Find You"
+   },
+   {
+    "file": "hidden-tears.ogg",
+    "title": "Hidden Tears"
+   },
+   {
+    "file": "fate.ogg",
+    "title": "Fate"
+   }
+  ],
+  "mystery": [
+   {
+    "file": "ominosity.ogg",
+    "title": "Ominosity"
+   },
+   {
+    "file": "the-haunting.ogg",
+    "title": "The Haunting"
+   },
+   {
+    "file": "nevermore.ogg",
+    "title": "Nevermore"
+   },
+   {
+    "file": "deeper.ogg",
+    "title": "Deeper"
+   }
+  ],
+  "epic": [
+   {
+    "file": "destiny.ogg",
+    "title": "Destiny"
+   },
+   {
+    "file": "faith.ogg",
+    "title": "Faith"
+   },
+   {
+    "file": "king-of-the-desert.ogg",
+    "title": "King of the Desert"
+   },
+   {
+    "file": "crossroads.ogg",
+    "title": "Crossroads"
+   }
+  ]
+ }
+}

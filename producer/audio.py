@@ -135,7 +135,42 @@ MOODS = {
 }
 
 
+_MUSDIR = _P(__file__).resolve().parent / "music"
+MUSIC = _json.loads((_MUSDIR / "index.json").read_text()) if (_MUSDIR / "index.json").exists() else {}
+LAST_TRACK = {}
+
+
+def real_music(mood, dur, rng):
+    """haqiqiy ijro etilgan trekdan tasodifiy joydan bo'lak (CC BY 4.0)"""
+    import subprocess
+    tracks = (MUSIC.get("tracks") or {}).get(mood)
+    if not tracks:
+        return None
+    t = tracks[int(rng.integers(len(tracks)))]
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(_MUSDIR / t["file"]), "-ac", "1", "-ar", str(SR),
+                          "-f", "s16le", "-"], capture_output=True, check=True).stdout
+    x = np.frombuffer(raw, np.int16).astype(np.float32) / 32768
+    n = int(SR * dur)
+    if len(x) < n + SR:
+        x = np.tile(x, int(np.ceil((n + SR) / max(1, len(x)))) + 1)
+    lo = int(SR * min(6, max(0, len(x) / SR - dur - 1)))          # kirishni o'tkazib yuboramiz
+    hi = max(lo + 1, len(x) - n - SR)
+    st = int(rng.integers(lo, hi)); y = x[st:st + n].copy()
+    rms = np.sqrt((y ** 2).mean()) + 1e-6; y *= 0.12 / rms        # bir xil balandlik
+    fi, fo = int(SR * 1.5), int(SR * 2.5)
+    y[:fi] *= np.linspace(0, 1, fi); y[-fo:] *= np.linspace(1, 0, fo)
+    LAST_TRACK.update(title=t["title"], credit=MUSIC.get("credit"))
+    return np.clip(y, -1, 1)
+
+
 def music(mood, dur, rng):
+    y = real_music(mood, dur, rng)
+    if y is not None:
+        return y
+    return synth_music(mood, dur, rng)
+
+
+def synth_music(mood, dur, rng):
     chords, bpm, arp, pulse = MOODS[mood]
     n = int(SR * (dur + 1)); t = np.arange(n) / SR; out = np.zeros(n)
     bar = 4 * 60 / bpm
@@ -263,6 +298,10 @@ def build(script, starts, durs, out_music, out_sfx):
             sfx[s:e] += x[: e - s] * vol
     write_wav(out_sfx, sfx[: int(SR * total)])
     has_music = mood is not None
+    LAST_TRACK.clear()
     if has_music:
         write_wav(out_music, music(mood, total, rng))
-    return {"music": mood or "none", "sfx": prof, "events": len(ev)}, has_music
+    info = {"music": mood or "none", "sfx": prof, "events": len(ev)}
+    if LAST_TRACK:
+        info.update(track=LAST_TRACK["title"], credit=LAST_TRACK["credit"])
+    return info, has_music

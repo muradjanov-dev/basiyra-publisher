@@ -82,7 +82,7 @@ def make(script, cfg, out):
     work = Path(tempfile.mkdtemp()); silent = work / "s.mp4"
     asyncio.run(render(script, cfg, silent))
     rng = audio.np.random.default_rng(random.randint(0, 10**6))
-    mus = audio.music(random.choice(["wonder", "epic", "mystery"]), DUR, rng) * .55
+    mus = audio.music(random.choice(["wonder", "epic", "mystery"]), DUR, rng) * 1.6
     fx = audio.np.zeros(int(audio.SR * DUR))
     for t0, cat, v in [(.25, "whoosh", .6), (1.2, "sparkle", .5)]:
         x, sync = audio.sample(cat, rng); s = max(0, int((t0 - sync) * audio.SR)); e = min(len(fx), s + len(x)); fx[s:e] += x[: e - s] * v
