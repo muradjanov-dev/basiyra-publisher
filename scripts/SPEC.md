@@ -10,7 +10,7 @@ Har bir fayl — bitta Reels. Fayl nomi: `NNN-qisqa-nom.json` (NNN — oldingi e
  "theme": "night | day | dusk | space | sea | ocean | desert | forest | lab | parchment | desk",
  "cover": {"text": ["1-QATOR", "ASOSIY ZARBA (sariq)", "3-QATOR"], "icons": ["🌍", "📐"], "highlight": 1},
  "scenes": [ ... 5–7 ta sahna ... ],
- "caption": "Instagram matni: ilgak + 1–2 qator mazmun + 👇 izoh CTA + 5–7 heshteg"
+ "caption": "1-qator: izlanadigan kalit so'zlar bilan ilgak (ism/mavzu: «Xorazmiy kim edi», «Rumiy hikmati») + 1–2 qator mazmun + 👇 izoh CTA + 3–5 aniq heshteg"
 }
 ```
 
@@ -30,7 +30,10 @@ Har sahnada ixtiyoriy `theme` (fonni almashtirish).
 ## Qoidalar
 - Til: o'zbek lotin. Tutuq belgisi: ‘ (o‘, g‘), ʼ emas.
 - `say` ichida raqamlar SO'Z bilan yoziladi (ovoz to'g'ri o'qishi uchun); ekrandagi maydonlarda raqam.
-- Uzunlik: 70–150 so'z (≈ 35–60 soniya); mavzu talab qilsa 60 soniyadan ham uzun bo'lishi mumkin (Reels 90 soniyagacha). Sahnalar soni 5–9.
+- Uzunlik: odatda 60–95 so'z (≈ 30–45 soniya) — natijalar ko'rsatdiki, tomoshabinlar o'rtacha 6–11 soniya ko'ryapti, qisqa video oxirigacha ko'riladi. Faqat mavzu chindan talab qilsa 120 so'zgacha. Sahnalar soni 5–8.
+- Birinchi jumla (birinchi 2 soniya) — eng kuchli da'vo yoki savol, kirish so'zlarisiz («Bilasizmi…», «Bugun…» bilan boshlamang). Har sahna yangi ma'lumot yoki burilish bersin, takror yo'q.
+- Ulashish/saqlash chaqiruvi caption'ga avtomatik qo'shiladi — o'zingiz yozmang. Mavzu «do'stimga yuborsam» deydigan bo'lsin: hayratlanarli fakt, foydali bilim, o'zini tanish.
+- Mavzu tanlashda `state/analytics.md` dagi seriyalar reytingiga qarang: kuchli seriyalardan ko'proq, zaiflaridan kamroq (lekin butunlay to'xtatmang).
 - Muqova: 3 qator, har biri ≤ 18 belgi, birinchi soniyada ko'zni tortadigan kutilmagan da'vo.
 - Faktlar faqat ishonchli, tekshirilgan; shubhali raqamni ishlatmang yoki "taxminan" deng.
 - Mavzular Keto, savdo yoki biznes reklama bilan bog'liq bo'lmasin. Maqsad — tafakkurni ochish.
@@ -47,7 +50,7 @@ Har kuni soat 20:00 dagi post (STORY_HOUR=20, Toshkent) — hikoyaning navbatdag
 
 Qo'shimcha maydonlar: `"story": "<slug>"`, `"episode": N`, `"series": "Hikoya · <Hikoya nomi>"`, `"cover": {..., "episode": "N-QISM"}`. `title` butun hikoya uchun bir xil.
 
-Qism tuzilishi (5–6 sahna, 60–90 so'z):
+Qism tuzilishi (5–6 sahna, 60–85 so'z):
 1. `recap` (2-qismdan boshlab) — `text`: oldingi qismning intrigasi 1 jumlada; `say` "Oldingi qismda: ..." bilan boshlanadi. 1-qism `hook` bilan boshlanadi.
 2. Oldingi qism savoliga JAVOB (birinchi 1–2 sahnada).
 3. Hikoyani rivojlantirish.
