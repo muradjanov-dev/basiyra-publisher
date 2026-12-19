@@ -17,7 +17,8 @@
    {
     "file": "from-here.ogg",
     "title": "From Here",
-    "keep": true
+    "keep": true,
+    "weight": 2
    },
    {
     "file": "the-forest-awakes.ogg",
@@ -32,7 +33,8 @@
    {
     "file": "find-you.ogg",
     "title": "Find You",
-    "keep": true
+    "keep": true,
+    "weight": 2
    },
    {
     "file": "hidden-tears.ogg",
@@ -56,7 +58,8 @@
    {
     "file": "nevermore.ogg",
     "title": "Nevermore",
-    "keep": true
+    "keep": true,
+    "weight": 4
    },
    {
     "file": "deeper.ogg",

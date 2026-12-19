@@ -145,13 +145,16 @@ def real_music(mood, dur, rng):
     import subprocess
     el = (MUSIC.get("eleven") or {})
     pool = el.get(mood) or [x for v in el.values() for x in v]
+    if mood in ("mystery", "hikoya") or rng.random() < .25:   # "Nevermore" — tomoshabinni ushlab turadigan ritm, boshqa kayfiyatlarda ham ba'zan
+        pool = pool + [t for t in (MUSIC.get("tracks") or {}).get("mystery", []) if t.get("title") == "Nevermore"]
     if pool:   # jonli ElevenLabs musiqasi ustuvor; eski sekin treklardan faqat tanlab olinganlari
         tracks = pool + [t for t in (MUSIC.get("tracks") or {}).get(mood, []) if t.get("keep")]
     else:
         tracks = (MUSIC.get("tracks") or {}).get(mood)
     if not tracks:
         return None
-    t = tracks[int(rng.integers(len(tracks)))]
+    w = np.array([float(x.get("weight", 1)) for x in tracks]); w /= w.sum()   # yoqqan ritmik treklar ko'proq
+    t = tracks[int(rng.choice(len(tracks), p=w))]
     raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(_MUSDIR / t["file"]), "-ac", "1", "-ar", str(SR),
                           "-f", "s16le", "-"], capture_output=True, check=True).stdout
     x = np.frombuffer(raw, np.int16).astype(np.float32) / 32768
