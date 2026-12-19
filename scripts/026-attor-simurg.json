@@ -80,7 +80,7 @@
  "dm": {
   "keyword": "QUSH",
   "reply": "Alisher Navoiy umrining oxirida, 1499-yilda Attorning «Mantiq ut-tayr»iga ehtirom bilan javob tariqasida «Lison ut-tayr» («Qushlar tili») dostonini yozgan va uni «Foniy» taxallusi bilan bitgan 🐦\n\n— Basiyra mind 🌙 Obuna bo‘lib turing, har kuni yangi sir.",
-  "public_reply": "DM’ga yubordim 📩",
+  "public_reply": "DM’ga yubordik 📩",
   "cta": {
    "type": "cta",
    "icons": [
@@ -88,11 +88,11 @@
     "🐦"
    ],
    "text": "Navoiy bu dostonga\nqanday javob\nqaytargan?",
-   "say": "Alisher Navoiy bu dostonga qanday javob qaytarganini bilasizmi? Bilmoqchi bo‘lsangiz, izohga “QUSH” deb yozing — shaxsiy xabaringizga yuboraman.",
+   "say": "Alisher Navoiy bu dostonga qanday javob qaytarganini bilasizmi? Bilmoqchi bo‘lsangiz, izohga “QUSH” deb yozing — shaxsiy xabaringizga yuboramiz.",
    "kw": [
     "qush"
    ]
   },
-  "caption_cta": "👇 Izohga «QUSH» deb yozing — bonus sirni DM’ga yuboraman 📩"
+  "caption_cta": "👇 Izohga «QUSH» deb yozing — bonus sirni DM’ga yuboramiz 📩"
  }
 }

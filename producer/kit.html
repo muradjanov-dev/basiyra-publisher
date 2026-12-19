@@ -248,7 +248,7 @@ function kdraw(t){let si=0;while(si<D.length-1&&t>=T0[si+1])si++;const ut=t-T0[s
 function dmBadge(ut,y,kin){if(!S.dm_on||!S.dm)return;const a=cl((ut-.6)/.3);if(a<=0)return;const kw=String(S.dm.keyword),p=1+.05*Math.sin(ut*6);
  c.save();c.globalAlpha=a;c.translate(W/2,y);c.scale(p*(0.6+0.4*back(a)),p*(0.6+0.4*back(a)));c.font='140px Anton';const w=Math.max(380,c.measureText(kw).width+140);
  c.shadowColor='rgba(0,0,0,.4)';c.shadowBlur=20;c.shadowOffsetY=10;c.fillStyle=kin?'#a3161f':'#c8372d';rr(-w/2,-110,w,190,26);c.fill();c.shadowColor='transparent';
- c.fillStyle='#fff';c.textAlign='center';c.fillText(kw,0,38);c.font='700 40px "Fira Sans"';c.fillStyle=kin?'#141110':'#fff';c.fillText('📩 izohga yozing — DM’ga yuboraman',0,150);c.restore()}
+ c.fillStyle='#fff';c.textAlign='center';c.fillText(kw,0,38);c.font='700 40px "Fira Sans"';c.fillStyle=kin?'#141110':'#fff';c.fillText('📩 izohga yozing — DM’ga yuboramiz',0,150);c.restore()}
 /* ---------- frame ---------- */
 const COVER=1.0,CX=.35,COV=mk(W,H);let covReady=false;
 function draw(t){const K=S.style==='kinetic';if(S.cover&&t<COVER){K?kcover():cover(t);return}

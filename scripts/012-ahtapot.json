@@ -80,7 +80,7 @@
  "dm": {
   "keyword": "SIR",
   "reply": "Ahtapot terisining rangini va hatto naqshini bir zumda o‘zgartira oladi — toshga, qumga, suv o‘tiga o‘xshab qoladi. Terisidagi minglab mayda rang qopchalari (xromatoforlar) buni nerv signallari bilan boshqaradi 🐙\n\n— Basiyra mind 🌙 Obuna bo‘lib turing, har kuni yangi sir.",
-  "public_reply": "DM’ga yubordim 📩",
+  "public_reply": "DM’ga yubordik 📩",
   "cta": {
    "type": "cta",
    "icons": [
@@ -88,11 +88,11 @@
     "🐙"
    ],
    "text": "Ahtapotning\neng ajoyib\nqobiliyati?",
-   "say": "Ahtapotning yana bir ajoyib qobiliyati bor. U haqida kam odam biladi. Bilmoqchi bo‘lsangiz, izohga “SIR” deb yozing — shaxsiy xabaringizga yuboraman.",
+   "say": "Ahtapotning yana bir ajoyib qobiliyati bor. U haqida kam odam biladi. Bilmoqchi bo‘lsangiz, izohga “SIR” deb yozing — shaxsiy xabaringizga yuboramiz.",
    "kw": [
     "sir"
    ]
   },
-  "caption_cta": "👇 Izohga «SIR» deb yozing — bonus sirni DM’ga yuboraman 📩"
+  "caption_cta": "👇 Izohga «SIR» deb yozing — bonus sirni DM’ga yuboramiz 📩"
  }
 }

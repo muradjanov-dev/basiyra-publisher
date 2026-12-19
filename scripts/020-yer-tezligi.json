@@ -80,7 +80,7 @@
  "dm": {
   "keyword": "SIR",
   "reply": "Yo‘q! Oyning tortishi tufayli Yerning aylanishi juda sekin-asta sekinlashyapti. Olimlarning hisobicha, dinozavrlar davri oxirida bir kun taxminan 23,5 soat bo‘lgan 🦖\n\n— Basiyra mind 🌙 Obuna bo‘lib turing, har kuni yangi sir.",
-  "public_reply": "DM’ga yubordim 📩",
+  "public_reply": "DM’ga yubordik 📩",
   "cta": {
    "type": "cta",
    "icons": [
@@ -88,11 +88,11 @@
     "🌍"
    ],
    "text": "Bir kun doim\n24 soat\nbo‘lganmi?",
-   "say": "Bir kun doim yigirma to‘rt soat bo‘lganmi? Javob sizni hayron qoldiradi. Bilmoqchi bo‘lsangiz, izohga “SIR” deb yozing — shaxsiy xabaringizga yuboraman.",
+   "say": "Bir kun doim yigirma to‘rt soat bo‘lganmi? Javob sizni hayron qoldiradi. Bilmoqchi bo‘lsangiz, izohga “SIR” deb yozing — shaxsiy xabaringizga yuboramiz.",
    "kw": [
     "sir"
    ]
   },
-  "caption_cta": "👇 Izohga «SIR» deb yozing — bonus sirni DM’ga yuboraman 📩"
+  "caption_cta": "👇 Izohga «SIR» deb yozing — bonus sirni DM’ga yuboramiz 📩"
  }
 }

@@ -79,7 +79,7 @@
  "dm": {
   "keyword": "NEY",
   "reply": "«Masnaviy» olti daftardan iborat va 25 mingdan ortiq baytni o‘z ichiga oladi. Rumiy uni hayotining so‘nggi yillarigacha shogirdi Husomiddin Chalabiyga aytib yozdirib borgan 📖\n\n— Basiyra mind 🌙 Obuna bo‘lib turing, har kuni yangi sir.",
-  "public_reply": "DM’ga yubordim 📩",
+  "public_reply": "DM’ga yubordik 📩",
   "cta": {
    "type": "cta",
    "icons": [
@@ -87,11 +87,11 @@
     "🎋"
    ],
    "text": "«Masnaviy» qanchalik\nkatta kitob?",
-   "say": "“Masnaviy” qanchalik katta asar ekanini bilasizmi? Bilmoqchi bo‘lsangiz, izohga “NEY” deb yozing — shaxsiy xabaringizga yuboraman.",
+   "say": "“Masnaviy” qanchalik katta asar ekanini bilasizmi? Bilmoqchi bo‘lsangiz, izohga “NEY” deb yozing — shaxsiy xabaringizga yuboramiz.",
    "kw": [
     "ney"
    ]
   },
-  "caption_cta": "👇 Izohga «NEY» deb yozing — bonus sirni DM’ga yuboraman 📩"
+  "caption_cta": "👇 Izohga «NEY» deb yozing — bonus sirni DM’ga yuboramiz 📩"
  }
 }

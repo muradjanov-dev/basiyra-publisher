@@ -21,6 +21,20 @@ from publish import GRAPH, clean_token  # noqa: E402
 STATE = ROOT / "state" / "dm_sent.json"
 MAX_PER_RUN = int(os.environ.get("DM_MAX_PER_RUN", "120"))
 
+# Izoh tagidagi ochiq javoblar — har safar boshqacha (bir xil matn spamga o'xshamasligi uchun)
+PUBLIC_REPLIES = [
+    "DM’ga yubordik 📩", "Yubordik, DM’ni tekshiring ✨", "Sirni shaxsiy xabarga yubordik 🤫📩",
+    "Yetib bordi, DM’ga qarang 👀", "Yubordik! Agar ko‘rinmasa, «So‘rovlar» bo‘limini oching 📬",
+    "Shaxsiy xabaringizni tekshiring 💌", "Tayyor — DM’da kutib turibdi 📩", "Yubordik, yoqsa do‘stlaringizga ham ulashing 🙌",
+    "DM’da 😉", "Sizga ham yubordik ✅", "Javob DM’ingizda 📨", "Yubordik! Qiziqib qolganingiz uchun rahmat 🌙",
+]
+# DM boshidagi salomlashuv — ham har xil
+DM_GREETINGS = [
+    "Assalomu alaykum! 👋 Va’da qilganimizdek, mana o‘sha sir:", "Salom! 😊 Qiziqqaningiz uchun rahmat. Mana bonus:",
+    "Assalomu alaykum! 🌙 Videoda aytilmagan sir:", "Salom! ✨ So‘ragan narsangizni yubordik:",
+    "Assalomu alaykum! 🤫 Faqat izoh yozganlar uchun:", "Salom! 📩 Mana siz kutgan javob:",
+]
+
 
 def req(method, url, params=None, body=None):
     if params:
@@ -136,12 +150,15 @@ def main():
                 if sent >= MAX_PER_RUN:
                     break
                 try:
-                    send_private(acc, token, cm["id"], dm["reply"])
+                    import random
+                    greet = random.choice(dm.get("greetings") or DM_GREETINGS)
+                    send_private(acc, token, cm["id"], f"{greet}\n\n{dm['reply']}")
                     done_ids.add(cm["id"]); sent += 1
                     print(f"[{name}] {d.name}: @{who} ga DM yuborildi")
-                    if dm.get("public_reply"):
+                    pr = dm.get("public_replies") or PUBLIC_REPLIES
+                    if pr:
                         try:
-                            req("POST", f"{GRAPH}/{cm['id']}/replies", {"message": dm["public_reply"], "access_token": token})
+                            req("POST", f"{GRAPH}/{cm['id']}/replies", {"message": random.choice(pr), "access_token": token})
                         except RuntimeError as e:
                             print(f"   ochiq javob yozilmadi: {e}")
                 except RuntimeError as e:
