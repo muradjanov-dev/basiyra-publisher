@@ -300,7 +300,9 @@ let FR, FRg, MC, MCg;
 function resetCtx(g) { if (g.reset) g.reset(); g.__gp = g.__sp = g.__gf = g.__gff = null; }
 function render(t) {
   t = clamp(t, 0, DUR - 1e-4); TX = []; GP = [];
-  const c = cam(t); c.r = c.r || 0; const M = camMatrix(c), vr = viewRect(c);
+  const c = cam(t); c.r = c.r || 0;
+  { const hh = H / 2 / c.z, hw = W / 2 / c.z; c.y = hh * 2 >= WH ? WH / 2 : clamp(c.y, hh, WH - hh); c.x = hw * 2 >= WW ? WW / 2 : clamp(c.x, hw, WW - hw); }
+  const M = camMatrix(c), vr = viewRect(c);
   resetCtx(FRg); MCg.setTransform(1, 0, 0, 1, 0, 0); MCg.clearRect(0, 0, W, H);
   MK = { g: MCg, pre: new DOMMatrix(), col: '#fff' }; DIM = .55;
   setZoom(c.z); FRg.setTransform(M);
