@@ -196,3 +196,25 @@ def samples(out_dir, n=3):
 
 if __name__ == "__main__" and "--samples" in sys.argv:
     samples(sys.argv[sys.argv.index("--samples") + 1])
+
+
+def samples_ids(out_dir, spec):
+    """spec: 'voice_id:name,...' — o'z kutubxonangizdagi yoki ulashilgan ovozlar (owner bo'lsa 'owner/voice_id:name')"""
+    out = Path(out_dir); out.mkdir(parents=True, exist_ok=True)
+    text = "Assalomu alaykum! Bugun sizga ming yil oldin yashagan bir olimning hayratlanarli siri haqida hikoya qilib beraman."
+    for item in spec.split(","):
+        vid, name = item.split(":", 1)
+        if "/" in vid:
+            owner, vid0 = vid.split("/")
+            try:
+                vid = add_shared(owner, vid0, f"Basiyra - {name}")["voice_id"]
+            except Exception as e:  # noqa: BLE001
+                print("qo'shilmadi", name, str(e)[:120]); vid = vid0
+        try:
+            tts(text, vid, out / f"{name}.mp3"); print("namuna:", name, vid)
+        except Exception as e:  # noqa: BLE001
+            print("namuna xatosi:", name, str(e)[:150])
+
+
+if __name__ == "__main__" and "--ids" in sys.argv:
+    samples_ids(sys.argv[sys.argv.index("--ids") + 1], sys.argv[sys.argv.index("--ids") + 2])

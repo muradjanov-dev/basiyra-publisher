@@ -17,7 +17,8 @@ jobs:
         run: python3 producer/eleven.py --check
       - name: Make samples
         env: { ELEVENLABS_API_KEY: "${{ secrets.ELEVENLABS_API_KEY }}" }
-        run: python3 producer/eleven.py --samples samples
+        run: |
+          if [ -s .voices-ids ]; then python3 producer/eleven.py --ids samples "$(cat .voices-ids)"; else python3 producer/eleven.py --samples samples; fi
       - name: Upload to release voice-samples
         env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
         run: |
