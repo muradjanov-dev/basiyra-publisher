@@ -1,0 +1,23 @@
+{
+  "caption": "Qoningizdagi temir milliardlab yil oldin bir yulduzning ichida paydo bo‘lgan. ⭐\n\nKislorod, uglerod, kalsiy, temir — tanangizdagi ko‘p atomlar yulduzlar pechida yasalgan.\n\n👇 Izohga \"SIR\" deb yozing — bonus sirni DM’ga yuboramiz 📩\n\n#tafakkur #koinot #ilm #fan #yulduzlar",
+  "share_to_feed": true,
+  "source": "007-yulduz-changi.json",
+  "sound": {
+    "music": "wonder",
+    "sfx": "medium",
+    "events": 16,
+    "track": "dutar-groove",
+    "credit": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "female",
+    "voice": "132QLQIkg1RJGmpicuhR"
+  },
+  "look": "gilded",
+  "dm": {
+    "keyword": "SIR",
+    "reply": "Olimlarning hisobicha, oltin va platina kabi og‘ir elementlarning katta qismi oddiy yulduzlarda emas, ikki neytron yulduz to‘qnashganda paydo bo‘ladi. 2017-yilda olimlar shunday to‘qnashuvni gravitatsion to‘lqinlar orqali birinchi marta kuzatishgan ✨\n\n— Basiyra mind 🌙 Obuna bo‘lib turing, har kuni yangi sir.",
+    "public_reply": "DM’ga yubordik 📩"
+  }
+}
