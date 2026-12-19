@@ -1,0 +1,15 @@
+{
+  "caption": "Do‘stingga “salom” deb yozding — u bir soniyadan kam vaqtda yetib bordi. Qanday qilib? 🌐\n\nXabar bo‘laklarga bo‘linadi, manzil oladi va okean tubidagi kabellar orqali yorug‘lik bo‘lib uchadi.\n\n👇 Izohga «SIR» deb yozing — bonus sirni DM’ga yuboramiz 📩\n\n#internet #soddatilda #ilm #fan #bilim #oʻzbekiston",
+  "share_to_feed": true,
+  "source": "003-internet.json",
+  "sound": {
+    "music": "none",
+    "sfx": "rich",
+    "events": 30
+  },
+  "dm": {
+    "keyword": "SIR",
+    "reply": "Birinchi internet xabari 1969-yil 29-oktabrda yuborilgan. Olimlar «LOGIN» so‘zini jo‘natmoqchi edi, lekin tizim «L» va «O» harflaridan keyin ishdan chiqdi. Shunday qilib, tarixdagi birinchi internet xabari shunchaki «LO» bo‘lib qoldi 😄\n\n— Basiyra mind 🌙 Obuna bo‘lib turing, har kuni yangi sir.",
+    "public_reply": "DM’ga yubordik 📩"
+  }
+}
