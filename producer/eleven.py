@@ -78,11 +78,12 @@ def auto_pick(gender):
     return None
 
 
-def voice_for(gender):
+def voice_for(gender, key=""):
     c = cfg().get("eleven", {})
     ids = c.get(gender) or []
     if ids:
-        return ids[0]
+        import hashlib
+        return ids[int(hashlib.md5((key or "x").encode()).hexdigest()[8:16], 16) % len(ids)]
     try:
         return auto_pick(gender)
     except Exception as e:  # noqa: BLE001

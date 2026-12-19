@@ -225,7 +225,7 @@ def narrate(script, work, fake):
         try:
             need = sum(len(x) for x in says) + 20
             ok, left, today_left = eleven.allowed(need, priority=bool(script.get("story")))
-            vid = eleven.voice_for(gender) if ok else None
+            vid = eleven.voice_for(gender, script.get("story") or script.get("id") or "") if ok else None
             print(f"ElevenLabs: qoldi {left}, bugungi limit {today_left}, kerak {need}, ovoz {gender} {vid}")
             if vid:
                 out = []

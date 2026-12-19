@@ -3,13 +3,25 @@
     "only_story": false,
     "model": "eleven_v3",
     "language_code": "uz",
-    "male": [],
-    "female": [],
+    "male": [
+      "9TwIsobDB8LwfbmaVTlt",
+      "RaNVfTYq3HYeFPLng6XN"
+    ],
+    "female": [
+      "dQR1p9Ft6NUixxE7xn1l",
+      "132QLQIkg1RJGmpicuhR"
+    ],
     "settings": {
       "stability": 0.5,
       "similarity_boost": 0.8,
       "style": 0.2,
       "use_speaker_boost": true
+    },
+    "names": {
+      "9TwIsobDB8LwfbmaVTlt": "Farruh",
+      "RaNVfTYq3HYeFPLng6XN": "Mirzaev",
+      "dQR1p9Ft6NUixxE7xn1l": "Dilzoda",
+      "132QLQIkg1RJGmpicuhR": "Nodira"
     }
   },
   "edge": {
