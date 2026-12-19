@@ -236,6 +236,8 @@ def produce(script_path, out_dir, fake=False):
     info = mix(silent, mp3s, durs, out_dir / "video.mp4", script, work)
     if info.get("credit"):
         script["caption"] = script["caption"].rstrip() + f"\n\n🎵 {info['credit']}"
+    for a, b in (("«", '"'), ("»", '"'), ("“", '"'), ("”", '"')):   # Instagram yuklashda muammo bermasligi uchun
+        script["caption"] = script["caption"].replace(a, b)
     post = {"caption": script["caption"], "share_to_feed": True, "source": Path(script_path).name, "sound": info}
     if dm:
         post["dm"] = {k: dm[k] for k in ("keyword", "reply", "public_reply") if k in dm}
