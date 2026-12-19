@@ -22,6 +22,12 @@
       "RaNVfTYq3HYeFPLng6XN": "Mirzaev",
       "dQR1p9Ft6NUixxE7xn1l": "Dilzoda",
       "132QLQIkg1RJGmpicuhR": "Nodira"
+    },
+    "weights": {
+      "9TwIsobDB8LwfbmaVTlt": 3,
+      "RaNVfTYq3HYeFPLng6XN": 3,
+      "dQR1p9Ft6NUixxE7xn1l": 1,
+      "132QLQIkg1RJGmpicuhR": 3
     }
   },
   "edge": {

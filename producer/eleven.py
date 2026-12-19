@@ -83,7 +83,13 @@ def voice_for(gender, key=""):
     ids = c.get(gender) or []
     if ids:
         import hashlib
-        return ids[int(hashlib.md5((key or "x").encode()).hexdigest()[8:16], 16) % len(ids)]
+        ws = [max(0, (c.get("weights") or {}).get(i, 1)) for i in ids]
+        h = int(hashlib.md5((key or "x").encode()).hexdigest()[8:16], 16) % max(1, sum(ws))
+        for i, w in zip(ids, ws):
+            if h < w:
+                return i
+            h -= w
+        return ids[0]
     try:
         return auto_pick(gender)
     except Exception as e:  # noqa: BLE001
