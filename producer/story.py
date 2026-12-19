@@ -70,7 +70,8 @@ async def render(script, cfg, out):
         await pg.goto(KIT.as_uri()); await pg.wait_for_function("window.READY===true", timeout=60000)
         await pg.evaluate("([s,c])=>window.storySetup(s,c)", [script, cfg])
         ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "mjpeg",
-                               "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", str(out)],
+                               "-i", "-", "-vf", "scale=in_range=pc:out_range=tv,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast",
+                               "-crf", "20", "-profile:v", "high", "-level", "4.1", "-color_range", "tv", str(out)],
                               stdin=subprocess.PIPE)
         for f in range(int(DUR * FPS)):
             d = await pg.evaluate(f"window.storyFrame({f / FPS})")

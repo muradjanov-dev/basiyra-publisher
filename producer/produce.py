@@ -142,8 +142,10 @@ async def render(script, durs, caps, out_mp4):
         await pg.evaluate("([s,d,c])=>window.setup(s,d,c)", [script, durs, caps])
         n = int(sum(durs) * FPS)
         ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(FPS),
-                               "-c:v", "mjpeg", "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
-                               "-pix_fmt", "yuv420p", str(out_mp4)], stdin=subprocess.PIPE)
+                               "-c:v", "mjpeg", "-i", "-", "-vf", "scale=in_range=pc:out_range=tv,format=yuv420p",
+                               "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-profile:v", "high", "-level", "4.1",
+                               "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
+                               str(out_mp4)], stdin=subprocess.PIPE)
         for f in range(n):
             d = await pg.evaluate(f"window.frame({f / FPS})")
             ff.stdin.write(base64.b64decode(d.split(",", 1)[1]))
