@@ -2,7 +2,7 @@
  "id": "012-ahtapot",
  "series": "Hayvonlar dunyosi",
  "title": [
-  "AHTAPOTNING",
+  "SAKKIZOYOQNING",
   "3 TA YURAGI BOR"
  ],
  "theme": "ocean",
@@ -32,7 +32,7 @@
    "value": 3,
    "unit": "yurak",
    "label": "2 tasi jabraga, 1 tasi butun tanaga qon haydaydi",
-   "say": "Ahtapotning ikkita yuragi qonni jabralarga haydaydi, uchinchisi esa butun tanaga."
+   "say": "Sakkizoyoqning ikkita yuragi qonni jabralarga haydaydi, uchinchisi esa butun tanaga."
   },
   {
    "type": "big",
@@ -41,7 +41,7 @@
     "💙"
    ],
    "text": "Qonida temir emas\nmis bor\nshuning uchun ko‘k",
-   "say": "Bizning qonimizda kislorodni temir tashiydi, shuning uchun qizil. Ahtapotda esa mis tashiydi — qoni ko‘k rangda."
+   "say": "Bizning qonimizda kislorodni temir tashiydi, shuning uchun qizil. Sakkizoyoqda esa mis tashiydi — qoni ko‘k rangda."
   },
   {
    "type": "icons",
@@ -50,7 +50,7 @@
     "🦑"
    ],
    "label": "Neyronlarning\nko‘pi qo‘llarida",
-   "say": "Yana bir sir: ahtapotning nerv hujayralarining katta qismi miyasida emas, sakkizta qo‘lida joylashgan.",
+   "say": "Yana bir sir: sakkizoyoqning nerv hujayralarining katta qismi miyasida emas, sakkizta qo‘lida joylashgan.",
    "act": {
     "type": "split",
     "icon": "🐙",
@@ -64,7 +64,7 @@
     "🔓"
    ],
    "text": "Qopqoqni ochishni\nham uddalaydi",
-   "say": "Shuning uchun ahtapot idish qopqog‘ini burab ochishni, labirintdan chiqishni o‘rgana oladi."
+   "say": "Shuning uchun sakkizoyoq idish qopqog‘ini burab ochishni, labirintdan chiqishni o‘rgana oladi."
   },
   {
    "type": "cta",
@@ -76,10 +76,10 @@
    "say": "Keyingi safar qaysi hayvon haqida gapiraylik? Izohda yozing."
   }
  ],
- "caption": "Ahtapotning 3 ta yuragi bor, qoni esa ko‘k. 🐙💙\n\nQonida kislorodni temir emas, mis tashiydi. Nerv hujayralarining katta qismi esa qo‘llarida.\n\n👇 Qaysi hayvon haqida gapiraylik? Izohda yozing.\n\n#hayvonlar #ahtapot #qiziqarli #bilasizmi #tabiat",
+ "caption": "Sakkizoyoqning 3 ta yuragi bor, qoni esa ko‘k. 🐙💙\n\nQonida kislorodni temir emas, mis tashiydi. Nerv hujayralarining katta qismi esa qo‘llarida.\n\n👇 Qaysi hayvon haqida gapiraylik? Izohda yozing.\n\n#hayvonlar #sakkizoyoq #qiziqarli #bilasizmi #tabiat",
  "dm": {
   "keyword": "SIR",
-  "reply": "Ahtapot terisining rangini va hatto naqshini bir zumda o‘zgartira oladi — toshga, qumga, suv o‘tiga o‘xshab qoladi. Terisidagi minglab mayda rang qopchalari (xromatoforlar) buni nerv signallari bilan boshqaradi 🐙\n\n— Basiyra mind 🌙 Obuna bo‘lib turing, har kuni yangi sir.",
+  "reply": "Sakkizoyoq terisining rangini va hatto naqshini bir zumda o‘zgartira oladi — toshga, qumga, suv o‘tiga o‘xshab qoladi. Terisidagi minglab mayda rang qopchalari (xromatoforlar) buni nerv signallari bilan boshqaradi 🐙\n\n— Basiyra mind 🌙 Obuna bo‘lib turing, har kuni yangi sir.",
   "public_reply": "DM’ga yubordik 📩",
   "cta": {
    "type": "cta",
@@ -87,8 +87,8 @@
     "💬",
     "🐙"
    ],
-   "text": "Ahtapotning\neng ajoyib\nqobiliyati?",
-   "say": "Ahtapotning yana bir ajoyib qobiliyati bor. U haqida kam odam biladi. Bilmoqchi bo‘lsangiz, izohga “SIR” deb yozing — shaxsiy xabaringizga yuboramiz.",
+   "text": "Sakkizoyoqning\neng ajoyib\nqobiliyati?",
+   "say": "Sakkizoyoqning yana bir ajoyib qobiliyati bor. U haqida kam odam biladi. Bilmoqchi bo‘lsangiz, izohga “SIR” deb yozing — shaxsiy xabaringizga yuboramiz.",
    "kw": [
     "sir"
    ]
