@@ -1,0 +1,44 @@
+name: Ticker (hourly publish + DM every 10 min)
+
+# GitHub "schedule" ishonchsiz bo'lgani uchun: bu ish ~5.5 soat ishlaydi, har soat xx:17 da
+# "Instagram publish"ni, har 10 daqiqada "Comment → DM"ni ishga tushiradi, oxirida o'zini qayta yoqadi.
+# Faqat ochiq (public) repoda ishlaydi — u yerda GitHub Actions daqiqalari bepul va cheksiz.
+on:
+  workflow_dispatch:
+  push:
+    paths: [".ticker-start"]
+  schedule:
+    - cron: "*/30 * * * *"   # zaxira: zanjir uzilib qolsa qayta tiklaydi
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  tick:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Run the clock
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          api() { curl -s -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "$@"; }
+          # boshqa ticker allaqachon ishlayotgan bo'lsa — chiqamiz
+          others=$(api "https://api.github.com/repos/$REPO/actions/workflows/ticker.yml/runs?status=in_progress" | python3 -c "import json,sys,os;print(sum(1 for r in json.load(sys.stdin).get('workflow_runs',[]) if str(r['id'])!=os.environ['RUN_ID']))")
+          if [ "$others" != "0" ]; then echo "boshqa ticker ishlayapti — chiqildi"; exit 0; fi
+          dispatch() { api -X POST -H "Content-Type: application/json" "https://api.github.com/repos/$REPO/actions/workflows/$1/dispatches" -d "$2"; echo "→ $1 $(date -u +%H:%M)"; }
+          end=$(( $(date +%s) + 5*3600 + 25*60 ))
+          last_pub=""
+          while [ $(date +%s) -lt $end ]; do
+            M=$(date -u +%-M); H=$(date -u +%H)
+            if [ "$M" -ge 17 ] && [ "$M" -lt 27 ] && [ "$last_pub" != "$H" ]; then
+              dispatch publish.yml '{"ref":"main","inputs":{"mode":"publish"}}'; last_pub=$H
+            fi
+            if [ $(( M % 10 )) -eq 5 ]; then dispatch dm.yml '{"ref":"main"}'; fi
+            sleep 60
+          done
+          dispatch ticker.yml '{"ref":"main"}'
