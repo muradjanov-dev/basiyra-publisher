@@ -15,3 +15,8 @@ jobs:
         env:
           IG_TOKEN_MAIN: ${{ secrets.IG_TOKEN_MAIN }}
         run: python3 publisher/dm_bot.py --check
+      - name: Check ElevenLabs
+        if: always()
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python3 producer/eleven.py --check

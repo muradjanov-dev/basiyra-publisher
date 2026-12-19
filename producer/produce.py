@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "producer"))
 KIT = ROOT / "producer" / "kit.html"
 VOICE = os.environ.get("VOICE", "uz-UZ-SardorNeural")
+EDGE_VOICES = {"male": "uz-UZ-SardorNeural", "female": "uz-UZ-MadinaNeural"}
 RATE = os.environ.get("VOICE_RATE", "+4%")
 FPS = 30
 PAD, LEAD = 0.45, 0.25
@@ -44,12 +45,12 @@ def parse_subs(path):
     return cues
 
 
-def tts_words(text, mp3):
+def tts_words(text, mp3, voice=None):
     """edge-tts Python API: audio + har bir so'zning vaqti (WordBoundary)."""
     import edge_tts
 
     async def go():
-        com = edge_tts.Communicate(text, VOICE, rate=RATE, boundary="WordBoundary")
+        com = edge_tts.Communicate(text, voice or VOICE, rate=RATE, boundary="WordBoundary")
         words = []
         with open(mp3, "wb") as f:
             async for ch in com.stream():
@@ -62,12 +63,12 @@ def tts_words(text, mp3):
     return asyncio.run(go())
 
 
-def tts(text, mp3, srt):
+def tts(text, mp3, srt, voice=None):
     """mp3 yozadi va so'zlar ro'yxatini qaytaradi: [[boshi, oxiri, so'z], ...]"""
     last = None
     for attempt in range(4):
         try:
-            ws = tts_words(text, mp3)
+            ws = tts_words(text, mp3, voice)
             if mp3.exists() and mp3.stat().st_size > 1000:
                 w = [x[:3] for x in ws if x[3] == "WordBoundary"]
                 if w:
@@ -77,7 +78,7 @@ def tts(text, mp3, srt):
         except Exception as e:  # noqa: BLE001
             last = e
     # zaxira: CLI + SRT
-    run("edge-tts", "--voice", VOICE, f"--rate={RATE}", "--text", text,
+    run("edge-tts", "--voice", voice or VOICE, f"--rate={RATE}", "--text", text,
         "--write-media", str(mp3), "--write-subtitles", str(srt))
     if not (mp3.exists() and mp3.stat().st_size > 1000):
         raise RuntimeError(f"TTS ishlamadi: {text[:40]} ({last})")
@@ -109,7 +110,7 @@ def group_words(words, max_words=4, max_chars=26):
     return cues
 
 
-def fake_tts(text, mp3, srt):
+def fake_tts(text, mp3, srt, voice=None):
     """Internet bo'lmaganda sinov uchun: jim audio + taxminiy subtitrlar."""
     words = text.split()
     d = max(2.5, len(words) * 0.42)
@@ -206,6 +207,44 @@ def auto_acts(script):
     return used
 
 
+def pick_gender(script):
+    if script.get("voice") in ("male", "female"):
+        return script["voice"]
+    import hashlib
+    key = script.get("story") or script.get("id") or str(script.get("title"))
+    return "male" if int(hashlib.md5(key.encode()).hexdigest(), 16) % 2 else "female"
+
+
+def narrate(script, work, fake):
+    """har sahna uchun mp3 + so'z vaqtlari. ElevenLabs (kredit yetsa) yoki bepul edge-tts."""
+    import eleven
+    gender = pick_gender(script)
+    says = [sc["say"] for sc in script["scenes"]]
+    provider = "edge"
+    if not fake and eleven.enabled():
+        vid = eleven.voice_for(gender)
+        try:
+            left, _ = eleven.remaining()
+            need = sum(len(x) for x in says) + 50
+            reserve = int(os.environ.get("ELEVEN_RESERVE", "0"))
+            print(f"ElevenLabs: qoldi {left}, kerak {need}, ovoz {gender} {vid}")
+            if vid and left - need >= reserve:
+                out = []
+                for i, t in enumerate(says):
+                    mp3 = work / f"s{i}.mp3"
+                    out.append((mp3, eleven.tts(t, vid, mp3)))
+                return out, {"provider": "elevenlabs", "gender": gender, "voice": vid}
+            print("ElevenLabs: kredit yetmaydi yoki ovoz tanlanmagan — bepul ovoz")
+        except Exception as e:  # noqa: BLE001
+            print("ElevenLabs xatosi, bepul ovozga o'tildi:", str(e)[:200])
+    voice = EDGE_VOICES[gender]
+    out = []
+    for i, t in enumerate(says):
+        mp3, srt = work / f"s{i}.mp3", work / f"s{i}.srt"
+        out.append((mp3, (fake_tts if fake else tts)(t, mp3, srt, voice)))
+    return out, {"provider": provider, "gender": gender, "voice": voice}
+
+
 def produce(script_path, out_dir, fake=False):
     script = json.loads(Path(script_path).read_text(encoding="utf-8"))
     feats = json.loads((ROOT / "config" / "features.json").read_text(encoding="utf-8")) if (ROOT / "config" / "features.json").exists() else {}
@@ -225,9 +264,8 @@ def produce(script_path, out_dir, fake=False):
     out_dir = Path(out_dir); out_dir.mkdir(parents=True, exist_ok=True)
     work = Path(tempfile.mkdtemp())
     mp3s, durs, caps = [], [], []
-    for i, sc in enumerate(script["scenes"]):
-        mp3, srt = work / f"s{i}.mp3", work / f"s{i}.srt"
-        words = (fake_tts if fake else tts)(sc["say"], mp3, srt)
+    narr, vinfo = narrate(script, work, fake)
+    for (mp3, words) in narr:
         mp3s.append(mp3)
         durs.append(round(dur(mp3) + PAD + LEAD, 3))
         caps.append(group_words(words))
@@ -238,7 +276,7 @@ def produce(script_path, out_dir, fake=False):
         script["caption"] = script["caption"].rstrip() + f"\n\n🎵 {info['credit']}"
     for a, b in (("«", '"'), ("»", '"'), ("“", '"'), ("”", '"')):   # Instagram yuklashda muammo bermasligi uchun
         script["caption"] = script["caption"].replace(a, b)
-    post = {"caption": script["caption"], "share_to_feed": True, "source": Path(script_path).name, "sound": info}
+    post = {"caption": script["caption"], "share_to_feed": True, "source": Path(script_path).name, "sound": info, "voice": vinfo}
     if dm:
         post["dm"] = {k: dm[k] for k in ("keyword", "reply", "public_reply") if k in dm}
     (out_dir / "post.json").write_text(json.dumps(post, ensure_ascii=False, indent=2), encoding="utf-8")

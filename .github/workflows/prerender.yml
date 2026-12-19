@@ -41,4 +41,5 @@ jobs:
       - name: Render my share
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NO_ELEVEN: "1"
         run: python producer/prerender.py --shard ${{ matrix.shard }} --of 10
