@@ -172,3 +172,27 @@ if __name__ == "__main__":
         check()
     elif "--add" in sys.argv:
         i = sys.argv.index("--add"); print(add_shared(sys.argv[i + 1], sys.argv[i + 2], sys.argv[i + 3]))
+
+
+def samples(out_dir, n=3):
+    """eng ko'p ishlatilgan o'zbekcha erkak va ayol ovozlaridan namunalar (har biri ~120 belgi)"""
+    out = Path(out_dir); out.mkdir(parents=True, exist_ok=True)
+    text = "Assalomu alaykum! Bugun sizga ming yil oldin yashagan bir olimning hayratlanarli siri haqida hikoya qilib beraman."
+    rows = []
+    for gender in ("male", "female"):
+        vs = call("GET", "/v1/shared-voices", {"language": "uz", "gender": gender, "page_size": 20, "sort": "usage_character_count_1y"}).get("voices", [])
+        for k, v in enumerate(vs[:n]):
+            try:
+                r = add_shared(v["public_owner_id"], v["voice_id"], f"Basiyra {gender} {k+1} - {v.get('name','')}"[:60])
+                vid = r.get("voice_id") or v["voice_id"]
+                name = f"{gender}-{k+1}-{''.join(c for c in v.get('name','') if c.isalnum())[:20]}"
+                tts(text, vid, out / f"{name}.mp3")
+                rows.append(f"{name}\t{vid}\t{v.get('name')}\t{v.get('age')}\t{v.get('accent')}\t{(v.get('description') or '')[:80]}")
+                print("namuna:", name, vid)
+            except Exception as e:  # noqa: BLE001
+                print("namuna xatosi:", v.get("name"), str(e)[:150])
+    (out / "voices.tsv").write_text("\n".join(rows), encoding="utf-8")
+
+
+if __name__ == "__main__" and "--samples" in sys.argv:
+    samples(sys.argv[sys.argv.index("--samples") + 1])

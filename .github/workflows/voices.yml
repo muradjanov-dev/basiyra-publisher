@@ -1,0 +1,25 @@
+name: ElevenLabs voice samples
+on:
+  workflow_dispatch:
+  push:
+    paths: [".voices-now"]
+permissions:
+  contents: write
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Account and Uzbek voices
+        env: { ELEVENLABS_API_KEY: "${{ secrets.ELEVENLABS_API_KEY }}" }
+        run: python3 producer/eleven.py --check
+      - name: Make samples
+        env: { ELEVENLABS_API_KEY: "${{ secrets.ELEVENLABS_API_KEY }}" }
+        run: python3 producer/eleven.py --samples samples
+      - name: Upload to release voice-samples
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          gh release view voice-samples >/dev/null 2>&1 || gh release create voice-samples --title "Voice samples" --notes "ElevenLabs Uzbek voice samples"
+          gh release upload voice-samples samples/* --clobber
