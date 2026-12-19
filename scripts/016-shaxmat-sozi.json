@@ -10,7 +10,7 @@
   "text": [
    "«MAT» DEGANDA",
    "ASLIDA NIMA",
-   "DEYAPSAN?"
+   "DEYAPSIZ?"
   ],
   "icons": [
    "♟️",
@@ -24,7 +24,7 @@
     "♟️",
     "👑"
    ],
-   "say": "Shaxmatda “mat” deganingda aslida qadimgi fors tilida gapiryapsan."
+   "say": "Shaxmatda “mat” deganingizda aslida qadimgi fors tilida gapiryapsiz."
   },
   {
    "type": "icons",
@@ -70,7 +70,7 @@
    "say": "Yana qaysi so‘zning kelib chiqishini bilmoqchisiz? Izohda yozing."
   }
  ],
- "caption": "Shaxmatda “mat” deganingda qadimgi fors tilida gapiryapsan. ♟️\n\n“Shoh” — podsho, “mot” — ilojsiz qolgan. Shohmot = shoh ilojsiz qoldi. Inglizcha “checkmate” ham shundan.\n\n👇 Qaysi so‘zning tarixini bilmoqchisiz? Izohda yozing.\n\n#sozlartarixi #shaxmat #til #bilasizmi #tarix",
+ "caption": "Shaxmatda “mat” deganingizda qadimgi fors tilida gapiryapsiz. ♟️\n\n“Shoh” — podsho, “mot” — ilojsiz qolgan. Shohmot = shoh ilojsiz qoldi. Inglizcha “checkmate” ham shundan.\n\n👇 Qaysi so‘zning tarixini bilmoqchisiz? Izohda yozing.\n\n#sozlartarixi #shaxmat #til #bilasizmi #tarix",
  "dm": {
   "keyword": "FARZIN",
   "reply": "«Farzin» forscha — maslahatchi, vazir degani. Qadimgi shaxmatda u faqat bir katak qiyshiq yura olgan, eng kuchsiz donalardan biri edi. XV asr oxirida Yevropada qoidalar o‘zgarib, u eng kuchli donaga — «qirolicha»ga aylandi ♛\n\n— Basiyra mind 🌙 Obuna bo‘lib turing, har kuni yangi sir.",

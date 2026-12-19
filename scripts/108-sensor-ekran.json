@@ -20,7 +20,7 @@
  "scenes": [
   {
    "type": "hook",
-   "say": "Qo‘lqop kiyib telefonni bossang, ekran sezmaydi. Barmoqda nima bor ekan?",
+   "say": "Qo‘lqop kiyib telefonni bossangiz, ekran sezmaydi. Barmoqda nima bor ekan?",
    "icons": [
     "📱",
     "👆"
@@ -43,7 +43,7 @@
   },
   {
    "type": "big",
-   "say": "Oddiy qo‘lqop elektrni o‘tkazmaydi, shuning uchun telefon barmog‘ingni sezmaydi.",
+   "say": "Oddiy qo‘lqop elektrni o‘tkazmaydi, shuning uchun telefon barmog‘ingizni sezmaydi.",
    "text": "Qo‘lqop —\nto‘siq"
   },
   {
@@ -56,6 +56,6 @@
    "say": "Sizda maxsus qo‘lqop bormi? Izohda yozing."
   }
  ],
- "caption": "Qo‘lqop kiyib telefonni bossang, ekran sezmaydi. Barmoqda nima bor ekan?\n\nSensor ekran barmoq tekkan joydagi elektr maydoni o‘zgarishini sezadi. Oddiy qo‘lqop buni to‘sadi.\n\n👇 Sizda maxsus qo‘lqop bormi? Izohda yozing.\n\n#soddatilda #ilm #fan #bolalar",
+ "caption": "Qo‘lqop kiyib telefonni bossangiz, ekran sezmaydi. Barmoqda nima bor ekan?\n\nSensor ekran barmoq tekkan joydagi elektr maydoni o‘zgarishini sezadi. Oddiy qo‘lqop buni to‘sadi.\n\n👇 Sizda maxsus qo‘lqop bormi? Izohda yozing.\n\n#soddatilda #ilm #fan #bolalar",
  "id": "108-sensor-ekran"
 }

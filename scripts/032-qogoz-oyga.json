@@ -2,7 +2,7 @@
  "series": "Tafakkur",
  "title": [
   "QOG‘OZNI 42 MARTA",
-  "BUKLASANG..."
+  "BUKLASANGIZ..."
  ],
  "theme": "space",
  "cover": {
@@ -20,7 +20,7 @@
  "scenes": [
   {
    "type": "hook",
-   "say": "Bir varaq qog‘ozni qirq ikki marta ikkiga buklasang, uning qalinligi Oygacha yetadi.",
+   "say": "Bir varaq qog‘ozni qirq ikki marta ikkiga buklasangiz, uning qalinligi Oygacha yetadi.",
    "icons": [
     "📄",
     "🌙"
@@ -37,7 +37,7 @@
   },
   {
    "type": "big",
-   "say": "Har safar buklaganda qalinlik ikki barobar oshadi. O‘n marta buklasang — qariyb o‘n santimetr.",
+   "say": "Har safar buklaganda qalinlik ikki barobar oshadi. O‘n marta buklasangiz — qariyb o‘n santimetr.",
    "text": "Har buklash —\nikki barobar",
    "act": {
     "type": "grow",
@@ -46,7 +46,7 @@
   },
   {
    "type": "number",
-   "say": "Qirq ikki marta buklasang, qalinlik qariyb to‘rt yuz qirq ming kilometrga yetadi. Oy esa taxminan uch yuz sakson to‘rt ming kilometr uzoqda.",
+   "say": "Qirq ikki marta buklasangiz, qalinlik qariyb to‘rt yuz qirq ming kilometrga yetadi. Oy esa taxminan uch yuz sakson to‘rt ming kilometr uzoqda.",
    "value": 440000,
    "unit": "km",
    "label": "42 marta buklangandagi qalinlik",
@@ -68,6 +68,6 @@
    "say": "Sizning hayotingizda nima ikki barobar o‘syapti? Izohda yozing."
   }
  ],
- "caption": "Bir varaq qog‘ozni qirq ikki marta ikkiga buklasang, uning qalinligi Oygacha yetadi.\n\nHar buklash qalinlikni 2 barobar oshiradi: 42 marta buklangan qog‘oz ~440 000 km — Oydan ham uzoq (amalda bunchalik buklab bo‘lmaydi).\n\n👇 Sizning hayotingizda nima ikki barobar o‘syapti? Izohda yozing.\n\n#tafakkur #hikmat #rivojlanish",
+ "caption": "Bir varaq qog‘ozni qirq ikki marta ikkiga buklasangiz, uning qalinligi Oygacha yetadi.\n\nHar buklash qalinlikni 2 barobar oshiradi: 42 marta buklangan qog‘oz ~440 000 km — Oydan ham uzoq (amalda bunchalik buklab bo‘lmaydi).\n\n👇 Sizning hayotingizda nima ikki barobar o‘syapti? Izohda yozing.\n\n#tafakkur #hikmat #rivojlanish",
  "id": "032-qogoz-oyga"
 }

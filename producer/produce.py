@@ -221,7 +221,7 @@ def produce(script_path, out_dir, fake=False):
     print("harakatlar:", auto_acts(script))
     if "style" not in script and not script.get("story"):
         import random   # ~40% postlar — kinetik tipografiya uslubida
-        script["style"] = "kinetic" if random.Random(script.get("id") or str(script.get("title"))).random() < .4 else "collage"
+        script["style"] = "collage"   # birinchi post uslubi (personaj + manzara); kinetik faqat aniq so'ralganda
     out_dir = Path(out_dir); out_dir.mkdir(parents=True, exist_ok=True)
     work = Path(tempfile.mkdtemp())
     mp3s, durs, caps = [], [], []

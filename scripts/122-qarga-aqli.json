@@ -2,13 +2,13 @@
  "series": "Hayvonlar dunyosi",
  "title": [
   "QARG‘ALAR",
-  "YUZINGNI ESLAB QOLADI"
+  "YUZINGIZNI ESLAB QOLADI"
  ],
  "theme": "forest",
  "cover": {
   "text": [
    "QARG‘A",
-   "SENI",
+   "SIZNI",
    "TANIYDI"
   ],
   "icons": [
@@ -20,7 +20,7 @@
  "scenes": [
   {
    "type": "hook",
-   "say": "Qarg‘aga yomonlik qilsang, u yuzingni yillar davomida eslab qolishi mumkin.",
+   "say": "Qarg‘aga yomonlik qilsangiz, u yuzingizni yillar davomida eslab qolishi mumkin.",
    "icons": [
     "🐦‍⬛",
     "🧠"
@@ -59,6 +59,6 @@
    "say": "Qarg‘alar haqida qiziq voqea bilasizmi? Izohda yozing."
   }
  ],
- "caption": "Qarg‘aga yomonlik qilsang, u yuzingni yillar davomida eslab qolishi mumkin.\n\nTajribalarga ko‘ra, qarg‘alar xavfli yuzni eslab qoladi va bu bilimni boshqalarga o‘rgatadi.\n\n👇 Qarg‘alar haqida qiziq voqea bilasizmi? Izohda yozing.\n\n#hayvonlar #tabiat #bilasizmi #qarga",
+ "caption": "Qarg‘aga yomonlik qilsangiz, u yuzingizni yillar davomida eslab qolishi mumkin.\n\nTajribalarga ko‘ra, qarg‘alar xavfli yuzni eslab qoladi va bu bilimni boshqalarga o‘rgatadi.\n\n👇 Qarg‘alar haqida qiziq voqea bilasizmi? Izohda yozing.\n\n#hayvonlar #tabiat #bilasizmi #qarga",
  "id": "122-qarga-aqli"
 }

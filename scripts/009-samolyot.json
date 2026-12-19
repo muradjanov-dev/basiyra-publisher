@@ -36,8 +36,8 @@
     "🖐️",
     "🚗"
    ],
-   "label": "Qo‘lingni mashina\nderazasidan chiqar",
-   "say": "Mashinada ketayotib qo‘lingni derazadan chiqarib, sal qiyshaytirganmisan? Qo‘ling tepaga ko‘tariladi."
+   "label": "Qo‘lingizni mashina\nderazasidan chiqaring",
+   "say": "Mashinada ketayotib qo‘lingizni derazadan chiqarib, sal qiyshaytirganmisiz? Qo‘lingiz tepaga ko‘tariladi."
   },
   {
    "type": "big",
@@ -55,7 +55,7 @@
     "✈️"
    ],
    "text": "Havo esa\nqanotni tepaga\nitaradi",
-   "say": "Havoni pastga itarsang, havo ham qanotni tepaga itaradi. Bu kuch samolyotni ko‘tarib turadi.",
+   "say": "Havoni pastga itarsangiz, havo ham qanotni tepaga itaradi. Bu kuch samolyotni ko‘tarib turadi.",
    "act": {
     "type": "grow",
     "icon": "⬆️"
@@ -80,5 +80,5 @@
    "say": "Keyingi videoda raketa haqida gapiraymi? Izohda yozing."
   }
  ],
- "caption": "400 tonnalik samolyot havoda qanday turadi? ✈️\n\nQanot havoni pastga itaradi — havo esa qanotni tepaga. Mashina derazasidan qo‘lingni chiqarganingda ham shu kuchni sezasan.\n\n👇 Keyingi video raketa haqida bo‘lsinmi? Izohda yozing.\n\n#soddatilda #samolyot #fizika #ilm #bolalar"
+ "caption": "400 tonnalik samolyot havoda qanday turadi? ✈️\n\nQanot havoni pastga itaradi — havo esa qanotni tepaga. Mashina derazasidan qo‘lingizni chiqarganingizda ham shu kuchni sezasiz.\n\n👇 Keyingi video raketa haqida bo‘lsinmi? Izohda yozing.\n\n#soddatilda #samolyot #fizika #ilm #bolalar"
 }

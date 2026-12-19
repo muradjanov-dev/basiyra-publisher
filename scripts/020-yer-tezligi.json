@@ -2,15 +2,15 @@
  "id": "020-yer-tezligi",
  "series": "Tafakkur",
  "title": [
-  "SEN HOZIR",
-  "TEZ UCHYAPSAN"
+  "SIZ HOZIR",
+  "TEZ UCHYAPSIZ"
  ],
  "theme": "space",
  "cover": {
   "text": [
    "TOSHKENTDA",
    "SOATIGA 1 260 KM",
-   "AYLANYAPSAN"
+   "AYLANYAPSIZ"
   ],
   "icons": [
    "🌍",
@@ -24,7 +24,7 @@
     "🌍",
     "💨"
    ],
-   "say": "Hozir jim o‘tirgan bo‘lsang ham, sen samolyotdan tezroq harakatlanyapsan."
+   "say": "Hozir jim o‘tirgan bo‘lsangiz ham, siz samolyotdan tezroq harakatlanyapsiz."
   },
   {
    "type": "number",
@@ -72,11 +72,11 @@
     "💬",
     "🌀"
    ],
-   "text": "Yana qaysi «sezilmas»\nhaqiqatni bilasan?",
-   "say": "Yana qaysi biz sezmaydigan haqiqatni bilasan? Izohda yoz."
+   "text": "Yana qaysi «sezilmas»\nhaqiqatni bilasiz?",
+   "say": "Yana qaysi biz sezmaydigan haqiqatni bilasiz? Izohda yozing."
   }
  ],
- "caption": "Jim o‘tirgan bo‘lsang ham, Toshkentda soatiga ~1 260 km tezlikda aylanyapsan. 🌍\n\nQuyosh atrofida esa Yer soatiga ~107 000 km uchadi. Biz sezmaymiz — hamma narsa biz bilan birga harakatlanadi.\n\n👇 Yana qaysi sezilmas haqiqatni bilasan? Izohda yoz.\n\n#tafakkur #koinot #yer #fizika #ilm",
+ "caption": "Jim o‘tirgan bo‘lsangiz ham, Toshkentda soatiga ~1 260 km tezlikda aylanyapsiz. 🌍\n\nQuyosh atrofida esa Yer soatiga ~107 000 km uchadi. Biz sezmaymiz — hamma narsa biz bilan birga harakatlanadi.\n\n👇 Yana qaysi sezilmas haqiqatni bilasiz? Izohda yozing.\n\n#tafakkur #koinot #yer #fizika #ilm",
  "dm": {
   "keyword": "SIR",
   "reply": "Yo‘q! Oyning tortishi tufayli Yerning aylanishi juda sekin-asta sekinlashyapti. Olimlarning hisobicha, dinozavrlar davri oxirida bir kun taxminan 23,5 soat bo‘lgan 🦖\n\n— Basiyra mind 🌙 Obuna bo‘lib turing, har kuni yangi sir.",

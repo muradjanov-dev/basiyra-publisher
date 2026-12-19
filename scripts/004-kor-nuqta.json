@@ -2,15 +2,15 @@
  "id": "004-kor-nuqta",
  "series": "Tafakkur",
  "title": [
-  "MIYANG SENI",
+  "MIYANGIZ SIZNI",
   "ALDAYAPTI"
  ],
  "theme": "dusk",
  "cover": {
   "text": [
-   "KO‘ZINGDA",
+   "KO‘ZINGIZDA",
    "TESHIK BOR",
-   "VA SEN BILMAYSAN"
+   "VA SIZ BILMAYSIZ"
   ],
   "icons": [
    "👁️",
@@ -24,7 +24,7 @@
     "👁️",
     "🧠"
    ],
-   "say": "Hozir ko‘rib turgan dunyongda bir teshik bor. Lekin sen uni hech qachon ko‘rmaysan."
+   "say": "Hozir ko‘rib turgan dunyongizda bir teshik bor. Lekin siz uni hech qachon ko‘rmaysiz."
   },
   {
    "type": "icons",
@@ -38,12 +38,12 @@
   {
    "type": "steps",
    "items": [
-    "Chap ko‘zingni yum",
-    "O‘ng ko‘z bilan plyusga qara",
-    "Telefonni sekin yaqinlashtir",
+    "Chap ko‘zingizni yuming",
+    "O‘ng ko‘z bilan plyusga qarang",
+    "Telefonni sekin yaqinlashtiring",
     "Qora doira bir lahza yo‘qoladi"
    ],
-   "say": "Sinab ko‘r: chap ko‘zingni yumasan, o‘ng ko‘zing bilan faqat plyusga qaraysan va telefonni sekin yaqinlashtirasan."
+   "say": "Sinab ko‘r: chap ko‘zingizni yumasiz, o‘ng ko‘zingiz bilan faqat plyusga qaraysiz va telefonni sekin yaqinlashtirasiz."
   },
   {
    "type": "icons",
@@ -52,8 +52,8 @@
     "⚫"
    ],
    "spread": 620,
-   "label": "Plyusga qara",
-   "say": "Mana belgilar. Hozir sinab ko‘r: plyusga tikilib, telefonni sekin yaqinlashtir. Bir masofada qora doira g‘oyib bo‘ladi."
+   "label": "Plyusga qarang",
+   "say": "Mana belgilar. Hozir sinab ko‘r: plyusga tikilib, telefonni sekin yaqinlashtiring. Bir masofada qora doira g‘oyib bo‘ladi."
   },
   {
    "type": "big",
@@ -77,8 +77,8 @@
     "👁️"
    ],
    "text": "Belgi yo‘qoldimi?",
-   "say": "Senda belgi yo‘qoldimi? Izohda yoz."
+   "say": "Sizda belgi yo‘qoldimi? Izohda yozing."
   }
  ],
- "caption": "Ko‘zingda teshik bor — va sen uni hech qachon ko‘rmaysan. 👁️\n\nBu ko‘r nuqta: miya bo‘shliqni o‘zi chizib to‘ldiradi. Biz dunyoni boricha emas, miyamiz chizgandek ko‘ramiz.\n\n👇 Sinab ko‘rdingmi? Belgi yo‘qoldimi? Izohda yoz.\n\n#tafakkur #miya #psixologiya #ilm #qiziqarli"
+ "caption": "Ko‘zingizda teshik bor — va siz uni hech qachon ko‘rmaysiz. 👁️\n\nBu ko‘r nuqta: miya bo‘shliqni o‘zi chizib to‘ldiradi. Biz dunyoni boricha emas, miyamiz chizgandek ko‘ramiz.\n\n👇 Sinab ko‘rdingmi? Belgi yo‘qoldimi? Izohda yozing.\n\n#tafakkur #miya #psixologiya #ilm #qiziqarli"
 }

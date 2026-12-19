@@ -110,7 +110,7 @@ def main():
         if not script.get("cover"):
             script["cover"] = {"text": script.get("title", ["", ""]) + [""]}
         if "style" not in script and not script.get("story"):
-            script["style"] = "kinetic" if random.Random(script.get("id") or str(script.get("title"))).random() < .4 else "collage"
+            script["style"] = "collage"
         stat = f"👁 {views} marta ko‘rildi · 💬 {com} izoh" if views else (f"💬 {com} ta izoh" if com else "")
         cfg = {"tag": "🔥 BUGUNNING ENG QIZIQ VIDEOSI", "stat": stat, "cta": "To‘liq videoni profilda ko‘ring",
                "dm": (p.get("dm") or {}).get("keyword")}

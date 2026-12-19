@@ -20,7 +20,7 @@
  "scenes": [
   {
    "type": "hook",
-   "say": "Wi-Fi'da sim yo‘q, lekin internet telefoningga yetib keladi. Qanday qilib?",
+   "say": "Wi-Fi'da sim yo‘q, lekin internet telefoningizga yetib keladi. Qanday qilib?",
    "icons": [
     "📶",
     "📱"
@@ -43,7 +43,7 @@
   },
   {
    "type": "big",
-   "say": "Shuning uchun routerdan uzoqlashsang yoki devor ko‘p bo‘lsa, internet sekinlashadi.",
+   "say": "Shuning uchun routerdan uzoqlashsangiz yoki devor ko‘p bo‘lsa, internet sekinlashadi.",
    "text": "Devorlar\nsignalni\nsusaytiradi"
   },
   {
@@ -56,6 +56,6 @@
    "say": "Uyingizda Wi-Fi qayerda yaxshi ishlaydi? Izohda yozing."
   }
  ],
- "caption": "Wi-Fi'da sim yo‘q, lekin internet telefoningga yetib keladi. Qanday qilib?\n\nWi-Fi ma’lumotni radio to‘lqinlar orqali yuboradi — devorlar va masofa uni susaytiradi.\n\n👇 Uyingizda Wi-Fi qayerda yaxshi ishlaydi? Izohda yozing.\n\n#soddatilda #ilm #fan #bolalar",
+ "caption": "Wi-Fi'da sim yo‘q, lekin internet telefoningizga yetib keladi. Qanday qilib?\n\nWi-Fi ma’lumotni radio to‘lqinlar orqali yuboradi — devorlar va masofa uni susaytiradi.\n\n👇 Uyingizda Wi-Fi qayerda yaxshi ishlaydi? Izohda yozing.\n\n#soddatilda #ilm #fan #bolalar",
  "id": "141-wifi"
 }

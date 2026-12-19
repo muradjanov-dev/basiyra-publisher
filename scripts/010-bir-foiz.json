@@ -3,7 +3,7 @@
  "series": "Tafakkur",
  "title": [
   "1% QOIDASI",
-  "SENI O‘ZGARTIRADI"
+  "SIZNI O‘ZGARTIRADI"
  ],
  "theme": "dusk",
  "cover": {
@@ -24,7 +24,7 @@
     "📈",
     "🌱"
    ],
-   "say": "Har kuni atigi bir foiz yaxshilansang, bir yildan keyin qanday bo‘lasan?"
+   "say": "Har kuni atigi bir foiz yaxshilansangiz, bir yildan keyin qanday bo‘lasiz?"
   },
   {
    "type": "number",
@@ -33,8 +33,8 @@
    "decimals": 1,
    "suffix": "×",
    "unit": "1,01 ^ 365",
-   "label": "Har kuni 1% yaxshilansang",
-   "say": "Matematika javob beradi: bir butun yuzdan bir sonini uch yuz oltmish besh marta ko‘paytirsang, taxminan o‘ttiz yetti barobar bo‘ladi."
+   "label": "Har kuni 1% yaxshilansangiz",
+   "say": "Matematika javob beradi: bir butun yuzdan bir sonini uch yuz oltmish besh marta ko‘paytirsangiz, taxminan o‘ttiz yetti barobar bo‘ladi."
   },
   {
    "type": "number",
@@ -44,8 +44,8 @@
    "decimals": 3,
    "suffix": "×",
    "unit": "0,99 ^ 365",
-   "label": "Har kuni 1% yomonlashsang",
-   "say": "Har kuni bir foiz yomonlashsang-chi? Yil oxirida boshlang‘ich holatingning atigi ikki yarim foizga yaqini qoladi."
+   "label": "Har kuni 1% yomonlashsangiz",
+   "say": "Har kuni bir foiz yomonlashsangiz-chi? Yil oxirida boshlang‘ich holatingizning atigi ikki yarim foizga yaqini qoladi."
   },
   {
    "type": "big",
@@ -53,7 +53,7 @@
     "🧱"
    ],
    "text": "Bir kunda farq\nko‘rinmaydi\nbir yilda — hammasi",
-   "say": "Bir kunda farq deyarli ko‘rinmaydi. Lekin bir yilda bu farq hayotingni butunlay o‘zgartiradi."
+   "say": "Bir kunda farq deyarli ko‘rinmaydi. Lekin bir yilda bu farq hayotingizni butunlay o‘zgartiradi."
   },
   {
    "type": "steps",
@@ -70,9 +70,9 @@
     "💬",
     "🌱"
    ],
-   "text": "Sening 1% odating\nqaysi bo‘ladi?",
-   "say": "Sening bir foizlik odating qaysi bo‘ladi? Izohda yoz."
+   "text": "Sizning 1% odatingiz\nqaysi bo‘ladi?",
+   "say": "Sizning bir foizlik odatingiz qaysi bo‘ladi? Izohda yozing."
   }
  ],
- "caption": "Har kuni atigi 1% yaxshilansang — bir yilda 37 barobar. Har kuni 1% yomonlashsang — atigi 2,6% qoladi. 📈\n\nBir kunda farq ko‘rinmaydi. Bir yilda — hammasi.\n\n👇 Sening 1% odating qaysi bo‘ladi? Izohda yoz.\n\n#tafakkur #odat #rivojlanish #motivatsiya #oʻzbekiston"
+ "caption": "Har kuni atigi 1% yaxshilansangiz — bir yilda 37 barobar. Har kuni 1% yomonlashsangiz — atigi 2,6% qoladi. 📈\n\nBir kunda farq ko‘rinmaydi. Bir yilda — hammasi.\n\n👇 Sizning 1% odatingiz qaysi bo‘ladi? Izohda yozing.\n\n#tafakkur #odat #rivojlanish #motivatsiya #oʻzbekiston"
 }

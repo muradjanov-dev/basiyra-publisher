@@ -10,7 +10,7 @@
   "text": [
    "CHAQALOQDA",
    "~300 SUYAK",
-   "SENDA ESA 206"
+   "SIZDA ESA 206"
   ],
   "icons": [
    "👶",
@@ -24,7 +24,7 @@
     "👶",
     "🦴"
    ],
-   "say": "Chaqaloqning suyaklari sening suyaklaringdan ko‘p. Qanday qilib?"
+   "say": "Chaqaloqning suyaklari sizning suyaklaringizdan ko‘p. Qanday qilib?"
   },
   {
    "type": "number",
@@ -73,8 +73,8 @@
     "🦴"
    ],
    "text": "Eng kichik suyak\nqayerda? Taxmin qil",
-   "say": "Tanangdagi eng kichik suyak qayerda? Taxminingni izohda yoz."
+   "say": "Tanangizdagi eng kichik suyak qayerda? Taxminingizni izohda yozing."
   }
  ],
- "caption": "Chaqaloqda ~300 ta suyak bor, kattalarda esa 206 ta. 👶🦴\n\nO‘sgan sari ba’zi suyaklar birikib, bitta suyakka aylanadi.\n\n👇 Tanangdagi eng kichik suyak qayerda? Taxminingni yoz.\n\n#insontanasi #suyak #bilasizmi #ilm #qiziqarli"
+ "caption": "Chaqaloqda ~300 ta suyak bor, kattalarda esa 206 ta. 👶🦴\n\nO‘sgan sari ba’zi suyaklar birikib, bitta suyakka aylanadi.\n\n👇 Tanangizdagi eng kichik suyak qayerda? Taxminingizni yozing.\n\n#insontanasi #suyak #bilasizmi #ilm #qiziqarli"
 }

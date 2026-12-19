@@ -30,7 +30,7 @@ Har sahnada ixtiyoriy `theme` (fonni almashtirish).
 ## Qoidalar
 - Til: o'zbek lotin. Tutuq belgisi: ‘ (o‘, g‘), ʼ emas.
 - `say` ichida raqamlar SO'Z bilan yoziladi (ovoz to'g'ri o'qishi uchun); ekrandagi maydonlarda raqam.
-- Jami 65–90 so'z (≈ 35–50 soniya).
+- Uzunlik: 70–150 so'z (≈ 35–60 soniya); mavzu talab qilsa 60 soniyadan ham uzun bo'lishi mumkin (Reels 90 soniyagacha). Sahnalar soni 5–9.
 - Muqova: 3 qator, har biri ≤ 18 belgi, birinchi soniyada ko'zni tortadigan kutilmagan da'vo.
 - Faktlar faqat ishonchli, tekshirilgan; shubhali raqamni ishlatmang yoki "taxminan" deng.
 - Mavzular Keto, savdo yoki biznes reklama bilan bog'liq bo'lmasin. Maqsad — tafakkurni ochish.
@@ -57,6 +57,7 @@ Caption: "N-qism. ..." + intriga + taxmin so'raydigan savol + "🔔 Davomi ertag
 Hikoyalar haqiqiy tarixiy/ilmiy voqealarga asoslanadi (5–8 qism). Har bir fakt tekshiriladi; aniq bo'lmagani "rivoyatga ko'ra" deb beriladi.
 
 ## Ohang
+MUROJAAT FAQAT «SIZ» BILAN: «sen», «senga», «xabaring», «qara», «yoz» kabi sensirash TAQIQLANADI — «siz», «sizga», «xabaringiz», «qarang», «yozing».
 Samimiy, do'stona, hurmatli: tomoshabin bilan suhbatdek. Clickbait yolg'on yo'q — muqovadagi va'da videoda albatta ochiladi. Har bir post foydali bitta aniq bilim beradi.
 
 ## Izoh → DM ("sirni bilmoqchimisiz?")
@@ -81,3 +82,10 @@ config/features.json da `"dm": false` bo'lsa o'shasi ishlatiladi. Bonus fakt ham
 - `{"type":"explode","icon":"⭐","part":"✨"}` — portlash · `{"type":"split","icon":"🔵","n":8}` / `"merge"` — bo'linish/birlashish
 - `{"type":"think","icon":"🧠"}` — o'ylash/anglash · `{"type":"beam","icon":"☀️","target":"🌍","text":"8 daqiqa"}` — nur/signal
 Har ssenariyda 2–3 ta sahnaga mos `act` qo'ying (har sahnaga emas). Berilmasa, fe'llarga qarab avtomatik tanlanadi.
+
+## Vizual uslub (birinchi post uslubi)
+Videolar qog'oz-kesma personaj + manzara + harakat bilan chiziladi (matn kartochkalari emas). `big` sahnasi matni personajning
+gap pufagida chiqadi, `icons` belgilari personaj yonida, `act` esa harakatni ko'rsatadi. Shuning uchun:
+- har ssenariyda kamida 3 ta sahnaga `act` qo'ying (sayohat, yozish, qurish, o'sish, uchish, aylanish va h.k.);
+- `big.text` qisqa bo'lsin (2–3 qator, har biri ≤ 22 belgi) — bu personajning gapi;
+- ixtiyoriy `"actor": "scholar|child|guide"` (bo'lmasa seriyaga qarab tanlanadi).

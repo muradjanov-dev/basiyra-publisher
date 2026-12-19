@@ -2,15 +2,15 @@
  "id": "015-quyosh-8-daqiqa",
  "series": "Koinot sirlari",
  "title": [
-  "SEN QUYOSHNI",
-  "O‘TMISHDA KO‘RYAPSAN"
+  "SIZ QUYOSHNI",
+  "O‘TMISHDA KO‘RYAPSIZ"
  ],
  "theme": "space",
  "cover": {
   "text": [
    "QUYOSHGA QARAB",
    "8 DAQIQA",
-   "O‘TMISHNI KO‘RASAN"
+   "O‘TMISHNI KO‘RASIZ"
   ],
   "icons": [
    "☀️",
@@ -24,7 +24,7 @@
     "☀️",
     "⏳"
    ],
-   "say": "Quyoshga qaraganingda sen uni hozirgi holatida emas, sakkiz daqiqa oldingi holatida ko‘rasan."
+   "say": "Quyoshga qaraganingizda siz uni hozirgi holatida emas, sakkiz daqiqa oldingi holatida ko‘rasiz."
   },
   {
    "type": "number",
@@ -66,7 +66,7 @@
     "🔭"
    ],
    "text": "Yulduzlar —\nyuzlab yillik\no‘tmish",
-   "say": "Kechasi ko‘rgan yulduzlaringning nuri esa yuzlab, hatto minglab yil yo‘l bosgan. Osmonga qarash — o‘tmishga qarash."
+   "say": "Kechasi ko‘rgan yulduzlaringizning nuri esa yuzlab, hatto minglab yil yo‘l bosgan. Osmonga qarash — o‘tmishga qarash."
   },
   {
    "type": "cta",
@@ -74,9 +74,9 @@
     "💬",
     "🌌"
    ],
-   "text": "Bu fikr seni\nhayratga soldimi?",
-   "say": "Bu fikr seni hayratga soldimi? Izohda yoz."
+   "text": "Bu fikr sizni\nhayratga soldimi?",
+   "say": "Bu fikr sizni hayratga soldimi? Izohda yozing."
   }
  ],
- "caption": "Quyoshga qaraganingda uni 8 daqiqa oldingi holatida ko‘rasan. ☀️\n\nNur 150 million km ni taxminan 8 daqiqa 20 soniyada bosib o‘tadi. Yulduzlar esa — yuzlab yillik o‘tmish.\n\n👇 Bu fikr seni hayratga soldimi? Izohda yoz.\n\n#koinot #quyosh #yorugʻlik #tafakkur #ilm"
+ "caption": "Quyoshga qaraganingizda uni 8 daqiqa oldingi holatida ko‘rasiz. ☀️\n\nNur 150 million km ni taxminan 8 daqiqa 20 soniyada bosib o‘tadi. Yulduzlar esa — yuzlab yillik o‘tmish.\n\n👇 Bu fikr sizni hayratga soldimi? Izohda yozing.\n\n#koinot #quyosh #yorugʻlik #tafakkur #ilm"
 }

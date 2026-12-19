@@ -20,7 +20,7 @@
  "scenes": [
   {
    "type": "hook",
-   "say": "Chaqmoq chaqqanda sanashni boshla. Shu orqali u qancha uzoqda ekanini bilib olasan.",
+   "say": "Chaqmoq chaqqanda sanashni boshlang. Shu orqali u qancha uzoqda ekanini bilib olasiz.",
    "icons": [
     "⚡",
     "🌩️"
@@ -47,8 +47,8 @@
   },
   {
    "type": "big",
-   "say": "Chaqmoqdan keyin guldurakkacha necha soniya o‘tganini sanab, uchga bo‘l — kilometrda masofa chiqadi.",
-   "text": "Soniyalarni\n3 ga bo‘l"
+   "say": "Chaqmoqdan keyin guldurakkacha necha soniya o‘tganini sanab, uchga bo‘ling — kilometrda masofa chiqadi.",
+   "text": "Soniyalarni\n3 ga bo‘ling"
   },
   {
    "type": "cta",
@@ -60,6 +60,6 @@
    "say": "Keyingi momaqaldiroqda sanab ko‘rasizmi? Izohda yozing."
   }
  ],
- "caption": "Chaqmoq chaqqanda sanashni boshla. Shu orqali u qancha uzoqda ekanini bilib olasan.\n\nChaqmoqdan guldurakkacha o‘tgan soniyalarni 3 ga bo‘ling — masofa kilometrda chiqadi.\n\n👇 Keyingi momaqaldiroqda sanab ko‘rasizmi? Izohda yozing.\n\n#soddatilda #ilm #fan #bolalar",
+ "caption": "Chaqmoq chaqqanda sanashni boshlang. Shu orqali u qancha uzoqda ekanini bilib olasiz.\n\nChaqmoqdan guldurakkacha o‘tgan soniyalarni 3 ga bo‘ling — masofa kilometrda chiqadi.\n\n👇 Keyingi momaqaldiroqda sanab ko‘rasizmi? Izohda yozing.\n\n#soddatilda #ilm #fan #bolalar",
  "id": "053-momaqaldiroq"
 }

@@ -37,11 +37,11 @@
   },
   {
    "type": "steps",
-   "say": "Ulardan uchtasi: har nafasda hushyor bo‘l, qadamingga qara va o‘z ichingga safar qil.",
+   "say": "Ulardan uchtasi: har nafasda hushyor bo‘ling, qadamingizga qarang va o‘z ichingizga safar qiling.",
    "items": [
-    "Hush dar dam — har nafasda hushyor bo‘l",
-    "Nazar bar qadam — qadamingga qara",
-    "Safar dar vatan — o‘z ichingga safar qil"
+    "Hush dar dam — har nafasda hushyor bo‘ling",
+    "Nazar bar qadam — qadamingizga qarang",
+    "Safar dar vatan — o‘z ichingizga safar qiling"
    ]
   },
   {

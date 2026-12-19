@@ -7,8 +7,8 @@
  "theme": "desk",
  "cover": {
   "text": [
-   "TILINGNI",
-   "TIY — BOSHING",
+   "TILINGIZNI",
+   "TIY — BOSHINGIZ",
    "OMON BO‘LADI"
   ],
   "icons": [
@@ -42,8 +42,8 @@
   },
   {
    "type": "big",
-   "say": "Ya’ni: kam gapir, ko‘p o‘yla. Aytilgan so‘zni qaytarib bo‘lmaydi.",
-   "text": "Kam gapir,\nko‘p o‘yla",
+   "say": "Ya’ni: kam gapir, ko‘p o‘ylang. Aytilgan so‘zni qaytarib bo‘lmaydi.",
+   "text": "Kam gapir,\nko‘p o‘ylang",
    "act": {
     "type": "think",
     "icon": "🤔"

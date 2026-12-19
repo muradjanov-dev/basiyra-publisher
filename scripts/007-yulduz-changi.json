@@ -2,13 +2,13 @@
  "id": "007-yulduz-changi",
  "series": "Tafakkur",
  "title": [
-  "SEN YULDUZLARDAN",
-  "YASALGANSAN"
+  "SIZ YULDUZLARDAN",
+  "YASALGANSIZ"
  ],
  "theme": "space",
  "cover": {
   "text": [
-   "QONINGDAGI TEMIR",
+   "QONINGIZDAGI TEMIR",
    "YULDUZ ICHIDA",
    "PISHGAN"
   ],
@@ -24,7 +24,7 @@
     "⭐",
     "🧍"
    ],
-   "say": "Qoningdagi temir milliardlab yil oldin bir yulduzning ichida paydo bo‘lgan."
+   "say": "Qoningizdagi temir milliardlab yil oldin bir yulduzning ichida paydo bo‘lgan."
   },
   {
    "type": "icons",
@@ -66,11 +66,11 @@
     "💬",
     "⭐"
    ],
-   "text": "Bu fikr seni\nnima his qildirdi?",
-   "say": "Bu fikr seni nima his qildirdi? Izohda yoz."
+   "text": "Bu fikr sizni\nnima his qildirdi?",
+   "say": "Bu fikr sizni nima his qildirdi? Izohda yozing."
   }
  ],
- "caption": "Qoningdagi temir milliardlab yil oldin bir yulduzning ichida paydo bo‘lgan. ⭐\n\nKislorod, uglerod, kalsiy, temir — tanangdagi ko‘p atomlar yulduzlar pechida yasalgan.\n\n👇 Bu fikr seni nima his qildirdi? Izohda yoz.\n\n#tafakkur #koinot #ilm #fan #yulduzlar",
+ "caption": "Qoningizdagi temir milliardlab yil oldin bir yulduzning ichida paydo bo‘lgan. ⭐\n\nKislorod, uglerod, kalsiy, temir — tanangizdagi ko‘p atomlar yulduzlar pechida yasalgan.\n\n👇 Bu fikr sizni nima his qildirdi? Izohda yozing.\n\n#tafakkur #koinot #ilm #fan #yulduzlar",
  "dm": {
   "keyword": "SIR",
   "reply": "Olimlarning hisobicha, oltin va platina kabi og‘ir elementlarning katta qismi oddiy yulduzlarda emas, ikki neytron yulduz to‘qnashganda paydo bo‘ladi. 2017-yilda olimlar shunday to‘qnashuvni gravitatsion to‘lqinlar orqali birinchi marta kuzatishgan ✨\n\n— Basiyra mind 🌙 Obuna bo‘lib turing, har kuni yangi sir.",

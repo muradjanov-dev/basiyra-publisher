@@ -20,7 +20,7 @@
  "scenes": [
   {
    "type": "hook",
-   "say": "Qor parchasini kattalashtirib qarasang, u doim olti burchakli bo‘ladi. Nega?",
+   "say": "Qor parchasini kattalashtirib qarasangiz, u doim olti burchakli bo‘ladi. Nega?",
    "icons": [
     "❄️",
     "🔍"
@@ -59,6 +59,6 @@
    "say": "Qorni yaxshi ko‘rasizmi? Izohda yozing."
   }
  ],
- "caption": "Qor parchasini kattalashtirib qarasang, u doim olti burchakli bo‘ladi. Nega?\n\nSuv zarralari olti burchakli tartibda muzlaydi, har bir qor parchasi esa o‘z yo‘lini bosadi.\n\n👇 Qorni yaxshi ko‘rasizmi? Izohda yozing.\n\n#soddatilda #ilm #fan #bolalar",
+ "caption": "Qor parchasini kattalashtirib qarasangiz, u doim olti burchakli bo‘ladi. Nega?\n\nSuv zarralari olti burchakli tartibda muzlaydi, har bir qor parchasi esa o‘z yo‘lini bosadi.\n\n👇 Qorni yaxshi ko‘rasizmi? Izohda yozing.\n\n#soddatilda #ilm #fan #bolalar",
  "id": "130-qor-parchasi"
 }

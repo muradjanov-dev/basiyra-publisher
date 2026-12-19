@@ -7,7 +7,7 @@
  "theme": "desert",
  "cover": {
   "text": [
-   "OVOZING",
+   "OVOZINGIZ",
    "QAYTIB",
    "KELADI"
   ],
@@ -20,7 +20,7 @@
  "scenes": [
   {
    "type": "hook",
-   "say": "Tog‘da baqirsang, ovozing qaytib keladi. Xuddi kimdir senga javob berayotgandek.",
+   "say": "Tog‘da baqirsangiz, ovozingiz qaytib keladi. Xuddi kimdir sizga javob berayotgandek.",
    "icons": [
     "🏔️",
     "🗣️"
@@ -38,7 +38,7 @@
   },
   {
    "type": "big",
-   "say": "Bu to‘lqin qattiq qoyaga urilib, orqaga qaytadi va qulog‘ingga yana yetib keladi.",
+   "say": "Bu to‘lqin qattiq qoyaga urilib, orqaga qaytadi va qulog‘ingizga yana yetib keladi.",
    "text": "Qoyaga urilib\nqaytadi"
   },
   {
@@ -59,6 +59,6 @@
    "say": "Aks-sado bor joyni bilasizmi? Izohda yozing."
   }
  ],
- "caption": "Tog‘da baqirsang, ovozing qaytib keladi. Xuddi kimdir senga javob berayotgandek.\n\nTovush to‘lqini qattiq yuzaga urilib qaytadi — shu aks-sado. Ko‘rshapalaklar shu bilan yo‘l topadi.\n\n👇 Aks-sado bor joyni bilasizmi? Izohda yozing.\n\n#soddatilda #ilm #fan #bolalar",
+ "caption": "Tog‘da baqirsangiz, ovozingiz qaytib keladi. Xuddi kimdir sizga javob berayotgandek.\n\nTovush to‘lqini qattiq yuzaga urilib qaytadi — shu aks-sado. Ko‘rshapalaklar shu bilan yo‘l topadi.\n\n👇 Aks-sado bor joyni bilasizmi? Izohda yozing.\n\n#soddatilda #ilm #fan #bolalar",
  "id": "097-aks-sado"
 }

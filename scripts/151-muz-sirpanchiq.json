@@ -33,7 +33,7 @@
   },
   {
    "type": "big",
-   "say": "Bu qatlam xuddi moy kabi oyog‘ingni sirpantiradi.",
+   "say": "Bu qatlam xuddi moy kabi oyog‘ingizni sirpantiradi.",
    "text": "U xuddi\nmoy kabi\nishlaydi",
    "act": {
     "type": "fly",
