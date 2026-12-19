@@ -1,0 +1,15 @@
+{
+  "type": "carousel",
+  "images": [
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/7bbd3de06e9a1a4549fbb8e0ce452e03c135a2d7/carousel/152-xatoni-tan-olish/01.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/7bbd3de06e9a1a4549fbb8e0ce452e03c135a2d7/carousel/152-xatoni-tan-olish/02.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/7bbd3de06e9a1a4549fbb8e0ce452e03c135a2d7/carousel/152-xatoni-tan-olish/03.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/7bbd3de06e9a1a4549fbb8e0ce452e03c135a2d7/carousel/152-xatoni-tan-olish/04.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/7bbd3de06e9a1a4549fbb8e0ce452e03c135a2d7/carousel/152-xatoni-tan-olish/05.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/7bbd3de06e9a1a4549fbb8e0ce452e03c135a2d7/carousel/152-xatoni-tan-olish/06.jpg"
+  ],
+  "caption": "Eng kuchli odamlar ham aytishga qiynaladigan uchta so‘z bor: \"Men xato qildim\".\n\n\"Men xato qildim\" — o‘sish shu so‘zlardan boshlanadi.\n\n👉 Varaqlang — davomi keyingi sahifalarda. Qaysi sahifa sizni hayratlantirdi? Izohda yozing.\n\n#tafakkur #hikmat #rivojlanish #shaxsiyrivojlanish",
+  "source": "152-xatoni-tan-olish.json",
+  "palette": "night",
+  "not_before": "2026-12-20T12:15:00+00:00"
+}

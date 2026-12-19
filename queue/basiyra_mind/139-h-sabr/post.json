@@ -1,0 +1,15 @@
+{
+  "type": "carousel",
+  "images": [
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/618790c7c178dda9f8eacf2c87cbba021b081c5a/carousel/139-h-sabr/01.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/618790c7c178dda9f8eacf2c87cbba021b081c5a/carousel/139-h-sabr/02.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/618790c7c178dda9f8eacf2c87cbba021b081c5a/carousel/139-h-sabr/03.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/618790c7c178dda9f8eacf2c87cbba021b081c5a/carousel/139-h-sabr/04.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/618790c7c178dda9f8eacf2c87cbba021b081c5a/carousel/139-h-sabr/05.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/618790c7c178dda9f8eacf2c87cbba021b081c5a/carousel/139-h-sabr/06.jpg"
+  ],
+  "caption": "O‘zbek xalq maqoli: \"Sabr tagi — sariq oltin\".\n\n\"Sabr tagi — sariq oltin\" (xalq maqoli): eng qimmat narsalar sabr bilan pishadi.\n\n👉 Varaqlang — davomi keyingi sahifalarda. Qaysi sahifa sizni hayratlantirdi? Izohda yozing.\n\n#hikmat #tasavvuf #adabiyot #maʼnaviyat #maqol #sabr",
+  "source": "139-h-sabr.json",
+  "palette": "chalk",
+  "not_before": "2026-12-20T06:15:00+00:00"
+}
