@@ -1,0 +1,76 @@
+{
+ "id": "006-osmon-kok",
+ "series": "Bolaga tushuntirgandek",
+ "title": [
+  "NEGA OSMON",
+  "KO‘K?"
+ ],
+ "theme": "day",
+ "cover": {
+  "text": [
+   "OSMON ASLIDA",
+   "KO‘K EMAS",
+   "QUYOSH OQ"
+  ],
+  "icons": [
+   "☀️",
+   "🌈"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "☀️",
+    "🌤️"
+   ],
+   "say": "Quyosh nuri oppoq. Unda nega osmon ko‘k?"
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "☀️",
+    "🌈"
+   ],
+   "label": "Oq nur = hamma\nranglar birga",
+   "say": "Oq nur aslida hamma ranglarning aralashmasi: qizil, sariq, yashil, ko‘k... Kamalak shuni ko‘rsatadi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "💨",
+    "🔵"
+   ],
+   "text": "Havo ko‘k nurni\nhar tomonga\nsochadi",
+   "say": "Nur havodan o‘tayotganda mayda havo zarralari ko‘k nurni boshqa ranglardan ko‘ra kuchliroq har tomonga sochib yuboradi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "👀",
+    "🔵"
+   ],
+   "label": "Shuning uchun\nhar tomon ko‘k",
+   "say": "Qaysi tomonga qarasang ham, ko‘zingga o‘sha sochilgan ko‘k nur keladi. Shuning uchun osmon ko‘k."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌅"
+   ],
+   "theme": "dusk",
+   "text": "Kechqurun yo‘l uzun\nko‘k sochilib ketadi\nqizil qoladi",
+   "say": "Kechqurun esa nur havodan ancha uzun yo‘l bosadi. Ko‘k yo‘lda sochilib tugaydi va bizga qizil bilan sariq yetib keladi."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🧒"
+   ],
+   "text": "Bolangiz yana\nnimani so‘raydi?",
+   "say": "Farzandingiz yana qanday savol beradi? Izohda yozing, keyingi videoni o‘shanga qilamiz."
+  }
+ ],
+ "caption": "Quyosh nuri oq — unda nega osmon ko‘k? ☀️\n\nHavo ko‘k nurni boshqa ranglardan ko‘ra kuchliroq sochadi. Kechqurun esa ko‘k yo‘lda sochilib tugaydi — qizil qoladi.\n\n👇 Farzandingiz yana qanday savol beradi? Izohda yozing.\n\n#soddatilda #ilm #fan #bolalar #qiziqarli"
+}

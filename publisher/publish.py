@@ -84,7 +84,7 @@ def publish_reel(acc, token, video, caption):
     size = video.stat().st_size
     c = http("POST", f"{GRAPH}/{acc['ig_user_id']}/media", {
         "media_type": "REELS", "upload_type": "resumable", "caption": caption,
-        "share_to_feed": "true", "access_token": token})
+        "share_to_feed": "true", "thumb_offset": "300", "access_token": token})
     cid = c["id"]
     up = c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{API}/{cid}"
     http("POST", up, data=video.read_bytes(), timeout=600, headers={

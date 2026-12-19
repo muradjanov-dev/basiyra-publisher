@@ -1,0 +1,74 @@
+{
+ "id": "007-yulduz-changi",
+ "series": "Tafakkur",
+ "title": [
+  "SEN YULDUZLARDAN",
+  "YASALGANSAN"
+ ],
+ "theme": "space",
+ "cover": {
+  "text": [
+   "QONINGDAGI TEMIR",
+   "YULDUZ ICHIDA",
+   "PISHGAN"
+  ],
+  "icons": [
+   "⭐",
+   "🩸"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "⭐",
+    "🧍"
+   ],
+   "say": "Qoningdagi temir milliardlab yil oldin bir yulduzning ichida paydo bo‘lgan."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "⭐",
+    "🔥"
+   ],
+   "label": "Yulduz —\nulkan pech",
+   "say": "Yulduzlar ichida shunday katta bosim va issiqlik borki, yengil atomlar qo‘shilib og‘irroq atomlarga aylanadi."
+  },
+  {
+   "type": "steps",
+   "items": [
+    "Kislorod — nafasimizda",
+    "Uglerod — har bir hujayramizda",
+    "Kalsiy — suyaklarimizda",
+    "Temir — qonimizda"
+   ],
+   "say": "Kislorod, uglerod, suyakdagi kalsiy, qondagi temir — bularning hammasi yulduzlar ichida yasalgan."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "💥",
+    "✨"
+   ],
+   "text": "Yulduz portladi\nchang koinotga\nsochildi",
+   "say": "Yulduz umri oxirida portlab, bu atomlarni koinotga sochib yubordi. Keyinchalik shu changdan Quyosh, Yer va biz paydo bo‘ldik."
+  },
+  {
+   "type": "quote",
+   "icon": "🌌",
+   "text": "Biz koinotning o‘zini anglashga urinayotgan bir bo‘lagimiz",
+   "say": "Demak, biz koinotning o‘zini anglashga urinayotgan bir bo‘lagimiz."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "⭐"
+   ],
+   "text": "Bu fikr seni\nnima his qildirdi?",
+   "say": "Bu fikr seni nima his qildirdi? Izohda yoz."
+  }
+ ],
+ "caption": "Qoningdagi temir milliardlab yil oldin bir yulduzning ichida paydo bo‘lgan. ⭐\n\nKislorod, uglerod, kalsiy, temir — tanangdagi ko‘p atomlar yulduzlar pechida yasalgan.\n\n👇 Bu fikr seni nima his qildirdi? Izohda yoz.\n\n#tafakkur #koinot #ilm #fan #yulduzlar"
+}

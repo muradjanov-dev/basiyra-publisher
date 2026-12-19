@@ -1,0 +1,75 @@
+{
+ "id": "005-xorazmiy",
+ "series": "Bizning olimlar",
+ "title": [
+  "ALGORITM SO‘ZI",
+  "QAYERDAN KELGAN?"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "HAR BIR TELEFONDA",
+   "XORAZMIYNING",
+   "ISMI BOR"
+  ],
+  "icons": [
+   "📱",
+   "📜"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "📱",
+    "💻",
+    "📜"
+   ],
+   "say": "Telefoningdagi har bir ilova ichida bir o‘zbek olimining ismi yashiringan."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "👳",
+    "📚"
+   ],
+   "label": "Muhammad\nal-Xorazmiy",
+   "say": "Bu — Muhammad ibn Muso al-Xorazmiy. U to‘qqizinchi asrda Bag‘doddagi Bayt ul-Hikmada ishlagan."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "📖"
+   ],
+   "text": "Al-jabr\n→ Algebra",
+   "say": "Uning “al-jabr” degan kitobidan butun bir fan — algebra o‘z nomini oldi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🔢"
+   ],
+   "text": "Al-Xorazmiy\n→ Algoritm",
+   "say": "Yevropada uning ismi lotincha “Algoritmi” deb yozilgan. Undan esa “algoritm” so‘zi kelib chiqdi."
+  },
+  {
+   "type": "steps",
+   "items": [
+    "Algoritm — aniq qadamlar ketma-ketligi",
+    "Choy damlash ham algoritm",
+    "Kompyuter faqat algoritm bilan ishlaydi"
+   ],
+   "say": "Algoritm — bu aniq qadamlar ketma-ketligi. Choy damlash ham algoritm. Kompyuter esa faqat shunday qadamlar bilan ishlaydi."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🧮"
+   ],
+   "text": "Xorazmiydan yana\nqaysi so‘z kelgan?",
+   "say": "Bilasizmi, Xorazmiy tufayli yana qaysi tushuncha butun dunyoga tarqalgan? Izohda yozing."
+  }
+ ],
+ "caption": "Telefoningdagi har bir ilova ichida bir o‘zbek olimining ismi yashiringan. 📜\n\nMuhammad al-Xorazmiy: “al-jabr” — algebra, “Algoritmi” — algoritm.\n\n👇 Xorazmiy tufayli yana nima dunyoga tarqalgan? Izohda yozing.\n\n#xorazmiy #bizningolimlar #algoritm #matematika #tarix #oʻzbekiston"
+}

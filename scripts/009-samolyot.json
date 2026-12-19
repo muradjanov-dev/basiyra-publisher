@@ -1,0 +1,76 @@
+{
+ "id": "009-samolyot",
+ "series": "Bolaga tushuntirgandek",
+ "title": [
+  "SAMOLYOT NEGA",
+  "QULAMAYDI?"
+ ],
+ "theme": "day",
+ "cover": {
+  "text": [
+   "400 TONNA",
+   "HAVODA QANDAY",
+   "TURADI?"
+  ],
+  "icons": [
+   "✈️",
+   "☁️"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "✈️",
+    "☁️"
+   ],
+   "say": "Katta yo‘lovchi samolyoti to‘rt yuz tonnadan ham og‘ir bo‘lishi mumkin. U havoda qanday turadi?"
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "🖐️",
+    "🚗"
+   ],
+   "label": "Qo‘lingni mashina\nderazasidan chiqar",
+   "say": "Mashinada ketayotib qo‘lingni derazadan chiqarib, sal qiyshaytirganmisan? Qo‘ling tepaga ko‘tariladi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "⬇️",
+    "💨"
+   ],
+   "text": "Qanot havoni\npastga itaradi",
+   "say": "Samolyot qanoti ham shunday: u ozgina qiyshiq turadi va katta tezlikda havoni pastga itaradi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "⬆️",
+    "✈️"
+   ],
+   "text": "Havo esa\nqanotni tepaga\nitaradi",
+   "say": "Havoni pastga itarsang, havo ham qanotni tepaga itaradi. Bu kuch samolyotni ko‘tarib turadi."
+  },
+  {
+   "type": "number",
+   "icon": "🛫",
+   "value": 250,
+   "unit": "km / soat",
+   "prefix": "~",
+   "label": "Ko‘tarilish uchun kerak bo‘lgan taxminiy tezlik",
+   "say": "Lekin buning uchun tezlik kerak. Katta samolyot taxminan soatiga ikki yuz ellik kilometr tezlikda yerdan uziladi."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🚀"
+   ],
+   "text": "Keyingi savol:\nraketa haqidami?",
+   "say": "Keyingi videoda raketa haqida gapiraymi? Izohda yozing."
+  }
+ ],
+ "caption": "400 tonnalik samolyot havoda qanday turadi? ✈️\n\nQanot havoni pastga itaradi — havo esa qanotni tepaga. Mashina derazasidan qo‘lingni chiqarganingda ham shu kuchni sezasan.\n\n👇 Keyingi video raketa haqida bo‘lsinmi? Izohda yozing.\n\n#soddatilda #samolyot #fizika #ilm #bolalar"
+}

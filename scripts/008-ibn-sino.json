@@ -1,0 +1,75 @@
+{
+ "id": "008-ibn-sino",
+ "series": "Bizning olimlar",
+ "title": [
+  "IBN SINO KITOBI",
+  "NECHA ASR O‘QILGAN?"
+ ],
+ "theme": "desk",
+ "cover": {
+  "text": [
+   "500 YIL",
+   "YEVROPA SHU KITOBDAN",
+   "O‘QIGAN"
+  ],
+  "icons": [
+   "📖",
+   "🩺"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "📖",
+    "🩺"
+   ],
+   "say": "Yevropa shifokorlari qariyb besh asr davomida bir buxorolik olimning kitobidan o‘qigan."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "👳",
+    "🌙"
+   ],
+   "label": "Abu Ali\nibn Sino",
+   "say": "Bu — Abu Ali ibn Sino. U to‘qqiz yuz sakson yilda Buxoro yaqinidagi Afshona qishlog‘ida tug‘ilgan."
+  },
+  {
+   "type": "number",
+   "icon": "📚",
+   "value": 5,
+   "unit": "jildlik «Tib qonunlari»",
+   "label": "Butun tibbiyot bilimi bir asarda",
+   "say": "Uning besh jildlik “Tib qonunlari” asari o‘sha davrdagi butun tibbiyot bilimini bir joyga jamladi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🏛️",
+    "🎓"
+   ],
+   "text": "Yevropa universitetlarida\nasosiy darslik",
+   "say": "Bu kitob lotin tiliga tarjima qilinib, Yevropa universitetlarida asrlar davomida asosiy darslik bo‘ldi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "⚗️",
+    "🧪"
+   ],
+   "text": "Har bir dorini\ntajriba bilan\nsinashni talab qilgan",
+   "say": "U “Tib qonunlari”da dorini qanday sinash kerakligi haqida aniq qoidalar yozgan: har bir davo tajriba va kuzatuv bilan tekshirilishi kerak."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📖"
+   ],
+   "text": "Ibn Sinoning yana\nqaysi asarini bilasiz?",
+   "say": "Ibn Sinoning yana qaysi asarini bilasiz? Izohda yozing."
+  }
+ ],
+ "caption": "Yevropa shifokorlari qariyb besh asr bir buxorolik olimning kitobidan o‘qigan. 📖\n\nIbn Sinoning “Tib qonunlari” lotin tiliga tarjima qilinib, Yevropa universitetlarida asosiy darslik bo‘lgan.\n\n👇 Ibn Sinoning yana qaysi asarini bilasiz? Izohda yozing.\n\n#ibnsino #bizningolimlar #tibbiyot #buxoro #tarix #oʻzbekiston"
+}

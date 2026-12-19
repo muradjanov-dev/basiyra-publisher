@@ -1,20 +1,77 @@
 {
-  "series": "Bizning olimlar",
-  "title": ["ULUGʻBEK 1018 YULDUZNI", "QANDAY SANAGAN?"],
-  "theme": "night",
-  "scenes": [
-    {"type": "hook", "icons": ["🌌", "📜", "⭐"],
-     "say": "Teleskop ixtiro qilinishidan ikki asr oldin, Samarqandda bir hukmdor osmondagi mingdan ortiq yulduzni ro‘yxatga olgan."},
-    {"type": "icons", "icons": ["👑", "🏛️"], "label": "Samarqand\nrasadxonasi",
-     "say": "Bu — Mirzo Ulug‘bek. U Samarqandda o‘sha davrning eng katta rasadxonalaridan birini qurdirdi."},
-    {"type": "number", "icon": "📐", "value": 40, "prefix": "~", "suffix": " M", "unit": "sekstant radiusi", "label": "Teleskop yo‘q — faqat ko‘z va aniq o‘lchov",
-     "say": "Uning ichida radiusi qariyb qirq metr bo‘lgan ulkan sekstant bor edi. Teleskop yo‘q, faqat ko‘z va aniq o‘lchov."},
-    {"type": "number", "icon": "⭐", "value": 1018, "unit": "yulduz", "label": "«Ziji jadidi Ko‘ragoniy» katalogi",
-     "say": "Ulug‘bek va uning olimlari bir ming o‘n sakkizta yulduzning osmondagi o‘rnini hisoblab chiqdi."},
-    {"type": "big", "icons": ["🗓️"], "text": "365 kun 6 soat\n10 daqiqa 8 soniya\nXato < 1 daqiqa",
-     "say": "U yil uzunligini ham o‘lchadi: uch yuz oltmish besh kun, olti soat, o‘n daqiqa, sakkiz soniya. Xatosi bir daqiqadan ham kam!"},
-    {"type": "cta", "icons": ["💬", "🌙"], "text": "Ulug‘bek haqida\nyana nimani bilasiz?",
-     "say": "Ulug‘bek haqida yana nimani bilasiz? Izohda yozing."}
+ "id": "002-ulugbek",
+ "series": "Bizning olimlar",
+ "title": [
+  "ULUGʻBEK 1018 YULDUZNI",
+  "QANDAY SANAGAN?"
+ ],
+ "theme": "night",
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "🌌",
+    "📜",
+    "⭐"
+   ],
+   "say": "Teleskop ixtiro qilinishidan ikki asr oldin, Samarqandda bir hukmdor osmondagi mingdan ortiq yulduzni ro‘yxatga olgan."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "👑",
+    "🏛️"
+   ],
+   "label": "Samarqand\nrasadxonasi",
+   "say": "Bu — Mirzo Ulug‘bek. U Samarqandda o‘sha davrning eng katta rasadxonalaridan birini qurdirdi."
+  },
+  {
+   "type": "number",
+   "icon": "📐",
+   "value": 40,
+   "prefix": "~",
+   "suffix": " M",
+   "unit": "sekstant radiusi",
+   "label": "Teleskop yo‘q — faqat ko‘z va aniq o‘lchov",
+   "say": "Uning ichida radiusi qariyb qirq metr bo‘lgan ulkan sekstant bor edi. Teleskop yo‘q, faqat ko‘z va aniq o‘lchov."
+  },
+  {
+   "type": "number",
+   "icon": "⭐",
+   "value": 1018,
+   "unit": "yulduz",
+   "label": "«Ziji jadidi Ko‘ragoniy» katalogi",
+   "say": "Ulug‘bek va uning olimlari bir ming o‘n sakkizta yulduzning osmondagi o‘rnini hisoblab chiqdi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🗓️"
+   ],
+   "text": "365 kun 6 soat\n10 daqiqa 8 soniya\nXato < 1 daqiqa",
+   "say": "U yil uzunligini ham o‘lchadi: uch yuz oltmish besh kun, olti soat, o‘n daqiqa, sakkiz soniya. Xatosi bir daqiqadan ham kam!"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🌙"
+   ],
+   "text": "Ulug‘bek haqida\nyana nimani bilasiz?",
+   "say": "Ulug‘bek haqida yana nimani bilasiz? Izohda yozing."
+  }
+ ],
+ "caption": "Teleskopdan 200 yil oldin Mirzo Ulug‘bek Samarqanddagi rasadxonasida 1018 ta yulduzning o‘rnini hisoblab chiqqan. 🌌\n\nYil uzunligini esa 365 kun 6 soat 10 daqiqa 8 soniya deb o‘lchagan — xatosi bir daqiqadan kam.\n\n👇 Ulug‘bek haqida yana nimani bilasiz? Izohda yozing.\n\n#ulugbek #bizningolimlar #samarqand #tarix #astronomiya #ilm #oʻzbekiston",
+ "cover": {
+  "text": [
+   "TELESKOPSIZ",
+   "1018 YULDUZ",
+   "SANAGAN ODAM"
   ],
-  "caption": "Teleskopdan 200 yil oldin Mirzo Ulug‘bek Samarqanddagi rasadxonasida 1018 ta yulduzning o‘rnini hisoblab chiqqan. 🌌\n\nYil uzunligini esa 365 kun 6 soat 10 daqiqa 8 soniya deb o‘lchagan — xatosi bir daqiqadan kam.\n\n👇 Ulug‘bek haqida yana nimani bilasiz? Izohda yozing.\n\n#ulugbek #bizningolimlar #samarqand #tarix #astronomiya #ilm #oʻzbekiston"
+  "icons": [
+   "🌌",
+   "⭐"
+  ],
+  "highlight": 1
+ }
 }

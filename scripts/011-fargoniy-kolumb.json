@@ -1,0 +1,87 @@
+{
+ "id": "011-fargoniy-kolumb",
+ "series": "Bizning olimlar",
+ "title": [
+  "KOLUMB QAYSI",
+  "O‘ZBEK OLIMINI O‘QIGAN?"
+ ],
+ "theme": "sea",
+ "cover": {
+  "text": [
+   "AMERIKA",
+   "BIR O‘ZBEK OLIMI",
+   "TUFAYLI TOPILDIMI?"
+  ],
+  "icons": [
+   "⛵",
+   "🗺️"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "⛵",
+    "🗺️"
+   ],
+   "say": "Kolumb Amerikaga suzib ketishdan oldin bir farg‘onalik olimning hisob-kitoblarini o‘qigan."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "👳",
+    "🔭"
+   ],
+   "label": "Ahmad\nal-Farg‘oniy",
+   "theme": "night",
+   "say": "Bu — Ahmad al-Farg‘oniy. To‘qqizinchi asrda yashagan astronom. Uning kitobi Yevropada lotin tilida keng o‘qilgan."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌍",
+    "📏"
+   ],
+   "text": "Yer aylanasini\nhisoblagan",
+   "say": "Al-Farg‘oniy Yer aylanasining uzunligini arab millarida hisoblab bergan."
+  },
+  {
+   "type": "compare",
+   "a": {
+    "label": "Arab mili",
+    "value": 1.97,
+    "text": "≈ 1,97",
+    "unit": "km",
+    "icon": "📏"
+   },
+   "b": {
+    "label": "Rim mili",
+    "value": 1.48,
+    "text": "≈ 1,48",
+    "unit": "km",
+    "icon": "📐"
+   },
+   "badge": "XATO KOLUMBDA",
+   "say": "Lekin Kolumb arab milini qisqaroq Rim mili deb o‘ylab qolgan. Natijada Yerni ancha kichik deb hisoblagan."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🏝️",
+    "⛵"
+   ],
+   "text": "Osiyo yaqin deb\no‘ylab suzdi\nva Amerikani topdi",
+   "say": "Osiyo yaqin deb o‘ylab g‘arbga suzib ketdi va yo‘lda Amerikaga duch keldi."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🗺️"
+   ],
+   "text": "Bu tarixni\nbilarmidingiz?",
+   "say": "Bu tarixni oldin bilarmidingiz? Izohda yozing."
+  }
+ ],
+ "caption": "Kolumb Amerikaga suzishdan oldin farg‘onalik olim al-Farg‘oniyning hisob-kitoblarini o‘qigan. ⛵\n\nLekin u arab milini qisqaroq Rim mili deb o‘ylab, Yerni kichik hisoblagan — Osiyo yaqin deb suzib, Amerikaga duch kelgan.\n\n👇 Bu tarixni bilarmidingiz? Izohda yozing.\n\n#alfargoniy #bizningolimlar #kolumb #tarix #astronomiya #oʻzbekiston"
+}

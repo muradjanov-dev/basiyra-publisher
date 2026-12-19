@@ -1,0 +1,84 @@
+{
+ "id": "004-kor-nuqta",
+ "series": "Tafakkur",
+ "title": [
+  "MIYANG SENI",
+  "ALDAYAPTI"
+ ],
+ "theme": "dusk",
+ "cover": {
+  "text": [
+   "KO‘ZINGDA",
+   "TESHIK BOR",
+   "VA SEN BILMAYSAN"
+  ],
+  "icons": [
+   "👁️",
+   "🧠"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "👁️",
+    "🧠"
+   ],
+   "say": "Hozir ko‘rib turgan dunyongda bir teshik bor. Lekin sen uni hech qachon ko‘rmaysan."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "👁️",
+    "🔌"
+   ],
+   "label": "Ko‘r nuqta",
+   "say": "Har bir ko‘zda ko‘ruv nervi chiqib ketadigan joy bor. U yerda yorug‘likni sezadigan hujayra yo‘q. Bu — ko‘r nuqta."
+  },
+  {
+   "type": "steps",
+   "items": [
+    "Chap ko‘zingni yum",
+    "O‘ng ko‘z bilan plyusga qara",
+    "Telefonni sekin yaqinlashtir",
+    "Qora doira bir lahza yo‘qoladi"
+   ],
+   "say": "Sinab ko‘r: chap ko‘zingni yumasan, o‘ng ko‘zing bilan faqat plyusga qaraysan va telefonni sekin yaqinlashtirasan."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "➕",
+    "⚫"
+   ],
+   "spread": 620,
+   "label": "Plyusga qara",
+   "say": "Mana belgilar. Hozir sinab ko‘r: plyusga tikilib, telefonni sekin yaqinlashtir. Bir masofada qora doira g‘oyib bo‘ladi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🧠",
+    "🎨"
+   ],
+   "text": "Miya bo‘shliqni\no‘zi chizib\nto‘ldiradi",
+   "say": "Unda nega teshikni ko‘rmaymiz? Chunki miya bo‘shliqni atrofdagi rangga qarab o‘zi chizib to‘ldiradi."
+  },
+  {
+   "type": "quote",
+   "icon": "🤔",
+   "text": "Biz dunyoni boricha emas, miyamiz chizgandek ko‘ramiz",
+   "say": "Demak, biz dunyoni boricha emas, miyamiz chizib bergandek ko‘ramiz."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "👁️"
+   ],
+   "text": "Belgi yo‘qoldimi?",
+   "say": "Senda belgi yo‘qoldimi? Izohda yoz."
+  }
+ ],
+ "caption": "Ko‘zingda teshik bor — va sen uni hech qachon ko‘rmaysan. 👁️\n\nBu ko‘r nuqta: miya bo‘shliqni o‘zi chizib to‘ldiradi. Biz dunyoni boricha emas, miyamiz chizgandek ko‘ramiz.\n\n👇 Sinab ko‘rdingmi? Belgi yo‘qoldimi? Izohda yoz.\n\n#tafakkur #miya #psixologiya #ilm #qiziqarli"
+}

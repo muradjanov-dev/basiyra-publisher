@@ -1,0 +1,77 @@
+{
+ "id": "003-internet",
+ "series": "Bolaga tushuntirgandek",
+ "title": [
+  "INTERNET QANDAY",
+  "ISHLAYDI?"
+ ],
+ "theme": "day",
+ "cover": {
+  "text": [
+   "XABARING",
+   "OKEAN TUBIDAN",
+   "O‘TADI"
+  ],
+  "icons": [
+   "📱",
+   "🌊"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "📱",
+    "🌐",
+    "💌"
+   ],
+   "say": "Do‘stingga “salom” deb yozding. Bir soniyadan kam vaqtda u yetib bordi. Qanday qilib?"
+  },
+  {
+   "type": "steps",
+   "items": [
+    "Xabar mayda bo‘lakchalarga bo‘linadi",
+    "Har bo‘lakka manzil yoziladi",
+    "Bo‘laklar turli yo‘llar bilan yuguradi",
+    "Oxirida yana bitta xabarga yig‘iladi"
+   ],
+   "say": "Xabaring mayda bo‘lakchalarga bo‘linadi. Har biriga xuddi xatdagidek manzil yoziladi. Ular turli yo‘llardan yugurib, oxirida yana bitta xabarga yig‘iladi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "🌊",
+    "🐟",
+    "🔌"
+   ],
+   "label": "Okean tubidagi\nkabellar",
+   "say": "Davlatlar orasidagi internetning deyarli hammasi sun’iy yo‘ldosh orqali emas, okean tubidagi kabellar orqali o‘tadi."
+  },
+  {
+   "type": "number",
+   "icon": "⚡",
+   "value": 200000,
+   "unit": "km / soniya",
+   "label": "Shisha tola ichida yorug‘lik tezligi",
+   "say": "Kabel ichidagi shisha toladan xabaring yorug‘lik bo‘lib uchadi: soniyasiga qariyb ikki yuz ming kilometr."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌍"
+   ],
+   "text": "Yerni aylanib\nchiqishga\n0,2 soniya",
+   "say": "Bu tezlikda yorug‘lik Yerni bir marta aylanib chiqishga atigi soniyaning beshdan biricha vaqt sarflaydi."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🤔"
+   ],
+   "text": "Yana nimani\nsodda tushuntiray?",
+   "say": "Yana qaysi murakkab narsani sodda tushuntiray? Izohda yozing."
+  }
+ ],
+ "caption": "Do‘stingga “salom” deb yozding — u bir soniyadan kam vaqtda yetib bordi. Qanday qilib? 🌐\n\nXabar bo‘laklarga bo‘linadi, manzil oladi va okean tubidagi kabellar orqali yorug‘lik bo‘lib uchadi.\n\n👇 Yana qaysi murakkab narsani sodda tushuntiray? Izohda yozing.\n\n#internet #soddatilda #ilm #fan #bilim #oʻzbekiston"
+}

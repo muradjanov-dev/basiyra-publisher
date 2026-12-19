@@ -1,0 +1,78 @@
+{
+ "id": "010-bir-foiz",
+ "series": "Tafakkur",
+ "title": [
+  "1% QOIDASI",
+  "SENI O‘ZGARTIRADI"
+ ],
+ "theme": "dusk",
+ "cover": {
+  "text": [
+   "HAR KUNI 1%",
+   "YIL OXIRIDA",
+   "37 BAROBAR"
+  ],
+  "icons": [
+   "📈",
+   "🌱"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "📈",
+    "🌱"
+   ],
+   "say": "Har kuni atigi bir foiz yaxshilansang, bir yildan keyin qanday bo‘lasan?"
+  },
+  {
+   "type": "number",
+   "icon": "📈",
+   "value": 37.8,
+   "decimals": 1,
+   "suffix": "×",
+   "unit": "1,01 ^ 365",
+   "label": "Har kuni 1% yaxshilansang",
+   "say": "Matematika javob beradi: bir butun yuzdan bir sonini uch yuz oltmish besh marta ko‘paytirsang, taxminan o‘ttiz yetti barobar bo‘ladi."
+  },
+  {
+   "type": "number",
+   "icon": "📉",
+   "value": 0.026,
+   "from": 1,
+   "decimals": 3,
+   "suffix": "×",
+   "unit": "0,99 ^ 365",
+   "label": "Har kuni 1% yomonlashsang",
+   "say": "Har kuni bir foiz yomonlashsang-chi? Yil oxirida boshlang‘ich holatingning atigi ikki yarim foizga yaqini qoladi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🧱"
+   ],
+   "text": "Bir kunda farq\nko‘rinmaydi\nbir yilda — hammasi",
+   "say": "Bir kunda farq deyarli ko‘rinmaydi. Lekin bir yilda bu farq hayotingni butunlay o‘zgartiradi."
+  },
+  {
+   "type": "steps",
+   "items": [
+    "Kuniga 10 bet kitob",
+    "Kuniga 5 ta yangi so‘z",
+    "Kuniga 15 daqiqa yurish"
+   ],
+   "say": "Masalan: kuniga o‘n bet kitob, beshta yangi so‘z yoki o‘n besh daqiqa yurish."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🌱"
+   ],
+   "text": "Sening 1% odating\nqaysi bo‘ladi?",
+   "say": "Sening bir foizlik odating qaysi bo‘ladi? Izohda yoz."
+  }
+ ],
+ "caption": "Har kuni atigi 1% yaxshilansang — bir yilda 37 barobar. Har kuni 1% yomonlashsang — atigi 2,6% qoladi. 📈\n\nBir kunda farq ko‘rinmaydi. Bir yilda — hammasi.\n\n👇 Sening 1% odating qaysi bo‘ladi? Izohda yoz.\n\n#tafakkur #odat #rivojlanish #motivatsiya #oʻzbekiston"
+}
