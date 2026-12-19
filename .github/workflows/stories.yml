@@ -1,0 +1,40 @@
+name: Daily story
+
+# Kuniga 1 ta story — so'nggi 24 soatdagi eng qiziq reel uchun (ticker 21:47 Toshkent vaqtida ishga tushiradi).
+on:
+  workflow_dispatch:
+  push:
+    paths: [".story-now"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  story:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
+          pip install -q --upgrade edge-tts playwright numpy
+      - name: Make and publish the story
+        env:
+          IG_TOKEN_MAIN: ${{ secrets.IG_TOKEN_MAIN }}
+        run: python producer/story.py
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "publisher-bot"
+          git config user.email "publisher-bot@users.noreply.github.com"
+          [ -e state ] && git add -A state; true
+          git diff --cached --quiet || (git commit -m "Story state" && git pull --rebase -q && git push)

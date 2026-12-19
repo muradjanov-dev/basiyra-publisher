@@ -80,11 +80,12 @@ def next_item(name):
     return None
 
 
-def publish_reel(acc, token, video, caption):
+def publish_reel(acc, token, video, caption, story=False):
     size = video.stat().st_size
-    c = http("POST", f"{GRAPH}/{acc['ig_user_id']}/media", {
+    params = {"media_type": "STORIES", "upload_type": "resumable", "access_token": token} if story else {
         "media_type": "REELS", "upload_type": "resumable", "caption": caption,
-        "share_to_feed": "true", "thumb_offset": "300", "access_token": token})
+        "share_to_feed": "true", "thumb_offset": "300", "access_token": token}
+    c = http("POST", f"{GRAPH}/{acc['ig_user_id']}/media", params)
     cid = c["id"]
     up = c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{API}/{cid}"
     http("POST", up, data=video.read_bytes(), timeout=600, headers={

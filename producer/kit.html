@@ -272,6 +272,27 @@ function post(t){let si=0;while(si<D.length-1&&t>=T0[si+1])si++;const ut=t-T0[si
  if(s.type==='number'){const e=ut-1.9;if(e>0&&e<.25){z+=.03*(1-e/.25)}}
  if(z!==1||dx||dy){fx.drawImage(cv,0,0);c.save();c.translate(W/2+dx,H/2+dy);c.scale(z,z);c.drawImage(FX,-W/2,-H/2);c.restore()}
  if(S.style!=='kinetic'&&!(S.cover&&t<COVER)){const p=cl(t/TOT);c.fillStyle='rgba(0,0,0,.35)';c.fillRect(0,0,W,12);c.fillStyle='#ffd21f';c.fillRect(0,0,W*p,12)}}
+
+/* ---------- STORY: 1 ta kunlik story — kunning eng qiziq videosi ---------- */
+let SC_=null;
+window.storySetup=(script,cfg)=>{S=script;SC_=cfg;D=[8];CAP=[[]];T0=[0];TOT=8;TH=THEMES[S.theme]||THEMES.night;covReady=false};
+function storyDraw(t){const K=S.style==='kinetic';
+ if(!covReady){const m=c;c=COV.getContext('2d');if(K)kcover();else cover(0);c=m;covReady=true}
+ // fon: muqovaning xira, kattalashtirilgan nusxasi
+ c.save();c.filter='blur(18px) brightness(.55)';c.drawImage(COV,-80,-140,W+160,H+280);c.restore();
+ // markazda muqova kartasi
+ const a=back(cl(t/.6)),sc=.62*(.85+.15*a)*(1+.015*Math.sin(t*2.2));c.save();c.translate(W/2,900);c.rotate(-.03+.01*Math.sin(t*1.5));c.scale(sc,sc);
+ c.shadowColor='rgba(0,0,0,.55)';c.shadowBlur=50;c.shadowOffsetY=24;rr(-W/2,-H/2,W,H,40);c.fillStyle='#000';c.fill();c.shadowColor='transparent';c.save();rr(-W/2,-H/2,W,H,40);c.clip();c.drawImage(COV,-W/2,-H/2);c.restore();c.restore();
+ // yuqori yozuv
+ const ta=cl((t-.3)/.4);c.save();c.globalAlpha=ta;c.font='700 44px "Fira Sans"';const tag=SC_.tag||'🔥 BUGUNNING ENG QIZIQ VIDEOSI';const tw=c.measureText(tag).width+60;c.fillStyle='#e0342a';rr(W/2-tw/2,150,tw,80,16);c.fill();c.fillStyle='#fff';c.textAlign='center';c.fillText(tag,W/2,205);c.restore();
+ if(SC_.stat){c.save();c.globalAlpha=cl((t-.7)/.4);c.font='700 40px "Fira Sans"';c.fillStyle='#fff';c.textAlign='center';c.fillText(SC_.stat,W/2,290);c.restore()}
+ // pastki chaqiruv
+ const ba=cl((t-1.2)/.4),bob=Math.sin(t*5)*10;c.save();c.globalAlpha=ba;c.textAlign='center';
+ stroked(SC_.cta||'To‘liq videoni profilda ko‘ring',W/2,1560,'64px Anton','#ffd21f',14,ba);
+ if(SC_.dm){c.font='700 44px "Fira Sans"';const t2=`Izohga «${SC_.dm}» deb yozing — sirni DM’ga yuboramiz 📩`;const w2=Math.min(1000,c.measureText(t2).width+50);c.fillStyle='rgba(0,0,0,.6)';rr(W/2-w2/2,1610,w2,76,16);c.fill();c.fillStyle='#fff';c.fillText(t2,W/2,1662,960)}
+ c.strokeStyle='#ffd21f';c.lineWidth=12;c.lineCap='round';const ay=1770+bob;c.beginPath();c.moveTo(W/2-46,ay);c.lineTo(W/2,ay-46);c.lineTo(W/2+46,ay);c.stroke();c.restore();
+ c.fillStyle='rgba(255,255,255,.85)';c.font='600 34px "Fira Sans"';c.textAlign='center';c.fillText('@basiyra_mind',W/2,1860)}
+window.storyFrame=t=>{storyDraw(t);return cv.toDataURL('image/jpeg',.9)};
 window.frame=t=>{draw(t);post(t);return cv.toDataURL('image/jpeg',.9)};
 window.TOTAL=()=>TOT;
 Promise.all([document.fonts.load('100px Anton'),document.fonts.load('600 50px "Fira Sans"'),document.fonts.load('700 50px "Fira Sans"'),document.fonts.load('italic 50px "Crimson Text"'),document.fonts.load('900 50px Fraunces','aŝ‘'),document.fonts.load('700 50px Poppins'),document.fonts.load(`50px ${EMO}`,'🔭')]).then(()=>document.fonts.ready).then(()=>window.READY=true);
