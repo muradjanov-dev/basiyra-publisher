@@ -1,11 +1,19 @@
 {
   "eleven": {
-    "only_story": true,
+    "only_story": false,
     "model": "eleven_v3",
     "language_code": "uz",
     "male": [],
     "female": [],
-    "settings": {"stability": 0.5, "similarity_boost": 0.8, "style": 0.2, "use_speaker_boost": true}
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.8,
+      "style": 0.2,
+      "use_speaker_boost": true
+    }
   },
-  "edge": {"male": "uz-UZ-SardorNeural", "female": "uz-UZ-MadinaNeural"}
+  "edge": {
+    "male": "uz-UZ-SardorNeural",
+    "female": "uz-UZ-MadinaNeural"
+  }
 }

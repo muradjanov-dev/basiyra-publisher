@@ -1,4 +1,4 @@
-name: Ticker (hourly publish + DM every 10 min)
+name: Ticker (publish every 3h + DM every 10 min)
 
 # GitHub "schedule" ishonchsiz bo'lgani uchun: bu ish ~5.5 soat ishlaydi, har soat xx:17 da
 # "Instagram publish"ni, har 10 daqiqada "Comment → DM"ni ishga tushiradi, oxirida o'zini qayta yoqadi.
@@ -35,7 +35,8 @@ jobs:
           last_pub=""; last_story=""; last_pre=""
           while [ $(date +%s) -lt $end ]; do
             M=$(date -u +%-M); H=$(date -u +%H)
-            if [ "$M" -ge 17 ] && [ "$M" -lt 27 ] && [ "$last_pub" != "$H" ]; then
+            # har 3 soatda: UTC 0,3,...,21 = Toshkent 05,08,11,14,17,20,23,02 (20:17 — serial qismi)
+            if [ "$M" -ge 17 ] && [ "$M" -lt 27 ] && [ "$last_pub" != "$H" ] && [ $(( 10#$H % 3 )) -eq 0 ]; then
               dispatch publish.yml '{"ref":"main","inputs":{"mode":"publish"}}'; last_pub=$H
             fi
             if [ $(( M % 10 )) -eq 5 ]; then dispatch dm.yml '{"ref":"main"}'; fi

@@ -3,7 +3,7 @@ name: Instagram publish
 on:
   schedule:
     # Har soatda, Toshkent vaqti bilan xx:17 — kuniga 24 ta post (20:17 — hikoya qismi)
-    - cron: "17 * * * *"
+    - cron: "17 */3 * * *"
   push:
     paths: [".publish-now", ".preview-now"]
   workflow_dispatch:
