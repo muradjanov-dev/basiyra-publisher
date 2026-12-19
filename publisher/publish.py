@@ -101,9 +101,16 @@ def _publish_once(acc, token, video, caption, story=False):
     c = http("POST", f"{GRAPH}/{acc['ig_user_id']}/media", params)
     cid = c["id"]
     up = c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{API}/{cid}"
-    http("POST", up, data=video.read_bytes(), timeout=600, headers={
-        "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size),
-        "Content-Type": "application/octet-stream"})
+    try:
+        http("POST", up, data=video.read_bytes(), timeout=600, headers={
+            "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size),
+            "Content-Type": "application/octet-stream"})
+    except RuntimeError as e:
+        try:
+            st = http("GET", f"{GRAPH}/{cid}", {"fields": "status_code,status", "access_token": token})
+        except RuntimeError as e2:
+            st = str(e2)[:200]
+        raise RuntimeError(f"{e} | konteyner holati: {st}") from None
     for _ in range(60):  # 10 daqiqagacha kutadi
         st = http("GET", f"{GRAPH}/{cid}", {"fields": "status_code,status", "access_token": token})
         code = st.get("status_code")
