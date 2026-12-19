@@ -227,7 +227,16 @@ const boil=t=>Math.floor(t*8); // collage "on-twos" jitter
 const jit=(t,i)=>Math.sin(boil(t)*12.9898+i*78.233)*.025;
 function icons(list,cx,cy,size,ut,spread=340,delay=.18){const n=list.length;list.forEach((e,i)=>{const k=back((ut-.1-i*delay)/.55);
  const x=cx+(i-(n-1)/2)*spread,y=cy+Math.sin(ut*2+i)*10+(i%2?24:-10);sticker(e,x,y,size,cl((ut-.1-i*delay)/.25),jit(ut,i)+(i-(n-1)/2)*.06,.3+.7*k)})}
+function eyeMark(x,y,r,ut,col){const op=eo(cl(ut/.5)),bl=ut>1.2&&ut<1.36?.15:1;c.save();c.translate(x,y);c.lineWidth=r*.09;c.strokeStyle=col;c.lineCap='round';
+ c.beginPath();c.moveTo(-r,0);c.quadraticCurveTo(0,-r*.9*op*bl,r,0);c.quadraticCurveTo(0,r*.9*op*bl,-r,0);c.stroke();
+ if(op*bl>.3){c.fillStyle=col;c.beginPath();c.arc(0,0,r*.3,0,TAU);c.fill();c.fillStyle='rgba(255,255,255,.85)';c.beginPath();c.arc(-r*.1,-r*.1,r*.08,0,TAU);c.fill()}
+ const sm=eo(cl((ut-.55)/.4));if(sm>0){c.beginPath();c.arc(0,r*.55,r*.75,Math.PI*(.5-.32*sm),Math.PI*(.5+.32*sm));c.stroke()}c.restore()}
 const SC={
+ brand(s,ut){c.fillStyle='rgba(6,6,14,.55)';c.fillRect(0,0,W,H);const k=back(cl((ut-.05)/.5));
+  eyeMark(W/2,720,150*(.8+.2*k),ut,HL);
+  c.save();c.globalAlpha=cl((ut-.35)/.35);c.textAlign='center';c.fillStyle='#fff';c.font=`110px ${HF}`;c.fillText('BASIYRA MIND',W/2,1040);
+  c.font='italic 62px "Crimson Text"';c.fillStyle=HL;c.fillText('qalb ko‘zi bilan ko‘ring',W/2,1130);c.restore();
+  const a=cl((ut-.9)/.3);if(a>0){c.save();c.globalAlpha=a;c.font='700 40px "Fira Sans"';const tx='Obuna bo‘ling ✨',w=c.measureText(tx).width+70;c.translate(W/2,1290);c.fillStyle='#c8372d';rr(-w/2,-42,w,72,36);c.fill();c.fillStyle='#fff';c.textAlign='center';c.fillText(tx,0,12);c.restore()}},
  hook(s,ut,d){const ic=s.icons||[];if(!act(s,ut,d,840,false))icons(ic.slice(0,3),W/2,860,ic.length>1?250:380,ut,330);
   if(s.text){const lines=s.text.split('\n');const fs=fitFont(lines,120,960);lines.forEach((l,i)=>stroked(l,W/2,1250+i*(fs+18),`${fs}px ${HF}`,i?HL:'#fff',18,cl((ut-.5)/.3)))}},
  icons(s,ut,d){const ic=s.icons||[];if(!act(s,ut,d,760,false))icons(ic,W/2,820,ic.length>2?220:300,ut,s.spread||(ic.length>2?300:380));
@@ -348,8 +357,8 @@ function draw(t){const K=S.style==='kinetic';if(S.cover&&t<COVER){K?kcover():cov
  const z=1+.035*(ut/d);c.save();c.translate(W/2,H/2);c.scale(z,z);c.translate(-W/2,-H/2);bg(t,s.theme||S.theme);c.restore();
  if(TH.paper&&!s.theme){}
  if(S.layout!=='cards'&&['hook','icons','big','steps','quote'].includes(s.type))stage(s,ut,d);else (SC[s.type]||SC.big)(s,ut,d);
- const first=si===0;if(s.type!=='cta'&&s.type!=='cliff')header(1,!first||ut>1e9);badge(1);
- if(s.type!=='cta'&&!(s.type==='cliff'&&ut>Math.max(.8,d-1.5)))caption(si,ut-(S.lead||.25));
+ const first=si===0;if(s.type!=='cta'&&s.type!=='cliff'&&s.type!=='brand')header(1,!first||ut>1e9);if(s.type!=='brand')badge(1);
+ if(s.type!=='cta'&&s.type!=='brand'&&!(s.type==='cliff'&&ut>Math.max(.8,d-1.5)))caption(si,ut-(S.lead||.25));
  grade();
  const fi=cl(ut/.25),fo=cl((d-ut)/.25);
  if(si===0&&S.cover&&t<COVER+CX){if(!covReady){const m=c;const g=COV.getContext('2d');c=g;cover(0);c=m;covReady=true}c.globalAlpha=1-cl((t-COVER)/CX);c.drawImage(COV,0,0);c.globalAlpha=1}
@@ -384,7 +393,10 @@ function storyDraw(t){const K=S.style==='kinetic';
  c.strokeStyle=HL;c.lineWidth=12;c.lineCap='round';const ay=1770+bob;c.beginPath();c.moveTo(W/2-46,ay);c.lineTo(W/2,ay-46);c.lineTo(W/2+46,ay);c.stroke();c.restore();
  c.fillStyle='rgba(255,255,255,.85)';c.font='600 34px "Fira Sans"';c.textAlign='center';c.fillText('@basiyra_mind',W/2,1860)}
 window.storyFrame=t=>{storyDraw(t);return cv.toDataURL('image/jpeg',.9)};
-window.frame=t=>{draw(t);post(t);look(t);return cv.toDataURL('image/jpeg',.9)};
+function handle(){c.save();c.textAlign='center';c.font='600 30px "Fira Sans"';const tx='b a s i y r a _ m i n d';c.shadowColor='rgba(0,0,0,.55)';c.shadowBlur=8;
+ c.fillStyle='rgba(255,255,255,.78)';c.fillText(tx,W/2+18,70);const w=c.measureText(tx).width;c.strokeStyle='rgba(255,255,255,.78)';c.lineWidth=2.6;c.lineCap='round';const ex=W/2-w/2-14,ey=60;
+ c.beginPath();c.moveTo(ex-16,ey);c.quadraticCurveTo(ex,ey-13,ex+16,ey);c.quadraticCurveTo(ex,ey+13,ex-16,ey);c.stroke();c.fillStyle='rgba(255,255,255,.85)';c.beginPath();c.arc(ex,ey,4.5,0,TAU);c.fill();c.restore()}
+window.frame=t=>{draw(t);post(t);look(t);handle();return cv.toDataURL('image/jpeg',.9)};
 window.TOTAL=()=>TOT;
 Promise.all([document.fonts.load('100px Anton'),document.fonts.load('600 50px "Fira Sans"'),document.fonts.load('700 50px "Fira Sans"'),document.fonts.load('italic 50px "Crimson Text"'),document.fonts.load('900 50px Fraunces','aŝ‘'),document.fonts.load('700 50px Poppins'),document.fonts.load(`50px ${EMO}`,'🔭')]).then(()=>document.fonts.ready).then(()=>window.READY=true);
 </script></body></html>

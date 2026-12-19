@@ -31,6 +31,36 @@ def compose(prompt, ms, out):
         out.write_bytes(f.read())
 
 
+STINGS = [
+    ("brand-sting-1", "Warm magical brand logo sting: a soft ney flute note rising into a bright chime sparkle, gentle and memorable, 2 seconds"),
+    ("brand-sting-2", "Short uplifting sonic logo: plucked dutar arpeggio ending on a shimmering bell, friendly and warm, 2 seconds"),
+    ("brand-sting-3", "Elegant sonic logo: soft whoosh into a glowing crystal chime with a tiny smile-like rising note, 2 seconds"),
+]
+
+
+def stings():
+    import subprocess
+    key = os.environ["ELEVENLABS_API_KEY"].strip(); sfx = ROOT / "sfx"; idx_p = sfx / "index.json"; idx = json.loads(idx_p.read_text())
+    lst = idx.setdefault("brand", [])
+    for slug, prompt in STINGS:
+        wav = sfx / f"{slug}.wav"
+        if not wav.exists():
+            body = {"text": prompt, "duration_seconds": 2.4, "prompt_influence": 0.6}
+            r = urllib.request.Request("https://api.elevenlabs.io/v1/sound-generation", data=json.dumps(body).encode(), method="POST",
+                                       headers={"xi-api-key": key, "Content-Type": "application/json"})
+            try:
+                with urllib.request.urlopen(r, timeout=300) as f:
+                    (sfx / f"{slug}.mp3").write_bytes(f.read())
+            except urllib.error.HTTPError as e:
+                print("sting xatosi:", e.code, e.read().decode()[:200]); continue
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(sfx / f"{slug}.mp3"), "-ac", "1", "-ar", "48000", str(wav)], check=True)
+            (sfx / f"{slug}.mp3").unlink()
+            print("sting:", slug)
+        if not any(x["file"] == wav.name for x in lst):
+            lst.append({"file": wav.name, "sync": 0, "dur": 2.4})
+    idx_p.write_text(json.dumps(idx, ensure_ascii=False, indent=1))
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     idx_p = ROOT / "music" / "index.json"; idx = json.loads(idx_p.read_text())
@@ -54,4 +84,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if "--stings" in sys.argv:
+        stings()
+    else:
+        main()

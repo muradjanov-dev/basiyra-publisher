@@ -1,4 +1,6 @@
 {
   "dm": true,
-  "_izoh": "dm=true bo'lganda kalit so'zli CTA videolarga qo'shiladi. Faqat token'ga instagram_manage_comments va instagram_manage_messages ruxsatlari berilgach yoqing."
+  "_izoh": "dm=true bo'lganda kalit so'zli CTA videolarga qo'shiladi. Faqat token'ga instagram_manage_comments va instagram_manage_messages ruxsatlari berilgach yoqing.",
+  "brand_card": true,
+  "tagline_say": "Basiyra mind. Qalb ko‘zi bilan ko‘ring."
 }

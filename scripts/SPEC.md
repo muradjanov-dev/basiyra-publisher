@@ -92,3 +92,11 @@ gap pufagida chiqadi, `icons` belgilari personaj yonida, `act` esa harakatni ko'
 - har ssenariyda kamida 3 ta sahnaga `act` qo'ying (sayohat, yozish, qurish, o'sish, uchish, aylanish va h.k.);
 - `big.text` qisqa bo'lsin (2–3 qator, har biri ≤ 22 belgi) — bu personajning gapi;
 - ixtiyoriy `"actor": "scholar|child|guide"` (bo'lmasa seriyaga qarab tanlanadi).
+
+## Hissiyot va tabassum (brend esda qolsin)
+Har ssenariyda hissiyot yo'li bo'lsin: **qiziqish → hayrat → iliqlik yoki tabassum**.
+- Kamida bitta yengil, samimiy hazil yoki kutilmagan qiyos (masalan: «Xorazmiy bugun yashaganida, telefoningiz unga mualliflik haqi to'lardi 😄»). Masxara yo'q, hech kimni kamsitmaslik.
+- Bitta iliq lahza: tomoshabinni o'zi bilan bog'lash («Siz ham shunday qilasiz-ku…», «Ehtimol, sizning bobongiz ham…»).
+- Oxirgi gap — yaxshi kayfiyat qoldiradigan, o'ylantiradigan yoki jilmaytiradigan bo'lsin.
+- ElevenLabs ovozi uchun his-tuyg'u teglari (ixtiyoriy, ssenariyda 1–3 ta, `say` ichida, ingliz tilida kvadrat qavsda): `[excited]`, `[curious]`, `[whispers]`, `[laughs softly]`, `[warmly]`, `[amazed]`. Ular o'qilmaydi va subtitrda ko'rinmaydi; faqat ohangni o'zgartiradi. Masalan: `"say": "[whispers] Lekin hamma ham bu sirni bilmaydi…"`.
+- Video oxiriga tizim o'zi brend kartasini qo'shadi (ko'z belgisi, "Basiyra mind — qalb ko'zi bilan ko'ring", tovush logotipi) — buni ssenariyga yozmang.

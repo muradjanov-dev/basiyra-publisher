@@ -254,6 +254,8 @@ def plan(script, starts, durs):
             ev.append((st + 1.6, rng.choice(["ding", "boom"]), .7))
         if ty in ("big", "quote", "steps") and rng.random() < p * .8:
             ev.append((st + .25, "paper", .7))
+        if ty == "brand":   # tovush logotipi — brend esda qolsin
+            ev.append((st + .05, "brand" if LIB.get("brand") else "sparkle", .9))
         if ty == "cliff":
             ev.append((st + .2, "riser", .5))
             ev.append((st + max(.8, d - 1.5), "stamp", .85))

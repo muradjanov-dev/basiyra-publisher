@@ -215,6 +215,30 @@ def pick_gender(script):
     return "male" if int(hashlib.md5(key.encode()).hexdigest(), 16) % 2 else "female"
 
 
+TAG = re.compile(r"\[[^\]]{1,40}\]")
+
+
+def strip_tags(text):
+    return re.sub(r"\s{2,}", " ", TAG.sub("", text)).strip()
+
+
+def drop_tag_words(words):
+    out, inside = [], False
+    for w in words:
+        t = w[2]
+        if t.startswith("["):
+            inside = True
+        if not inside:
+            out.append(w)
+        if t.endswith("]") or "]" in t:
+            inside = False
+    return out
+
+
+def silence(mp3, d=1.6):
+    run("ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", f"anullsrc=r=24000:cl=mono:d={d}", str(mp3))
+
+
 def narrate(script, work, fake):
     """har sahna uchun mp3 + so'z vaqtlari. ElevenLabs (kredit yetsa) yoki bepul edge-tts."""
     import eleven
@@ -231,7 +255,9 @@ def narrate(script, work, fake):
                 out = []
                 for i, t in enumerate(says):
                     mp3 = work / f"s{i}.mp3"
-                    out.append((mp3, eleven.tts(t, vid, mp3)))
+                    if not strip_tags(t):
+                        silence(mp3); out.append((mp3, [])); continue
+                    out.append((mp3, drop_tag_words(eleven.tts(t, vid, mp3))))
                 eleven.record(need)
                 return out, {"provider": "elevenlabs", "gender": gender, "voice": vid}
             print("ElevenLabs: bugungi ulush tugadi yoki ovoz yo'q — bepul ovoz")
@@ -241,7 +267,9 @@ def narrate(script, work, fake):
     out = []
     for i, t in enumerate(says):
         mp3, srt = work / f"s{i}.mp3", work / f"s{i}.srt"
-        out.append((mp3, (fake_tts if fake else tts)(t, mp3, srt, voice)))
+        if not strip_tags(t):
+            silence(mp3); out.append((mp3, [])); continue
+        out.append((mp3, (fake_tts if fake else tts)(strip_tags(t), mp3, srt, voice)))
     return out, {"provider": provider, "gender": gender, "voice": voice}
 
 
@@ -271,6 +299,8 @@ def produce(script_path, out_dir, fake=False):
         key = script.get("story") or script.get("id") or str(script.get("title"))
         script["look"] = looks[int(hashlib.md5(("look" + key).encode()).hexdigest()[:8], 16) % len(looks)]
     print("uslub terisi:", script["look"])
+    if feats.get("brand_card", True) and not any(sc.get("type") == "brand" for sc in script["scenes"]):
+        script["scenes"].append({"type": "brand", "say": "" if script.get("story") else feats.get("tagline_say", "Basiyra mind. Qalb ko‘zi bilan ko‘ring.")})
     out_dir = Path(out_dir); out_dir.mkdir(parents=True, exist_ok=True)
     work = Path(tempfile.mkdtemp())
     mp3s, durs, caps = [], [], []
