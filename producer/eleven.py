@@ -109,7 +109,7 @@ def allowed(need, priority=False):
     per_day = left / days
     today = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 5 * 3600))
     used = state().get("used", {}).get(today, 0)
-    ok = priority or used + need <= per_day * 1.05
+    ok = priority or used + need <= per_day * 1.3
     return ok, left, int(per_day - used)
 
 
