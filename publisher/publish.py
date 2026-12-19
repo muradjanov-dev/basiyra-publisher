@@ -89,15 +89,28 @@ def safe_copy(video):
                     "-profile:v", "high", "-level", "4.1", "-b:v", "5M", "-maxrate", "6M", "-bufsize", "10M", "-g", "60",
                     "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
                     "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-ac", "2", "-movflags", "+faststart", out], check=True)
-    return out
+    return Path(out)
+
+
+def hosted_url(video):
+    """videoni ommaviy GitHub release'ga qo'yib, Instagram o'zi yuklab olishi uchun havola qaytaradi"""
+    import subprocess, os
+    repo = os.environ.get("GITHUB_REPOSITORY", "muradjanov-dev/basiyra-publisher")
+    name = f"pub-{int(time.time())}.mp4"
+    tmp = Path(video).with_name(name); tmp.write_bytes(Path(video).read_bytes())
+    subprocess.run(["gh", "release", "upload", "videos", str(tmp), "--clobber", "-R", repo], check=True)
+    return f"https://github.com/{repo}/releases/download/videos/{name}"
 
 
 def publish_reel(acc, token, video, caption, story=False):
+    video = Path(video)
     """yuklash ba'zan Instagram tomonida "ProcessingFailedError" bilan tushadi — yangi konteyner bilan qayta urinamiz,
     ikkinchi muvaffaqiyatsizlikdan keyin videoni xavfsiz formatga qayta kodlab yuboramiz"""
     last = None
     for attempt in range(5):
         try:
+            if attempt >= 3:
+                return _publish_once(acc, token, video, caption, story, url=hosted_url(video))
             return _publish_once(acc, token, video, caption, story)
         except RuntimeError as e:
             last = e
@@ -111,15 +124,19 @@ def publish_reel(acc, token, video, caption, story=False):
     raise last
 
 
-def _publish_once(acc, token, video, caption, story=False):
-    size = video.stat().st_size
+def _publish_once(acc, token, video, caption, story=False, url=None):
+    video = Path(video); size = video.stat().st_size
     params = {"media_type": "STORIES", "upload_type": "resumable", "access_token": token} if story else {
         "media_type": "REELS", "upload_type": "resumable", "caption": caption,
         "share_to_feed": "true", "thumb_offset": "300", "access_token": token}
+    if url:
+        params.pop("upload_type"); params["video_url"] = url
+        print("  video havola orqali yuborilmoqda:", url)
     c = http("POST", f"{GRAPH}/{acc['ig_user_id']}/media", params)
     cid = c["id"]
     up = c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{API}/{cid}"
     try:
+      if not url:
         http("POST", up, data=video.read_bytes(), timeout=600, headers={
             "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size),
             "Content-Type": "application/octet-stream"})

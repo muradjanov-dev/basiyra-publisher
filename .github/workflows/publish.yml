@@ -67,6 +67,7 @@ jobs:
       - name: Publish
         if: steps.m.outputs.mode != 'preview'
         env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           IG_TOKEN_MAIN: ${{ secrets.IG_TOKEN_MAIN }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
