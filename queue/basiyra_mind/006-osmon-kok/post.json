@@ -1,0 +1,17 @@
+{
+  "caption": "Quyosh nuri oq — unda nega osmon ko‘k? ☀️\n\nHavo ko‘k nurni boshqa ranglardan ko‘ra kuchliroq sochadi. Kechqurun esa ko‘k yo‘lda sochilib tugaydi — qizil qoladi.\n\n👇 Farzandingiz yana qanday savol beradi? Izohda yozing.\n\n#soddatilda #ilm #fan #bolalar #qiziqarli\n\n🎵 Musiqa: Tanner Helland (CC BY 4.0)",
+  "share_to_feed": true,
+  "source": "006-osmon-kok.json",
+  "sound": {
+    "music": "wonder",
+    "sfx": "rich",
+    "events": 16,
+    "track": "From Here",
+    "credit": "Musiqa: Tanner Helland (CC BY 4.0)"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "female",
+    "voice": "dQR1p9Ft6NUixxE7xn1l"
+  }
+}
