@@ -42,7 +42,12 @@
     "✂️"
    ],
    "text": "Ney qamishzordan\nkesib olingan",
-   "say": "Ney qamishzordan kesib olingan. Shuning uchun uning ovozi doim mahzun: u o‘z vatanini, asliga qaytishni sog‘inadi."
+   "say": "Ney qamishzordan kesib olingan. Shuning uchun uning ovozi doim mahzun: u o‘z vatanini, asliga qaytishni sog‘inadi.",
+   "act": {
+    "type": "split",
+    "icon": "🎋",
+    "n": 5
+   }
   },
   {
    "type": "big",

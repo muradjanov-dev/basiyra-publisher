@@ -51,7 +51,13 @@
     "⏱️"
    ],
    "text": "8 daqiqa\n20 soniya\nyo‘lda",
-   "say": "Shunda ham Quyosh nuri bizga taxminan sakkiz daqiqa yigirma soniyada yetib keladi."
+   "say": "Shunda ham Quyosh nuri bizga taxminan sakkiz daqiqa yigirma soniyada yetib keladi.",
+   "act": {
+    "type": "beam",
+    "icon": "☀️",
+    "target": "🌍",
+    "text": "8 daqiqa 20 soniya"
+   }
   },
   {
    "type": "big",

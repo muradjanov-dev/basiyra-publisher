@@ -24,7 +24,13 @@
     "⛵",
     "🗺️"
    ],
-   "say": "Kolumb Amerikaga suzib ketishdan oldin bir farg‘onalik olimning hisob-kitoblarini o‘qigan."
+   "say": "Kolumb Amerikaga suzib ketishdan oldin bir farg‘onalik olimning hisob-kitoblarini o‘qigan.",
+   "act": {
+    "type": "travel",
+    "icon": "⛵",
+    "from": "Ispaniya",
+    "to": "Osiyo?"
+   }
   },
   {
    "type": "icons",
@@ -71,7 +77,14 @@
     "⛵"
    ],
    "text": "Osiyo yaqin deb\no‘ylab suzdi\nva Amerikani topdi",
-   "say": "Osiyo yaqin deb o‘ylab g‘arbga suzib ketdi va yo‘lda Amerikaga duch keldi."
+   "say": "Osiyo yaqin deb o‘ylab g‘arbga suzib ketdi va yo‘lda Amerikaga duch keldi.",
+   "act": {
+    "type": "travel",
+    "icon": "⛵",
+    "from": "Ispaniya",
+    "to": "Amerika",
+    "pin2": "🏝️"
+   }
   },
   {
    "type": "cta",

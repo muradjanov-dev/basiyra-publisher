@@ -24,7 +24,13 @@
     "🐫",
     "💧"
    ],
-   "say": "Ko‘pchilik tuya o‘rkachida suv saqlaydi deb o‘ylaydi. Aslida unday emas."
+   "say": "Ko‘pchilik tuya o‘rkachida suv saqlaydi deb o‘ylaydi. Aslida unday emas.",
+   "act": {
+    "type": "travel",
+    "icon": "🐫",
+    "from": "",
+    "to": ""
+   }
   },
   {
    "type": "big",

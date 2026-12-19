@@ -42,7 +42,12 @@
     "🔵"
    ],
    "text": "Havo ko‘k nurni\nhar tomonga\nsochadi",
-   "say": "Nur havodan o‘tayotganda mayda havo zarralari ko‘k nurni boshqa ranglardan ko‘ra kuchliroq har tomonga sochib yuboradi."
+   "say": "Nur havodan o‘tayotganda mayda havo zarralari ko‘k nurni boshqa ranglardan ko‘ra kuchliroq har tomonga sochib yuboradi.",
+   "act": {
+    "type": "split",
+    "icon": "🔵",
+    "n": 8
+   }
   },
   {
    "type": "icons",
@@ -60,7 +65,12 @@
    ],
    "theme": "dusk",
    "text": "Kechqurun yo‘l uzun\nko‘k sochilib ketadi\nqizil qoladi",
-   "say": "Kechqurun esa nur havodan ancha uzun yo‘l bosadi. Ko‘k yo‘lda sochilib tugaydi va bizga qizil bilan sariq yetib keladi."
+   "say": "Kechqurun esa nur havodan ancha uzun yo‘l bosadi. Ko‘k yo‘lda sochilib tugaydi va bizga qizil bilan sariq yetib keladi.",
+   "act": {
+    "type": "beam",
+    "icon": "☀️",
+    "target": "🌅"
+   }
   },
   {
    "type": "cta",

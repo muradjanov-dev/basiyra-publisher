@@ -40,14 +40,19 @@
    "say": "U — Ali Qushchi. Otasi Ulug‘bekning lochinchisi bo‘lgan, “qushchi” laqabi ham shundan. Ali esa Ulug‘bekning eng yaqin shogirdi edi."
   },
   {
-   "type": "steps",
-   "items": [
-    "Samarqand",
-    "Hirot",
-    "Tabriz",
-    "Istanbul"
+   "type": "icons",
+   "icons": [
+    "🐫"
    ],
-   "say": "U uzoq yo‘l bosdi: Hirot, Tabriz va nihoyat Istanbul."
+   "act": {
+    "type": "travel",
+    "icon": "🐫",
+    "from": "Samarqand",
+    "to": "Istanbul",
+    "pin2": "🕌"
+   },
+   "say": "U uzoq yo‘l bosdi: Hirot, Tabriz va nihoyat Istanbul.",
+   "label": "Hirot → Tabriz →\nIstanbul"
   },
   {
    "type": "big",

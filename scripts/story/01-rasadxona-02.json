@@ -37,7 +37,11 @@
     "🔭"
    ],
    "label": "Mirzo Ulug‘bek\nrasadxonasi",
-   "say": "Bu — Mirzo Ulug‘bek rasadxonasining qoldig‘i edi. U bir ming to‘rt yuz yigirmanchi yillarda qurilgan."
+   "say": "Bu — Mirzo Ulug‘bek rasadxonasining qoldig‘i edi. U bir ming to‘rt yuz yigirmanchi yillarda qurilgan.",
+   "act": {
+    "type": "build",
+    "icon": "🔭"
+   }
   },
   {
    "type": "number",

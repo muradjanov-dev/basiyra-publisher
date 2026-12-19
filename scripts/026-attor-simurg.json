@@ -25,7 +25,11 @@
     "🪶",
     "🪞"
    ],
-   "say": "Sakkiz yuz yildan ortiq oldin yozilgan bir dostonda dunyoning hamma qushlari o‘z podshohini izlab yo‘lga chiqadi."
+   "say": "Sakkiz yuz yildan ortiq oldin yozilgan bir dostonda dunyoning hamma qushlari o‘z podshohini izlab yo‘lga chiqadi.",
+   "act": {
+    "type": "fly",
+    "icon": "🐦"
+   }
   },
   {
    "type": "icons",

@@ -37,7 +37,11 @@
     "🎓"
    ],
    "label": "Oksford\nuniversiteti",
-   "say": "Bu — Angliyadagi Oksford universiteti. U yerda olimlar Ulug‘bek jadvalini lotin tiliga tarjima qila boshladi."
+   "say": "Bu — Angliyadagi Oksford universiteti. U yerda olimlar Ulug‘bek jadvalini lotin tiliga tarjima qila boshladi.",
+   "act": {
+    "type": "write",
+    "icon": "✒️"
+   }
   },
   {
    "type": "number",

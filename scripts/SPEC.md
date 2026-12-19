@@ -70,3 +70,14 @@ Taxminan har 3-postdan birida ixtiyoriy `dm` bloki bo'ladi:
 ```
 Kalit so'z qisqa, bitta so'z (SIR, NEY, QUSH, FARZIN …), mavzuga mos. Oddiy `cta` sahnasi ham bo'lishi shart —
 config/features.json da `"dm": false` bo'lsa o'shasi ishlatiladi. Bonus fakt ham tekshirilgan bo'lishi kerak.
+
+## Harakatlar (`act`) — diktor aytgan harakatni ekranda ko'rsatish
+`hook`, `icons`, `big` sahnalariga `"act": {...}` qo'shing — matndagi harakat vizual ko'rinadi:
+- `{"type":"travel","icon":"🐫","from":"Samarqand","to":"Istanbul","pin2":"🕌"}` — yo'l chizig'i bo'ylab sayohat
+- `{"type":"climb","icon":"🧗"}` — tepalikka chiqish · `{"type":"fall","icon":"🍎"}` — tushish
+- `{"type":"measure","icon":"📏","text":"40 m"}` — o'lchov chizig'i · `{"type":"count","icon":"⭐","n":20,"text":"1018"}` — birma-bir sanash
+- `{"type":"orbit","center":"🌍","icon":"🌙"}` — atrofida aylanish · `{"type":"fly","icon":"🐦"}` — uchish
+- `{"type":"grow","icon":"🌱"}` — o'sish · `{"type":"write","icon":"✒️"}` — yozish · `{"type":"build","icon":"🏛️"}` — qurish
+- `{"type":"explode","icon":"⭐","part":"✨"}` — portlash · `{"type":"split","icon":"🔵","n":8}` / `"merge"` — bo'linish/birlashish
+- `{"type":"think","icon":"🧠"}` — o'ylash/anglash · `{"type":"beam","icon":"☀️","target":"🌍","text":"8 daqiqa"}` — nur/signal
+Har ssenariyda 2–3 ta sahnaga mos `act` qo'ying (har sahnaga emas). Berilmasa, fe'llarga qarab avtomatik tanlanadi.

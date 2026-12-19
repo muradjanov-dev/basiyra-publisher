@@ -50,7 +50,12 @@
     "🦑"
    ],
    "label": "Neyronlarning\nko‘pi qo‘llarida",
-   "say": "Yana bir sir: ahtapotning nerv hujayralarining katta qismi miyasida emas, sakkizta qo‘lida joylashgan."
+   "say": "Yana bir sir: ahtapotning nerv hujayralarining katta qismi miyasida emas, sakkizta qo‘lida joylashgan.",
+   "act": {
+    "type": "split",
+    "icon": "🐙",
+    "n": 8
+   }
   },
   {
    "type": "big",

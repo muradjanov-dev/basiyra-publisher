@@ -34,7 +34,11 @@
     "📚"
    ],
    "label": "Muhammad\nal-Xorazmiy",
-   "say": "Bu — Muhammad ibn Muso al-Xorazmiy. U to‘qqizinchi asrda Bag‘doddagi Bayt ul-Hikmada ishlagan."
+   "say": "Bu — Muhammad ibn Muso al-Xorazmiy. U to‘qqizinchi asrda Bag‘doddagi Bayt ul-Hikmada ishlagan.",
+   "act": {
+    "type": "write",
+    "icon": "✒️"
+   }
   },
   {
    "type": "big",

@@ -51,7 +51,12 @@
     "🌍"
    ],
    "text": "Oy Yer atrofida\naylanadi — biz\nturli qismini ko‘ramiz",
-   "say": "Oy Yer atrofida aylanganda biz yoritilgan qismning goh kichik, goh katta bo‘lagini ko‘ramiz."
+   "say": "Oy Yer atrofida aylanganda biz yoritilgan qismning goh kichik, goh katta bo‘lagini ko‘ramiz.",
+   "act": {
+    "type": "orbit",
+    "center": "🌍",
+    "icon": "🌙"
+   }
   },
   {
    "type": "number",

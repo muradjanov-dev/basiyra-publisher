@@ -45,7 +45,11 @@
     "🏚️"
    ],
    "text": "Rasadxona\nqarovsiz qoldi\nva vayron bo‘ldi",
-   "say": "Olimlar tarqab ketdi. Rasadxona qarovsiz qoldi va vaqt o‘tib vayron bo‘ldi. Uning o‘rnini ham odamlar unutib yubordi."
+   "say": "Olimlar tarqab ketdi. Rasadxona qarovsiz qoldi va vaqt o‘tib vayron bo‘ldi. Uning o‘rnini ham odamlar unutib yubordi.",
+   "act": {
+    "type": "fall",
+    "icon": "🏚️"
+   }
   },
   {
    "type": "icons",

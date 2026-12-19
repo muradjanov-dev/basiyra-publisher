@@ -179,6 +179,31 @@ def mix(silent, mp3s, durs, out, script, work):
     return info
 
 
+ACT_RULES = [  # diktor matnidagi fe'llar → ekrandagi harakat
+    ("explode", r"portla"), ("beam", r"\bnur|yorug.lik"), ("climb", r"cho.qqiga|tepalikka|tog.ga chiq"),
+    ("measure", r"o.lcha"), ("count", r"\bsana|ro.yxat|hisoblab"), ("orbit", r"atrofida aylan"),
+    ("travel", r"yo.l oldi|suzib|yetib bor|olib bord|tarqal|safar|sayohat|qochdi|yo.l bos|jo.natdi"),
+    ("fly", r"uchadi|uchib|uchar"), ("build", r"qurdi|qurdir|qurilgan|quradi"), ("write", r"yozdi|yozgan|yoza boshla|bitgan|tarjima"),
+    ("split", r"bo.lak|bo.linadi|sochil"), ("merge", r"birik|qo.shilib|yig.iladi|jamladi"), ("grow", r"kattalash|o.sadi|o.sgan|barobar"),
+    ("fall", r"tushib|qulab|tushdi"), ("think", r"angladi|tushundi"),
+]
+
+
+def auto_acts(script):
+    """ssenariyda "act" berilmagan sahnalar uchun fe'llardan harakat tanlaydi"""
+    used, seen, prev = 0, set(), None
+    if any(sc.get("act") for sc in script["scenes"]):
+        return 0                       # ssenariy muallifi o'zi belgilagan bo'lsa — tegmaymiz
+    for i, sc in enumerate(script["scenes"]):
+        if sc.get("noact") or sc.get("type") not in ("hook", "icons", "big") or used >= 2:
+            continue
+        say = sc.get("say", "").lower()
+        for name, rx in ACT_RULES:
+            if name not in seen and name != prev and re.search(rx, say):
+                sc["act"] = {"type": name}; used += 1; seen.add(name); prev = name; break
+    return used
+
+
 def produce(script_path, out_dir, fake=False):
     script = json.loads(Path(script_path).read_text(encoding="utf-8"))
     feats = json.loads((ROOT / "config" / "features.json").read_text(encoding="utf-8")) if (ROOT / "config" / "features.json").exists() else {}
@@ -191,6 +216,7 @@ def produce(script_path, out_dir, fake=False):
         script["dm_on"] = True
     else:
         dm = None
+    print("harakatlar:", auto_acts(script))
     if "style" not in script and not script.get("story"):
         import random   # ~40% postlar — kinetik tipografiya uslubida
         script["style"] = "kinetic" if random.Random(script.get("id") or str(script.get("title"))).random() < .4 else "collage"

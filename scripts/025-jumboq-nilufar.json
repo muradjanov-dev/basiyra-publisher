@@ -32,7 +32,11 @@
     "🪷"
    ],
    "label": "Har kuni\n2 barobar",
-   "say": "Ko‘lda nilufar o‘sadi. U egallagan joy har kuni ikki barobar kattalashadi."
+   "say": "Ko‘lda nilufar o‘sadi. U egallagan joy har kuni ikki barobar kattalashadi.",
+   "act": {
+    "type": "grow",
+    "icon": "🪷"
+   }
   },
   {
    "type": "number",

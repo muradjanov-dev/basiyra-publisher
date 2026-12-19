@@ -59,7 +59,11 @@
     "🌍"
    ],
    "text": "Ish va ma’naviyat\nbir-biriga\nqarshi emas",
-   "say": "Bu fikr asrlar davomida hunarmandlar, savdogarlar va olimlarga yo‘l ko‘rsatgan: ish va ma’naviyat bir-biriga qarshi emas."
+   "say": "Bu fikr asrlar davomida hunarmandlar, savdogarlar va olimlarga yo‘l ko‘rsatgan: ish va ma’naviyat bir-biriga qarshi emas.",
+   "act": {
+    "type": "grow",
+    "icon": "🌍"
+   }
   },
   {
    "type": "cta",

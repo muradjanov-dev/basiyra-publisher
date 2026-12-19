@@ -27,7 +27,13 @@
     "⛏️",
     "🏜️"
    ],
-   "say": "Samarqand yaqinidagi bir tepalik ostida to‘rt yuz ellik yildan ortiq bir sir yotgan. Hech kim uning u yerdaligini bilmagan."
+   "say": "Samarqand yaqinidagi bir tepalik ostida to‘rt yuz ellik yildan ortiq bir sir yotgan. Hech kim uning u yerdaligini bilmagan.",
+   "act": {
+    "type": "count",
+    "icon": "⏳",
+    "n": 12,
+    "text": "450+ yil"
+   }
   },
   {
    "type": "number",
@@ -43,7 +49,11 @@
     "🪨"
    ],
    "text": "Yer ostidan\nulkan marmar\nyoy chiqadi",
-   "say": "Bir necha kundan keyin belkurak qattiq narsaga uriladi. Yer ostidan ulkan, silliq marmar yoy chiqib keladi."
+   "say": "Bir necha kundan keyin belkurak qattiq narsaga uriladi. Yer ostidan ulkan, silliq marmar yoy chiqib keladi.",
+   "act": {
+    "type": "grow",
+    "icon": "🪨"
+   }
   },
   {
    "type": "icons",

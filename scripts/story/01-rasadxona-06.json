@@ -46,7 +46,11 @@
     "🔍"
    ],
    "text": "Eski qo‘lyozmalar\nizini quvdi",
-   "say": "U yillar davomida eski qo‘lyozmalar va hujjatlardagi ishoralarni o‘rganib, rasadxona qaysi tepalikda bo‘lishi mumkinligini qidirdi."
+   "say": "U yillar davomida eski qo‘lyozmalar va hujjatlardagi ishoralarni o‘rganib, rasadxona qaysi tepalikda bo‘lishi mumkinligini qidirdi.",
+   "act": {
+    "type": "think",
+    "icon": "🔍"
+   }
   },
   {
    "type": "number",

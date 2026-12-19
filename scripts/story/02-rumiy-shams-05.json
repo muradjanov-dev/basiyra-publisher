@@ -36,7 +36,11 @@
     "🪞"
    ],
    "text": "Izlagan narsasi\no‘zining\nichida edi",
-   "say": "Rumiy Damashq ko‘chalarida do‘stini topmadi. Lekin u bir narsani angladi: Shams uni o‘zgartirib bo‘lgan, uning ruhi endi o‘zi bilan birga."
+   "say": "Rumiy Damashq ko‘chalarida do‘stini topmadi. Lekin u bir narsani angladi: Shams uni o‘zgartirib bo‘lgan, uning ruhi endi o‘zi bilan birga.",
+   "act": {
+    "type": "think",
+    "icon": "🪞"
+   }
   },
   {
    "type": "icons",
@@ -45,7 +49,11 @@
     "☀️"
    ],
    "label": "«Devoni Shamsi\nTabriziy»",
-   "say": "U qaytib kelib, minglab g‘azal yozdi va ularni o‘z nomi bilan emas, Shams nomi bilan atadi: “Devoni Shamsi Tabriziy”."
+   "say": "U qaytib kelib, minglab g‘azal yozdi va ularni o‘z nomi bilan emas, Shams nomi bilan atadi: “Devoni Shamsi Tabriziy”.",
+   "act": {
+    "type": "write",
+    "icon": "✒️"
+   }
   },
   {
    "type": "icons",

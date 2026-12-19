@@ -45,7 +45,13 @@
     "🚶"
    ],
    "label": "Qora kiyimli\nsayyoh",
-   "say": "Shu kunlarda Konyaga qora kiyimli, kimsasiz bir sayyoh kelib qoldi. U o‘zini oddiy savdogar deb tanishtirgan edi."
+   "say": "Shu kunlarda Konyaga qora kiyimli, kimsasiz bir sayyoh kelib qoldi. U o‘zini oddiy savdogar deb tanishtirgan edi.",
+   "act": {
+    "type": "travel",
+    "icon": "🚶",
+    "from": "Tabriz",
+    "to": "Konya"
+   }
   },
   {
    "type": "big",

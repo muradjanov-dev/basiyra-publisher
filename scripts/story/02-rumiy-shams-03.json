@@ -45,7 +45,11 @@
     "✍️"
    ],
    "label": "Ayriliqdan\nshe’r tug‘ildi",
-   "say": "Rumiy chuqur qayg‘uga botdi. Va aynan shu ayriliq paytida u she’r yoza boshladi. Olim shoirga aylanayotgan edi."
+   "say": "Rumiy chuqur qayg‘uga botdi. Va aynan shu ayriliq paytida u she’r yoza boshladi. Olim shoirga aylanayotgan edi.",
+   "act": {
+    "type": "write",
+    "icon": "✒️"
+   }
   },
   {
    "type": "icons",
@@ -54,7 +58,13 @@
     "🐫"
    ],
    "label": "Damashqdan\nxat keldi",
-   "say": "Ko‘p o‘tmay Damashqdan Shamsdan xat keldi. Rumiy o‘g‘li Sulton Valadni Shamsni qaytarib olib kelish uchun Damashqqa jo‘natdi."
+   "say": "Ko‘p o‘tmay Damashqdan Shamsdan xat keldi. Rumiy o‘g‘li Sulton Valadni Shamsni qaytarib olib kelish uchun Damashqqa jo‘natdi.",
+   "act": {
+    "type": "travel",
+    "icon": "🐫",
+    "from": "Konya",
+    "to": "Damashq"
+   }
   },
   {
    "type": "cliff",

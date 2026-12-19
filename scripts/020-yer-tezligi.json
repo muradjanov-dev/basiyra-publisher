@@ -59,7 +59,12 @@
     "🤫"
    ],
    "text": "Lekin biz\nhech narsani\nsezmaymiz",
-   "say": "Lekin biz buni sezmaymiz, chunki atrofimizdagi hamma narsa biz bilan birga harakatlanadi."
+   "say": "Lekin biz buni sezmaymiz, chunki atrofimizdagi hamma narsa biz bilan birga harakatlanadi.",
+   "act": {
+    "type": "orbit",
+    "center": "☀️",
+    "icon": "🌍"
+   }
   },
   {
    "type": "cta",

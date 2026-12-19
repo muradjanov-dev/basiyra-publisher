@@ -24,7 +24,13 @@
     "📜",
     "🕌"
    ],
-   "say": "Qo‘lingdagi kitob, daftar va qog‘oz pulning tarixi Samarqand orqali o‘tgan."
+   "say": "Qo‘lingdagi kitob, daftar va qog‘oz pulning tarixi Samarqand orqali o‘tgan.",
+   "act": {
+    "type": "travel",
+    "icon": "📜",
+    "from": "Xitoy",
+    "to": "Samarqand"
+   }
   },
   {
    "type": "icons",

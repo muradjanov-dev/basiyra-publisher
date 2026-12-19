@@ -24,7 +24,11 @@
     "✈️",
     "☁️"
    ],
-   "say": "Katta yo‘lovchi samolyoti to‘rt yuz tonnadan ham og‘ir bo‘lishi mumkin. U havoda qanday turadi?"
+   "say": "Katta yo‘lovchi samolyoti to‘rt yuz tonnadan ham og‘ir bo‘lishi mumkin. U havoda qanday turadi?",
+   "act": {
+    "type": "fly",
+    "icon": "✈️"
+   }
   },
   {
    "type": "icons",
@@ -51,7 +55,11 @@
     "✈️"
    ],
    "text": "Havo esa\nqanotni tepaga\nitaradi",
-   "say": "Havoni pastga itarsang, havo ham qanotni tepaga itaradi. Bu kuch samolyotni ko‘tarib turadi."
+   "say": "Havoni pastga itarsang, havo ham qanotni tepaga itaradi. Bu kuch samolyotni ko‘tarib turadi.",
+   "act": {
+    "type": "grow",
+    "icon": "⬆️"
+   }
   },
   {
    "type": "number",

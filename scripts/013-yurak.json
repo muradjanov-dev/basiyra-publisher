@@ -60,7 +60,11 @@
     "✊"
    ],
    "text": "Yurak taxminan\nmushtingdek\nkatta",
-   "say": "Va bu ishni taxminan mushtingdek keladigan mushak bajaradi."
+   "say": "Va bu ishni taxminan mushtingdek keladigan mushak bajaradi.",
+   "act": {
+    "type": "grow",
+    "icon": "❤️"
+   }
   },
   {
    "type": "cta",

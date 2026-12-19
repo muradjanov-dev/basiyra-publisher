@@ -33,7 +33,12 @@
     "⭐"
    ],
    "label": "Neytron\nyulduz",
-   "say": "Bu — neytron yulduz. Ulkan yulduz portlaganidan keyin qolgan juda zich yadrosi."
+   "say": "Bu — neytron yulduz. Ulkan yulduz portlaganidan keyin qolgan juda zich yadrosi.",
+   "act": {
+    "type": "explode",
+    "icon": "⭐",
+    "part": "✨"
+   }
   },
   {
    "type": "number",
@@ -59,7 +64,12 @@
     "🌀"
    ],
    "text": "Soniyasiga\nyuzlab marta\naylanadi",
-   "say": "Ba’zi neytron yulduzlar soniyasiga yuzlab marta aylanadi."
+   "say": "Ba’zi neytron yulduzlar soniyasiga yuzlab marta aylanadi.",
+   "act": {
+    "type": "orbit",
+    "center": "⭐",
+    "icon": "💫"
+   }
   },
   {
    "type": "cta",
