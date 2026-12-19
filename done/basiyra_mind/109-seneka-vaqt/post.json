@@ -1,0 +1,18 @@
+{
+  "caption": "Ikki ming yil oldin bir faylasuf shunday degan: umr qisqa emas, biz uning ko‘p qismini isrof qilamiz.\n\nSeneka: umr qisqa emas — biz uning katta qismini isrof qilamiz.\n\n👇 Bugungi vaqtingiz nimaga ketdi? Izohda yozing.\n\n#tafakkur #hikmat #rivojlanish #seneka #falsafa\n\n🎵 Musiqa: Tanner Helland (CC BY 4.0)",
+  "share_to_feed": true,
+  "source": "109-seneka-vaqt.json",
+  "sound": {
+    "music": "mystery",
+    "sfx": "medium",
+    "events": 17,
+    "track": "Ominosity",
+    "credit": "Musiqa: Tanner Helland (CC BY 4.0)"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "female",
+    "voice": "132QLQIkg1RJGmpicuhR"
+  },
+  "look": "papercut"
+}
