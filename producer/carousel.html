@@ -1,0 +1,75 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(fonts/Anton-Regular.ttf)}
+@font-face{font-family:"Fira Sans";font-weight:600;src:url(fonts/FiraSans-SemiBold.ttf)}
+@font-face{font-family:"Fira Sans";font-weight:700;src:url(fonts/FiraSans-Bold.ttf)}
+@font-face{font-family:Fraunces;font-weight:100 900;src:url(fonts/fraunces-latin-900-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:Fraunces;font-weight:100 900;src:url(fonts/fraunces-latin-ext-900-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Crimson Text";font-style:italic;src:url(fonts/CrimsonText-Italic.ttf)}
+html,body{margin:0;background:#000}canvas{display:block}
+</style></head><body><canvas id="c" width="1080" height="1350"></canvas>
+<span style="font-family:Anton;position:absolute;opacity:0">a</span><span style="font:600 10px 'Fira Sans';position:absolute;opacity:0">a‘</span><span style="font:700 10px 'Fira Sans';position:absolute;opacity:0">a</span><span style="font:900 10px Fraunces;position:absolute;opacity:0">aŝ‘</span><span style="font:italic 10px 'Crimson Text';position:absolute;opacity:0">a</span>
+<script>
+/* Basiyra carousel: bir necha sahifali post (1080x1350), har sahifa keyingisiga "davomi" bilan ulanadi */
+const W=1080,H=1350,TAU=Math.PI*2,cv=document.getElementById('c'),c=cv.getContext('2d');
+const EMO='"Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji",sans-serif';
+const mk=(w,h)=>{const x=document.createElement('canvas');x.width=w;x.height=h;return x};
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+function rng(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const TEX=mk(W,H);{const g=TEX.getContext('2d'),R=rng(5);g.fillStyle='#808080';g.fillRect(0,0,W,H);for(let i=0;i<26000;i++){const v=R()*255|0;g.fillStyle=`rgba(${v},${v},${v},.22)`;g.fillRect(R()*W,R()*H,1+R()*2,1+R()*2)}
+ for(let i=0;i<90;i++){g.strokeStyle=`rgba(${R()<.5?255:0},${R()<.5?255:0},${R()<.5?255:0},.04)`;g.lineWidth=20+R()*60;g.beginPath();g.moveTo(R()*W,R()*H);g.lineTo(R()*W,R()*H);g.stroke()}}
+// palitralar: kartochka foni, matn, urg'u, qo'shimcha; shrift
+const PAL={
+ paper:{bg:'#efe3c8',ink:'#211812',hl:'#c8372d',soft:'#7a5a3a',hf:'Fraunces',card:'#f8f0dc'},
+ gilded:{bg:'#1b2c84',ink:'#fbf3dc',hl:'#e9b949',soft:'#c9d2ff',hf:'Fraunces',card:'#22379a',gold:1},
+ chalk:{bg:'#22402f',ink:'#f4f1e6',hl:'#f6f2a8',soft:'#b9d3c2',hf:'Anton',card:'#2a4a37',wood:1},
+ riso:{bg:'#f6f0e2',ink:'#2b2368',hl:'#ff48b0',soft:'#0078bf',hf:'Anton',card:'#fff8ea',dots:1},
+ poster:{bg:'#1b1f3b',ink:'#f7ecd2',hl:'#f2a541',soft:'#c8372d',hf:'Anton',card:'#252a4e'},
+ blueprint:{bg:'#0f3c8c',ink:'#eef5ff',hl:'#ffd75a',soft:'#9cc3ff',hf:'Anton',card:'#134699',grid:1},
+ papercut:{bg:'#b8102c',ink:'#fff3dc',hl:'#ffd36b',soft:'#ffc8b0',hf:'Fraunces',card:'#c8102e'},
+ night:{bg:'#14122b',ink:'#ffffff',hl:'#ffd21f',soft:'#b8b2e0',hf:'Anton',card:'#1f1c40'}};
+let P=PAL.paper,S=null;
+function rr(x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
+function wrap(t,mw){const ws=String(t).split(/\s+/),out=[];let l='';for(const w of ws){const tt=l?l+' '+w:w;if(c.measureText(tt).width>mw&&l){out.push(l);l=w}else l=tt}if(l)out.push(l);return out}
+function sticker(e,x,y,size,rot){const pad=size*.2,Sz=size*1.4+pad*2,a=mk(Sz,Sz),g=a.getContext('2d');g.textAlign='center';g.textBaseline='middle';g.font=`${size}px ${EMO}`;g.fillText(e,Sz/2,Sz/2+size*.06);
+ const sil=mk(Sz,Sz),s=sil.getContext('2d');s.drawImage(a,0,0);s.globalCompositeOperation='source-in';s.fillStyle='#fbf6ea';s.fillRect(0,0,Sz,Sz);
+ c.save();c.translate(x,y);c.rotate(rot||0);c.shadowColor='rgba(0,0,0,.35)';c.shadowBlur=18;c.shadowOffsetY=8;const r=Math.max(6,size*.055);for(let i=0;i<16;i++){const t=i/16*TAU;c.drawImage(sil,-Sz/2+Math.cos(t)*r,-Sz/2+Math.sin(t)*r)}c.shadowColor='transparent';c.drawImage(a,-Sz/2,-Sz/2);c.restore()}
+function background(){c.fillStyle=P.bg;c.fillRect(0,0,W,H);
+ if(P.grid){c.strokeStyle='rgba(200,225,255,.16)';c.lineWidth=2;for(let x=0;x<=W;x+=54){c.beginPath();c.moveTo(x,0);c.lineTo(x,H);c.stroke()}for(let y=0;y<=H;y+=54){c.beginPath();c.moveTo(0,y);c.lineTo(W,y);c.stroke()}}
+ if(P.dots){c.fillStyle='rgba(255,72,176,.13)';for(let y=0;y<H;y+=14)for(let x=(y/14%2)*7;x<W;x+=14){c.beginPath();c.arc(x,y,2.4,0,TAU);c.fill()}}
+ c.save();c.globalCompositeOperation='overlay';c.globalAlpha=.6;c.drawImage(TEX,0,0);c.restore();
+ const v=c.createRadialGradient(W/2,H/2,H*.3,W/2,H/2,H*.8);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(0,0,0,.28)');c.fillStyle=v;c.fillRect(0,0,W,H);
+ if(P.gold){const g=c.createLinearGradient(0,0,W,H);['#8a5a12','#f3d27a','#b9821f','#ffe9a6','#9a6514'].forEach((col,i)=>g.addColorStop(i/4,col));c.fillStyle=g;const b=24;c.fillRect(0,0,W,b);c.fillRect(0,H-b,W,b);c.fillRect(0,0,b,H);c.fillRect(W-b,0,b,H);
+  c.fillStyle='rgba(255,252,240,.9)';for(let x=50;x<W-30;x+=32){c.beginPath();c.arc(x,44,3,0,TAU);c.fill();c.beginPath();c.arc(x,H-44,3,0,TAU);c.fill()}}
+ if(P.wood){c.fillStyle='#7a4a22';const b=28;c.fillRect(0,0,W,b);c.fillRect(0,H-b,W,b);c.fillRect(0,0,b,H);c.fillRect(W-b,0,b,H)}}
+function handle(i,n){c.save();c.font='600 28px "Fira Sans"';c.fillStyle=P.soft;c.textAlign='left';const ex=80,ey=88;c.strokeStyle=P.soft;c.lineWidth=2.6;
+ c.beginPath();c.moveTo(ex-16,ey);c.quadraticCurveTo(ex,ey-13,ex+16,ey);c.quadraticCurveTo(ex,ey+13,ex-16,ey);c.stroke();c.beginPath();c.arc(ex,ey,4.5,0,TAU);c.fill();
+ c.fillText('b a s i y r a _ m i n d',ex+30,ey+10);c.textAlign='right';c.font='700 30px "Fira Sans"';c.fillText(`${i+1}/${n}`,W-70,ey+10);
+ // sahifa nuqtalari
+ for(let k=0;k<n;k++){c.fillStyle=k===i?P.hl:P.soft;c.globalAlpha=k===i?1:.4;c.beginPath();c.arc(W/2+(k-(n-1)/2)*26,H-58,k===i?7:5,0,TAU);c.fill()}c.restore()}
+function nextPill(text){c.save();c.font='700 36px "Fira Sans"';const w=c.measureText(text).width+120;const x=W-70-w,y=H-150;c.fillStyle=P.hl;rr(x,y,w,72,36);c.fill();
+ c.fillStyle=P.bg;c.textAlign='left';c.fillText(text,x+34,y+48);c.beginPath();const ax=x+w-50,ay=y+36;c.moveTo(ax-14,ay-14);c.lineTo(ax+4,ay);c.lineTo(ax-14,ay+14);c.lineWidth=7;c.strokeStyle=P.bg;c.lineCap='round';c.lineJoin='round';c.stroke();c.restore()}
+function fit(lines,base,mw,fam){let s=base;c.font=`${s}px ${fam}`;while(s>40&&Math.max(...lines.map(l=>c.measureText(l).width))>mw){s-=4;c.font=`${s}px ${fam}`}return s}
+function title(lines,y,base,hiIdx){const fam=P.hf==='Fraunces'?'900 '+'':'';const F=P.hf;const fs=fit(lines,base,920,(P.hf==='Fraunces'?'Fraunces':'Anton'));
+ lines.forEach((l,i)=>{c.font=`${P.hf==='Fraunces'?'900 ':''}${fs}px ${F}`;c.textAlign='center';const hi=i===hiIdx;
+  if(hi){const w=c.measureText(l).width+60;c.save();c.translate(W/2,y-fs*.34);c.rotate(-.02);c.fillStyle=P.hl;rr(-w/2,-fs*.62,w,fs*1.1,10);c.fill();c.restore();c.fillStyle=P.bg}else c.fillStyle=P.ink;
+  c.fillText(l,W/2,y);y+=fs*1.12});return y}
+function body(text,y,maxY,big){let fs=big?66:56;c.font=`600 ${fs}px "Fira Sans"`;c.fillStyle=P.ink;c.textAlign='center';let L=wrap(text,900);while(L.length*fs*1.36>maxY-y&&fs>32){fs-=2;c.font=`600 ${fs}px "Fira Sans"`;L=wrap(text,900)}
+ L.forEach((l,i)=>c.fillText(l,W/2,y+i*fs*1.36));return y+L.length*fs*1.36}
+function drawSlide(i){const sl=S.slides[i],n=S.slides.length;background();handle(i,n);
+ if(sl.kind==='cover'){(sl.icons||[]).slice(0,2).forEach((e,k,a)=>sticker(e,W/2+(k-(a.length-1)/2)*270,380,a.length>1?210:260,(k-(a.length-1)/2)*.12));
+  let y=title(sl.lines,700,124,sl.hi??1);if(S.series){c.save();c.font='700 34px "Fira Sans"';const tx=S.series.toUpperCase(),w=c.measureText(tx).width+56;c.translate(W/2,y+40);c.fillStyle='#c8372d';rr(-w/2,-34,w,60,8);c.fill();c.fillStyle='#fff';c.textAlign='center';c.fillText(tx,0,10);c.restore()}
+  nextPill('Varaqlang');return}
+ if(sl.kind==='brand'){const x=W/2,y=420,r=130;c.save();c.translate(x,y);c.lineWidth=r*.09;c.strokeStyle=P.hl;c.lineCap='round';c.beginPath();c.moveTo(-r,0);c.quadraticCurveTo(0,-r*.9,r,0);c.quadraticCurveTo(0,r*.9,-r,0);c.stroke();c.fillStyle=P.hl;c.beginPath();c.arc(0,0,r*.3,0,TAU);c.fill();c.beginPath();c.arc(0,r*.55,r*.75,Math.PI*.18,Math.PI*.82);c.stroke();c.restore();
+  c.textAlign='center';c.fillStyle=P.ink;c.font=`${P.hf==='Fraunces'?'900 ':''}100px ${P.hf}`;c.fillText('BASIYRA MIND',W/2,690);c.font='italic 58px "Crimson Text"';c.fillStyle=P.hl;c.fillText('qalb ko‘zi bilan ko‘ring',W/2,770);
+  c.font='700 44px "Fira Sans"';c.fillStyle=P.ink;['🔖  Saqlab qo‘ying','📤  Do‘stingizga yuboring','💬  Fikringizni izohda yozing'].forEach((t,k)=>{c.font=`700 44px "Fira Sans"`;c.fillText(t,W/2,920+k*86)});return}
+ // oddiy sahifa: belgi, sarlavha, matn
+ const ic=(sl.icons||[]).slice(0,2);ic.forEach((e,k,a)=>sticker(e,W/2+(k-(a.length-1)/2)*230,300,a.length>1?170:200,(k-(a.length-1)/2)*.1));
+ let y=ic.length?500:300;if(sl.title){y=title(sl.title.split('\n'),y,92,sl.title.includes('\n')?1:-1)+30}
+ c.save();c.strokeStyle=P.hl;c.lineWidth=6;c.lineCap='round';c.beginPath();c.moveTo(W/2-60,y);c.lineTo(W/2+60,y);c.stroke();c.restore();
+ const big=!sl.title;c.font=`600 ${big?66:56}px "Fira Sans"`;const est=wrap(sl.text||'',900).length*(big?66:56)*1.36;const top=Math.max(y+80,(y+H-210)/2-est/2);
+ body(sl.text||'',top,H-210,big);
+ if(i<n-1)nextPill(i===n-2?'Oxirgisi':'Davomi')}
+window.setup=s=>{S=s;P=PAL[s.palette]||PAL.paper};
+window.slide=i=>{drawSlide(i);return cv.toDataURL('image/jpeg',.92)};
+document.fonts.ready.then(()=>{window.READY=true});
+</script></body></html>

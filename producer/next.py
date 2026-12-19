@@ -112,6 +112,19 @@ def main():
         print("OGOHLANTIRISH: ssenariylar banki bo'sh")
         notify("⚠️ Basiyra: ssenariylar banki bo'sh — yangi ssenariylar kerak")
         return
+    try:
+        feats = json.loads((ROOT / "config" / "features.json").read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        feats = {}
+    if not use_story and not preview and ("--carousel" in sys.argv or hour in feats.get("carousel_hours", [11, 17])):
+        import carousel   # bir necha sahifali post (ovozsiz — ElevenLabs krediti tejaladi)
+        if any((d / "post.json").exists() and json.loads((d / "post.json").read_text(encoding="utf-8")).get("type") == "carousel" for d in q.iterdir() if d.is_dir()):
+            print("navbatda karusel bor (siz ko'rib chiqqan) — yangisi yasalmaydi"); return
+        cands = [b for b in bank if b.stem not in upcoming()] or bank
+        sp = pick(cands)
+        carousel.build_queue_item(sp, q)
+        done = sp.parent / "done"; done.mkdir(parents=True, exist_ok=True); shutil.move(str(sp), done / sp.name)
+        return
     up = [u for u in upcoming() if (ROOT / "scripts" / f"{u}.json").exists()]
     if not use_story and up and not preview:   # siz ko'rib chiqqan navbatdagi video — qayta yasalmaydi
         sp = ROOT / "scripts" / f"{up[0]}.json"; out = q / sp.stem

@@ -70,14 +70,41 @@ def next_item(name):
     now = dt.datetime.now(dt.timezone.utc)
     for d in sorted(p for p in qdir.iterdir() if p.is_dir()) if qdir.exists() else []:
         meta_f, video = d / "post.json", d / "video.mp4"
-        if not (meta_f.exists() and video.exists()):
+        if not meta_f.exists():
             continue
         meta = json.loads(meta_f.read_text(encoding="utf-8"))
+        if meta.get("type") != "carousel" and not video.exists():
+            continue
         nb = meta.get("not_before")
         if nb and dt.datetime.fromisoformat(nb) > now:
             continue
         return d, meta, video
     return None
+
+
+def publish_carousel(acc, token, urls, caption):
+    """bir necha sahifali post: har rasm alohida konteyner, keyin CAROUSEL konteyner"""
+    kids = []
+    for u in urls[:10]:
+        for attempt in range(3):
+            try:
+                kids.append(http("POST", f"{GRAPH}/{acc['ig_user_id']}/media", {"image_url": u, "is_carousel_item": "true", "access_token": token})["id"]); break
+            except RuntimeError as e:
+                print("  sahifa xatosi:", str(e)[:160]); time.sleep(10 * (attempt + 1))
+        else:
+            raise RuntimeError(f"sahifa yuklanmadi: {u}")
+    c = http("POST", f"{GRAPH}/{acc['ig_user_id']}/media", {"media_type": "CAROUSEL", "children": ",".join(kids), "caption": caption, "access_token": token})
+    cid = c["id"]
+    for _ in range(30):
+        st = http("GET", f"{GRAPH}/{cid}", {"fields": "status_code,status", "access_token": token})
+        if st.get("status_code") == "FINISHED":
+            break
+        if st.get("status_code") in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"karusel tayyorlanmadi: {st}")
+        time.sleep(5)
+    res = http("POST", f"{GRAPH}/{acc['ig_user_id']}/media_publish", {"creation_id": cid, "access_token": token})
+    link = http("GET", f"{GRAPH}/{res['id']}", {"fields": "permalink", "access_token": token})
+    return res["id"], link.get("permalink", "")
 
 
 def safe_copy(video):
@@ -189,11 +216,14 @@ def main():
             d, meta, video = item
             import crosspost
             caption = crosspost.polish_caption(meta.get("caption", ""), d.name)
-            media_id, link = publish_reel(acc, token, video, caption)
-            try:
-                extra = crosspost.after_instagram(name, acc, token, video, caption, meta)
-            except Exception as e:  # noqa: BLE001
-                extra = {"error": str(e)[:300]}
+            if meta.get("type") == "carousel":
+                media_id, link = publish_carousel(acc, token, meta["images"], caption); extra = {}
+            else:
+                media_id, link = publish_reel(acc, token, video, caption)
+                try:
+                    extra = crosspost.after_instagram(name, acc, token, video, caption, meta)
+                except Exception as e:  # noqa: BLE001
+                    extra = {"error": str(e)[:300]}
             dest = ROOT / "done" / name / d.name
             dest.parent.mkdir(parents=True, exist_ok=True)
             shutil.move(str(d), str(dest))
