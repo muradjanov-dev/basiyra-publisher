@@ -6,6 +6,8 @@ on:
   schedule:
     - cron: "*/10 * * * *"
   workflow_dispatch:
+  push:
+    paths: [".dm-now"]
 
 permissions:
   contents: write
@@ -16,7 +18,7 @@ concurrency:
 
 jobs:
   dm:
-    if: ${{ !github.event.repository.private }}
+    if: ${{ !github.event.repository.private || github.event_name != 'schedule' }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
