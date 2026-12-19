@@ -1,0 +1,34 @@
+name: Gilded film render
+on:
+  workflow_dispatch:
+  push:
+    paths: [".film-now"]
+permissions:
+  contents: write
+jobs:
+  film:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q --upgrade edge-tts playwright numpy
+      - name: Render
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          read SCRIPT VOICE < .film-now
+          python3 films/build_film.py "$SCRIPT" out --voice "$VOICE"
+          NAME=$(basename "$SCRIPT" .json)-gilded
+          cp out/video.mp4 "$NAME.mp4"; echo "NAME=$NAME" >> $GITHUB_ENV
+          ffmpeg -v error -y -ss 1.5 -i "$NAME.mp4" -frames:v 1 -q:v 3 "$NAME.jpg"
+      - name: Upload
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          gh release view films >/dev/null 2>&1 || gh release create films --title "Films" --notes "Gilded and other style films"
+          gh release upload films "$NAME.mp4" "$NAME.jpg" out/timing.json --clobber

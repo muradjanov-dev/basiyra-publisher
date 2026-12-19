@@ -215,22 +215,22 @@ function drawBorder(g, k) {
 }
 
 // ---------------------------------------------------------------- the opening holy card (screen space): quatrefoil window on a gold ground
-function quatrefoil(cx, cy, L, R) { return P2(q => { for (let i = 0; i < 4; i++) { const a = i * Math.PI / 2; q.moveTo(cx + Math.cos(a) * L + R, cy + Math.sin(a) * L); q.arc(cx + Math.cos(a) * L, cy + Math.sin(a) * L, R, 0, TAU); } q.rect(cx - L, cy - L, L * 2, L * 2); }); }
+function quatrefoil(cx, cy, L, R) {   // one outline: the outer arc of each lobe, from one lobe crossing to the next
+  const t = L / Math.SQRT2 + Math.sqrt(R * R - L * L / 2), px = t / Math.SQRT2, span = Math.atan2(px, px - L);
+  return P2(q => { for (let i = 0; i < 4; i++) { const a = i * Math.PI / 2; q.arc(cx + Math.cos(a) * L, cy + Math.sin(a) * L, R, a - span, a + span); } q.closePath(); }); }
 const QF = { x: 540, y: 760, L: 190, R: 200 };
 function drawCard(g, s, title) {   // s: scale of the card about the window centre (push through)
   g.save(); g.translate(QF.x, QF.y); g.scale(s, s); g.translate(-QF.x, -QF.y);
-  const win = quatrefoil(QF.x, QF.y, QF.L, QF.R), card = P2(q => { q.rect(-400, -400, W + 800, H + 800); });
-  g.save(); g.beginPath(); g.rect(-400, -400, W + 800, H + 800); g.clip(win, 'evenodd');
-  // clip "everything except the window": draw card on even-odd of rect+window
+  const win = quatrefoil(QF.x, QF.y, QF.L, QF.R);
   const ring = P2(q => { q.rect(-400, -400, W + 800, H + 800); q.addPath(win); });
-  g.restore();
+  leaf(g, ring, [-400, -400, W + 800, H + 800], { line: false, rim: false, scale: 1.4, rule: 'evenodd' });
   g.save(); g.clip(ring, 'evenodd');
-  leaf(g, card, [-400, -400, W + 800, H + 800], { line: false, rim: false, scale: 1.4 });
   for (let yy = 40; yy < H; yy += 54) for (let xx = 27 * ((yy / 54) % 2); xx < W; xx += 54) { g.fillStyle = 'rgba(96,52,6,.5)'; g.beginPath(); g.arc(xx, yy, 3, 0, TAU); g.fill(); }
   g.restore();
   // vermilion and white-lead ring around the window
   g.save(); g.lineJoin = 'round'; g.strokeStyle = INK; g.lineWidth = 30; g.stroke(win); g.strokeStyle = VERM; g.lineWidth = 24; g.stroke(win); g.restore();
-  for (let i = 0; i < 4; i++) { const a = i * Math.PI / 2; pearls(g, QF.x + Math.cos(a) * QF.L, QF.y + Math.sin(a) * QF.L, QF.R + 26, 26, 3.4, .92, a - 2.2, a + 2.2); }
+  { const t = QF.L / Math.SQRT2 + Math.sqrt(QF.R * QF.R - QF.L * QF.L / 2), px = t / Math.SQRT2, span = Math.atan2(px, px - QF.L) * .93;
+    for (let i = 0; i < 4; i++) { const a = i * Math.PI / 2; pearls(g, QF.x + Math.cos(a) * QF.L, QF.y + Math.sin(a) * QF.L, QF.R + 26, 22, 3.4, .92, a - span, a + span); } }
   for (const [x, y] of [[150, 220], [930, 220], [150, 1300], [930, 1300]]) { const c = P2(q => star8(q, x, y, 34, .45)); g.fillStyle = ULTRA; g.fill(c); ink(g, c, 2); maskErase(g, c); pearls(g, x, y, 48, 14, 3, .9); }
   // title plaque under the window
   if (title > 0) { const y0 = 1180, ww = 860 * (.35 + .65 * eo(clamp(title * 2))); const pl = P2(q => q.rect(540 - ww / 2, y0, ww, 250)); g.fillStyle = VELL; g.fill(pl); rimShade(g, pl, '#c9b48a', 10); ink(g, pl, 3); maskErase(g, pl);
@@ -267,7 +267,7 @@ function drawScroll(g, t) {
 
 // ---------------------------------------------------------------- camera and lights per moment
 const lerpC = (a, b, u) => ({ x: lerp(a.x, b.x, u), y: lerp(a.y, b.y, u), z: Math.exp(lerp(Math.log(a.z), Math.log(b.z), u)), r: lerp(a.r || 0, b.r || 0, u) });
-const C_NEY = { x: 1170, y: 2240, z: 2.3 }, C_RUMI = { x: 1000, y: 1530, z: 1.18 }, C_REED = { x: 800, y: 3010, z: 1.05 }, C_REED2 = { x: 820, y: 3000, z: 1.2 },
+const C_NEY = { x: 893, y: 2165 + 200 / 2.6, z: 2.6 }, C_RUMI = { x: 1000, y: 1530, z: 1.18 }, C_REED = { x: 800, y: 3010, z: 1.05 }, C_REED2 = { x: 820, y: 3000, z: 1.2 },
   C_PLAY = { x: 1010, y: 2300, z: 1.45 }, C_CITY = { x: 1000, y: 680, z: .98 }, C_ALL = { x: 1000, y: 1778 + 90, z: W / WW * .985 };
 function cam(t) {
   const k = (a, b) => eio(seg(t, a, b));
@@ -300,7 +300,7 @@ let FR, FRg, MC, MCg;
 function resetCtx(g) { if (g.reset) g.reset(); g.__gp = g.__sp = g.__gf = g.__gff = null; }
 function render(t) {
   t = clamp(t, 0, DUR - 1e-4); TX = []; GP = [];
-  const c = cam(t), M = camMatrix(c), vr = viewRect(c);
+  const c = cam(t); c.r = c.r || 0; const M = camMatrix(c), vr = viewRect(c);
   resetCtx(FRg); MCg.setTransform(1, 0, 0, 1, 0, 0); MCg.clearRect(0, 0, W, H);
   MK = { g: MCg, pre: new DOMMatrix(), col: '#fff' }; DIM = .55;
   setZoom(c.z); FRg.setTransform(M);
