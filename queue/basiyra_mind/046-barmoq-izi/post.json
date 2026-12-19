@@ -1,0 +1,15 @@
+{
+  "type": "carousel",
+  "images": [
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/0eb73ed56fca8d48d3b8d5b9deca5f999f712540/carousel/046-barmoq-izi/01.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/0eb73ed56fca8d48d3b8d5b9deca5f999f712540/carousel/046-barmoq-izi/02.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/0eb73ed56fca8d48d3b8d5b9deca5f999f712540/carousel/046-barmoq-izi/03.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/0eb73ed56fca8d48d3b8d5b9deca5f999f712540/carousel/046-barmoq-izi/04.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/0eb73ed56fca8d48d3b8d5b9deca5f999f712540/carousel/046-barmoq-izi/05.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/0eb73ed56fca8d48d3b8d5b9deca5f999f712540/carousel/046-barmoq-izi/06.jpg"
+  ],
+  "caption": "Bir xil ko‘rinadigan egizaklarning ham barmoq izlari har xil bo‘ladi.\n\nBarmoq izlari ona qornida tasodifiy omillar ta’sirida shakllanadi — egizaklarda ham farq qiladi.\n\n👉 Varaqlang — davomi keyingi sahifalarda. Qaysi sahifa sizni hayratlantirdi? Izohda yozing.\n\n#insontanasi #ilm #bilasizmi",
+  "source": "046-barmoq-izi.json",
+  "palette": "riso",
+  "not_before": "2026-12-20T12:15:00+00:00"
+}
