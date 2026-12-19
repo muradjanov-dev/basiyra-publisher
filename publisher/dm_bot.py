@@ -124,6 +124,7 @@ def main():
                 cs = comments(mid, token)
             except RuntimeError as e:
                 print(f"[{name}] {d.name}: izohlarni o'qib bo'lmadi — {e}"); break
+            print(f"[{name}] {d.name}: {len(cs)} ta izoh, kalit so'z «{dm['keyword']}»: " + "; ".join(f"{(c.get('username') or '?')}: {c.get('text','')[:30]}" for c in cs[:10]))
             for cm in cs:
                 if cm["id"] in done_ids or not matches(cm.get("text", ""), dm["keyword"]):
                     continue
