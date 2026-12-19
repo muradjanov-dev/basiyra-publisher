@@ -96,6 +96,33 @@ def sfx_sparkle(rng):
 SFX = dict(whoosh=sfx_whoosh, paper=sfx_paper, pop=sfx_pop, tick=sfx_tick, ding=sfx_ding,
            boom=sfx_boom, riser=sfx_riser, sparkle=sfx_sparkle)
 
+# ---------- haqiqiy yozib olingan effektlar (CC0, producer/sfx) ----------
+import json as _json
+from pathlib import Path as _P
+_SFXDIR = _P(__file__).resolve().parent / "sfx"
+LIB = _json.loads((_SFXDIR / "index.json").read_text()) if (_SFXDIR / "index.json").exists() else {}
+_cache = {}
+
+
+def read_wav(path):
+    if path in _cache:
+        return _cache[path]
+    with wave.open(str(path), "rb") as w:
+        x = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
+    _cache[path] = x
+    return x
+
+
+def sample(cat, rng):
+    """(audio, sync_soniya) — kategoriyadan tasodifiy yozuv; bo'lmasa sintez"""
+    opts = LIB.get(cat)
+    if opts:
+        o = opts[int(rng.integers(len(opts)))]
+        return read_wav(_SFXDIR / o["file"]), o["sync"]
+    base = {"whoosh_slow": "whoosh", "stamp": "boom", "explode": "boom", "land": "boom", "fall": "riser",
+            "write": "paper", "build": "paper", "appear": "pop", "clock": "tick"}.get(cat, cat)
+    return SFX.get(base, sfx_pop)(rng), 0.0
+
 
 # ---------- fon musiqa ----------
 NOTE = lambda m: 440 * 2 ** ((m - 69) / 12)
@@ -188,8 +215,31 @@ def plan(script, starts, durs):
         if ty in ("big", "quote", "steps") and rng.random() < p * .8:
             ev.append((st + .25, "paper", .7))
         if ty == "cliff":
-            ev.append((st + .2, "riser", .55))
-            ev.append((st + max(.8, d - 1.5), "boom", .9))
+            ev.append((st + .2, "riser", .5))
+            ev.append((st + max(.8, d - 1.5), "stamp", .85))
+        a = sc.get("act"); at = (a.get("type") if isinstance(a, dict) else a) if a else None
+        T = max(1, d * .85)
+        if at in ("travel", "orbit", "fly", "climb"):
+            ev.append((st + .5, "whoosh_slow", .6))
+            if at == "travel": ev.append((st + T, "land", .5))
+        elif at == "write":
+            ev.append((st + .4, "write", .55)); ev.append((st + T * .55, "write", .45))
+        elif at == "count":
+            for k in range(6): ev.append((st + .3 + k * T / 6, "pop", .35))
+        elif at == "build":
+            for k in range(6): ev.append((st + (k + .7) * T / 6, "build", .45))
+        elif at == "explode":
+            ev.append((st + .1, "riser", .45)); ev.append((st + T * .45, "explode", .75))
+        elif at == "grow":
+            ev.append((st + .2, "riser", .45)); ev.append((st + T, "sparkle", .5))
+        elif at == "fall":
+            ev.append((st + .1, "fall", .5)); ev.append((st + T * .6, "land", .6))
+        elif at == "beam":
+            ev.append((st + .3, "sparkle", .5))
+        elif at in ("split", "merge", "think"):
+            ev.append((st + .3, "appear", .5))
+        elif at == "measure":
+            ev.append((st + .2, "whoosh", .4)); ev.append((st + T, "tick", .5))
         if ty == "recap" and i == 0:
             ev.append((st + .05, "whoosh", .6))
         if ty == "cta" and rng.random() < p:
@@ -203,12 +253,14 @@ def build(script, starts, durs, out_music, out_sfx):
     rng = np.random.default_rng(abs(hash(str(script.get("title")))) % 2**32)
     sfx = np.zeros(int(SR * (total + 2)))
     cache = {}
+    pick = {}
     for t0, name, vol in ev:
-        x = cache.get(name) if name in ("tick",) else None
-        if x is None:
-            x = SFX[name](rng); cache[name] = x
-        s = max(0, int(t0 * SR)); e = min(len(sfx), s + len(x))
-        sfx[s:e] += x[: e - s] * vol
+        if name not in pick or name in ("pop", "build", "whoosh"):   # ba'zilari har safar boshqa variant
+            pick[name] = sample(name, rng)
+        x, sync = pick[name]
+        s = max(0, int((t0 - sync) * SR)); e = min(len(sfx), s + len(x))
+        if e > s:
+            sfx[s:e] += x[: e - s] * vol
     write_wav(out_sfx, sfx[: int(SR * total)])
     has_music = mood is not None
     if has_music:

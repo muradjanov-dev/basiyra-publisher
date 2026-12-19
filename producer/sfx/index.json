@@ -1,0 +1,326 @@
+{
+ "whoosh": [
+  {
+   "file": "whoosh-medium-soft.wav",
+   "sync": 0.229,
+   "dur": 0.543
+  },
+  {
+   "file": "whoosh-fast-soft.wav",
+   "sync": 0.099,
+   "dur": 0.25
+  },
+  {
+   "file": "whoosh-slow-soft.wav",
+   "sync": 0.452,
+   "dur": 1.049
+  },
+  {
+   "file": "whoosh-medium-medium.wav",
+   "sync": 0.209,
+   "dur": 0.517
+  },
+  {
+   "file": "swipe-medium-soft.wav",
+   "sync": 0,
+   "dur": 0.293
+  },
+  {
+   "file": "swipe-fast-soft.wav",
+   "sync": 0,
+   "dur": 0.206
+  }
+ ],
+ "whoosh_slow": [
+  {
+   "file": "whoosh-slow-soft.wav",
+   "sync": 0.452,
+   "dur": 1.049
+  },
+  {
+   "file": "whoosh-slow-medium.wav",
+   "sync": 0.438,
+   "dur": 1.002
+  },
+  {
+   "file": "swipe-slow-soft.wav",
+   "sync": 0,
+   "dur": 0.431
+  }
+ ],
+ "paper": [
+  {
+   "file": "foley-paper-slide.wav",
+   "sync": 0.006,
+   "dur": 0.492
+  },
+  {
+   "file": "foley-paper-touch.wav",
+   "sync": 0.022,
+   "dur": 0.31
+  },
+  {
+   "file": "props-page-turn.wav",
+   "sync": 0,
+   "dur": 0.54
+  },
+  {
+   "file": "foley-card-slide.wav",
+   "sync": 0,
+   "dur": 0.362
+  }
+ ],
+ "pop": [
+  {
+   "file": "pop-small-in.wav",
+   "sync": 0.01,
+   "dur": 0.04
+  },
+  {
+   "file": "pop-medium-in.wav",
+   "sync": 0.011,
+   "dur": 0.06
+  },
+  {
+   "file": "pop-small-bubble.wav",
+   "sync": 0.01,
+   "dur": 0.081
+  },
+  {
+   "file": "pop-medium-bubble.wav",
+   "sync": 0.011,
+   "dur": 0.126
+  },
+  {
+   "file": "pop-large-in.wav",
+   "sync": 0.011,
+   "dur": 0.112
+  }
+ ],
+ "tick": [
+  {
+   "file": "writing-pen-tick.wav",
+   "sync": 0.155,
+   "dur": 0.242
+  },
+  {
+   "file": "writing-marker-tick.wav",
+   "sync": 0.15,
+   "dur": 0.243
+  },
+  {
+   "file": "writing-pencil-tick.wav",
+   "sync": 0.157,
+   "dur": 0.242
+  }
+ ],
+ "ding": [
+  {
+   "file": "notification-success-chime.wav",
+   "sync": 0,
+   "dur": 0.963
+  },
+  {
+   "file": "notification-success-pluck.wav",
+   "sync": 0,
+   "dur": 1.161
+  },
+  {
+   "file": "notification-success-soft.wav",
+   "sync": 0,
+   "dur": 0.53
+  },
+  {
+   "file": "tone-ding-high.wav",
+   "sync": 0,
+   "dur": 0.812
+  },
+  {
+   "file": "shimmer-short-bright.wav",
+   "sync": 0.013,
+   "dur": 0.511
+  }
+ ],
+ "boom": [
+  {
+   "file": "boom-hit-soft.wav",
+   "sync": 0.031,
+   "dur": 1.02
+  },
+  {
+   "file": "boom-hit-medium.wav",
+   "sync": 0.038,
+   "dur": 1.301
+  },
+  {
+   "file": "impact-deep-soft.wav",
+   "sync": 0.045,
+   "dur": 1.276
+  },
+  {
+   "file": "cinematic-drum-big.wav",
+   "sync": 0.011,
+   "dur": 2.178
+  }
+ ],
+ "riser": [
+  {
+   "file": "riser-1s-soft.wav",
+   "sync": 0.982,
+   "dur": 1.19
+  },
+  {
+   "file": "riser-2s-soft.wav",
+   "sync": 1.994,
+   "dur": 2.189
+  },
+  {
+   "file": "riser-1s-strong.wav",
+   "sync": 0.984,
+   "dur": 1.216
+  }
+ ],
+ "sparkle": [
+  {
+   "file": "shimmer-short-sparkle.wav",
+   "sync": 0.012,
+   "dur": 0.53
+  },
+  {
+   "file": "shimmer-medium-sparkle.wav",
+   "sync": 0.011,
+   "dur": 1.105
+  },
+  {
+   "file": "notification-success-sparkle.wav",
+   "sync": 0,
+   "dur": 0.632
+  }
+ ],
+ "stamp": [
+  {
+   "file": "cinematic-slam-big.wav",
+   "sync": 0.011,
+   "dur": 2.225
+  },
+  {
+   "file": "impact-heavy-firm.wav",
+   "sync": 0.011,
+   "dur": 0.3
+  },
+  {
+   "file": "cinematic-drum-big.wav",
+   "sync": 0.011,
+   "dur": 2.178
+  }
+ ],
+ "write": [
+  {
+   "file": "writing-pen-write.wav",
+   "sync": 0,
+   "dur": 1.328
+  },
+  {
+   "file": "writing-pencil-write.wav",
+   "sync": 0,
+   "dur": 1.191
+  },
+  {
+   "file": "writing-marker-write.wav",
+   "sync": 0,
+   "dur": 1.341
+  }
+ ],
+ "build": [
+  {
+   "file": "foley-wood-touch.wav",
+   "sync": 0.012,
+   "dur": 0.128
+  },
+  {
+   "file": "impact-light-firm.wav",
+   "sync": 0.011,
+   "dur": 0.099
+  },
+  {
+   "file": "foley-card-touch.wav",
+   "sync": 0.01,
+   "dur": 0.05
+  }
+ ],
+ "explode": [
+  {
+   "file": "cinematic-thunder-big.wav",
+   "sync": 0.011,
+   "dur": 3.813
+  },
+  {
+   "file": "boom-drop-medium.wav",
+   "sync": 0.052,
+   "dur": 3.441
+  },
+  {
+   "file": "boom-drop-strong.wav",
+   "sync": 0.095,
+   "dur": 4.293
+  }
+ ],
+ "fall": [
+  {
+   "file": "faller-1s-soft.wav",
+   "sync": 0.01,
+   "dur": 0.862
+  },
+  {
+   "file": "faller-1s-strong.wav",
+   "sync": 0.015,
+   "dur": 0.88
+  }
+ ],
+ "land": [
+  {
+   "file": "impact-light-soft.wav",
+   "sync": 0.012,
+   "dur": 0.166
+  },
+  {
+   "file": "impact-medium-soft.wav",
+   "sync": 0.013,
+   "dur": 0.21
+  }
+ ],
+ "appear": [
+  {
+   "file": "appear-poof.wav",
+   "sync": 0.026,
+   "dur": 0.62
+  },
+  {
+   "file": "appear-materialise.wav",
+   "sync": 0.026,
+   "dur": 1.209
+  },
+  {
+   "file": "appear-burst.wav",
+   "sync": 0.01,
+   "dur": 1.005
+  },
+  {
+   "file": "appear-flip-quick.wav",
+   "sync": 0.155,
+   "dur": 0.178
+  }
+ ],
+ "clock": [
+  {
+   "file": "time-clock.wav",
+   "sync": 0,
+   "dur": 3.037
+  },
+  {
+   "file": "time-countdown.wav",
+   "sync": 0,
+   "dur": 3.604
+  }
+ ]
+}
