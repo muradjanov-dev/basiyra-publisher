@@ -2,5 +2,77 @@ name: Instagram publish
 
 on:
   schedule:
-    # Har soatda, Toshkent vaqti bilan xx:17 — kuniga 24 ta post
+    # Har soatda, Toshkent vaqti bilan xx:17 — kuniga 24 ta post (20:17 — hikoya qismi)
     - cron: "17 * * * *"
+  push:
+    paths: [".publish-now", ".preview-now"]
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "publish, preview yoki check"
+        default: "publish"
+        type: choice
+        options: [publish, preview, check]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Decide mode
+        id: m
+        run: |
+          mode="${{ github.event.inputs.mode }}"
+          if [ -z "$mode" ]; then
+            if [ "${{ github.event_name }}" = "push" ] && git diff --name-only HEAD~1 HEAD | grep -q '^.preview-now$'; then mode=preview; else mode=publish; fi
+          fi
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"; echo "mode=$mode"
+      - name: Install tools
+        if: steps.m.outputs.mode != 'check'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
+          pip install -q --upgrade edge-tts playwright numpy
+      - name: Produce next video from the script bank
+        if: steps.m.outputs.mode != 'check'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ "${{ steps.m.outputs.mode }}" = "preview" ]; then
+            python producer/next.py basiyra_mind --preview
+          else
+            python producer/next.py basiyra_mind
+          fi
+      - name: Publish
+        if: steps.m.outputs.mode != 'preview'
+        env:
+          IG_TOKEN_MAIN: ${{ secrets.IG_TOKEN_MAIN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ "${{ steps.m.outputs.mode }}" = "check" ]; then
+            python publisher/publish.py --check
+          else
+            python publisher/publish.py
+          fi
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "publisher-bot"
+          git config user.email "publisher-bot@users.noreply.github.com"
+          git add -A queue done scripts preview 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Auto: ${{ steps.m.outputs.mode }}" && git pull --rebase -q && git push)
