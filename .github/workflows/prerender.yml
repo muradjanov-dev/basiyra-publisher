@@ -1,0 +1,44 @@
+name: Prerender videos
+
+# Bankdagi barcha ssenariylardan videolarni oldindan yasab, "videos" release'ga yuklaydi.
+# Ticker har kuni 03:47 (Toshkent) da ishga tushiradi; qo'lda ham bo'ladi.
+on:
+  workflow_dispatch:
+  push:
+    paths: [".prerender-now"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ensure the videos release exists
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh release view videos >/dev/null 2>&1 || gh release create videos --title "Pre-rendered videos" --notes "Avtomatik yasalgan videolar (post chiqqach o'chiriladi)" --latest=false
+  render:
+    needs: release
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
+          pip install -q --upgrade edge-tts playwright numpy
+      - name: Render my share
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python producer/prerender.py --shard ${{ matrix.shard }} --of 10

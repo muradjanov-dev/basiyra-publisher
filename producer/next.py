@@ -21,6 +21,24 @@ def notify(text):
             pass
 
 
+def fetch_prerendered(stem, out):
+    """oldindan yasalgan videoni GitHub Release'dan oladi (bo'lmasa False)"""
+    repo = os.environ.get("GITHUB_REPOSITORY", "muradjanov-dev/basiyra-publisher")
+    base = f"https://github.com/{repo}/releases/download/videos/{stem}"
+    try:
+        out.mkdir(parents=True, exist_ok=True)
+        meta = urllib.request.urlopen(base + ".json", timeout=60).read()
+        data = urllib.request.urlopen(base + ".mp4", timeout=300).read()
+        if len(data) < 100_000:
+            return False
+        (out / "post.json").write_bytes(meta); (out / "video.mp4").write_bytes(data)
+        print(f"oldindan yasalgan video olindi: {stem} ({len(data)//1024} KB)")
+        return True
+    except Exception as e:  # noqa: BLE001
+        print(f"oldindan yasalgan video yo'q ({stem}): {e} — hozir yasaladi")
+        return False
+
+
 def main():
     acc = sys.argv[1]
     preview = "--preview" in sys.argv
@@ -42,7 +60,8 @@ def main():
         return
     sp = bank[0]
     out = (ROOT / "preview" / sp.stem) if preview else (q / sp.stem)
-    produce.produce(sp, out)
+    if not fetch_prerendered(sp.stem, out):
+        produce.produce(sp, out)
     if not preview:
         done = sp.parent / "done"; done.mkdir(parents=True, exist_ok=True)
         shutil.move(str(sp), done / sp.name)
