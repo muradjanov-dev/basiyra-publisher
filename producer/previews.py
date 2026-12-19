@@ -11,6 +11,7 @@ import next as nx, produce  # noqa: E402
 
 def main():
     n = int(sys.argv[1]) if len(sys.argv) > 1 else 3
+    redo = sys.argv[2].split(",") if len(sys.argv) > 2 and sys.argv[2] else []
     have = [u for u in nx.upcoming() if (ROOT / "scripts" / f"{u}.json").exists()]
     bank = sorted((ROOT / "scripts").glob("*.json"))
     chosen = list(have)
@@ -21,7 +22,7 @@ def main():
         chosen.append(nx.pick(rest).stem)
     out = ROOT / "previews_out"; out.mkdir(exist_ok=True)
     files = []
-    for stem in chosen[len(have):]:
+    for stem in [c for c in chosen if c not in have or c in redo]:
         d = out / stem
         produce.produce(ROOT / "scripts" / f"{stem}.json", d)
         shutil.copy(d / "video.mp4", out / f"{stem}.mp4"); shutil.copy(d / "post.json", out / f"{stem}.json")

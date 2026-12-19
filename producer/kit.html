@@ -117,7 +117,7 @@ function grade(){c.save();c.globalCompositeOperation='overlay';c.globalAlpha=.55
 /* ---------- text helpers ---------- */
 function wrap(t,mw){const ws=String(t).split(' '),out=[];let l='';for(const w of ws){const tt=l?l+' '+w:w;if(c.measureText(tt).width>mw&&l){out.push(l);l=w}else l=tt}if(l)out.push(l);return out}
 function stroked(txt,x,y,font,fill,lw=16,a=1){c.save();c.globalAlpha=cl(a);c.font=font;c.textAlign='center';c.lineJoin='round';c.lineWidth=lw;c.strokeStyle='rgba(10,8,6,.92)';c.strokeText(txt,x,y);c.fillStyle=fill;c.fillText(txt,x,y);c.restore()}
-function fitFont(lines,base,mw,fam=HF){let s=base;c.font=`${s}px ${fam}`;while(s>40&&Math.max(...lines.map(l=>c.measureText(l).width))>mw){s-=4;c.font=`${s}px ${fam}`}return s}
+function fitFont(lines,base,mw,fam=HF){if(LOOK==='gilded'||LOOK==='chalk'||LOOK==='ink')mw=Math.min(mw,880);let s=base;c.font=`${s}px ${fam}`;while(s>40&&Math.max(...lines.map(l=>c.measureText(l).width))>mw){s-=4;c.font=`${s}px ${fam}`}return s}
 function header(a,small){if(!S.title)return;const [t1,t2='']=S.title;const s=small?66:96;const y1=small?200:250,y2=small?280:362;
  const fs=fitFont([t1,t2],s,960);stroked(t1,W/2,y1,`${fs}px ${HF}`,'#fff',small?14:18,a);stroked(t2,W/2,y2,`${fs}px ${HF}`,HL,small?14:18,a)}
 function badge(a){if(!S.series)return;c.save();c.globalAlpha=cl(a);c.font='700 34px "Fira Sans"';const txt=S.series.toUpperCase(),w=c.measureText(txt).width+56;

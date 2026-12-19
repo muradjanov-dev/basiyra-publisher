@@ -230,7 +230,7 @@ def plan(script, starts, durs):
     ser = "hikoya" if script.get("story") else (script.get("series") or "").lower()
     mood = script.get("music")
     if mood is None:
-        mood = rng.choice(SERIES_MOODS["hikoya"]) if script.get("story") else None if rng.random() < .3 else rng.choice(SERIES_MOODS.get(ser, list(MOODS)))
+        mood = rng.choice(SERIES_MOODS["hikoya"]) if script.get("story") else rng.choice(SERIES_MOODS.get(ser, list(MOODS)))   # har doim ritmli musiqa
     if mood == "none":
         mood = None
     prof = script.get("sfx")
