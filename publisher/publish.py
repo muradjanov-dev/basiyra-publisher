@@ -187,13 +187,19 @@ def main():
                 print(f"[{name}] Navbat bo'sh.")
                 continue
             d, meta, video = item
-            media_id, link = publish_reel(acc, token, video, meta.get("caption", ""))
+            import crosspost
+            caption = crosspost.polish_caption(meta.get("caption", ""), d.name)
+            media_id, link = publish_reel(acc, token, video, caption)
+            try:
+                extra = crosspost.after_instagram(name, acc, token, video, caption, meta)
+            except Exception as e:  # noqa: BLE001
+                extra = {"error": str(e)[:300]}
             dest = ROOT / "done" / name / d.name
             dest.parent.mkdir(parents=True, exist_ok=True)
             shutil.move(str(d), str(dest))
             (dest / "video.mp4").unlink(missing_ok=True)
             (dest / "result.json").write_text(json.dumps({
-                "media_id": media_id, "permalink": link,
+                "media_id": media_id, "permalink": link, "crosspost": extra, "caption": caption,
                 "published_at": dt.datetime.now(dt.timezone.utc).isoformat()}, indent=2))
             left = len([p for p in (ROOT / "queue" / name).iterdir() if p.is_dir()])
             notify(f"[{name}] Joylandi: {d.name}\n{link}\nNavbatda qoldi: {left}")
