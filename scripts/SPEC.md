@@ -42,7 +42,7 @@ Har sahnada ixtiyoriy `theme` (fonni almashtirish).
 
 # Davomli hikoyalar (scripts/story/*.json)
 
-Har kuni soat 20:00 dagi post (STORY_HOUR=20, Toshkent) — hikoyaning navbatdagi qismi. Fayl nomi: `<hikoya-slug>-NN.json` (nom bo'yicha tartib bilan chiqadi, keyin `scripts/story/done/` ga o'tadi).
+Har kuni soat 20:00 dagi post (STORY_HOUR=20, Toshkent) — hikoyaning navbatdagi qismi. Fayl nomi: `<NN-hikoya>-<qism>.json`, masalan `01-rasadxona-03.json`, keyingi hikoya `02-...` (nom bo'yicha tartib bilan chiqadi, keyin `scripts/story/done/` ga o'tadi).
 
 Qo'shimcha maydonlar: `"story": "<slug>"`, `"episode": N`, `"series": "Hikoya · <Hikoya nomi>"`, `"cover": {..., "episode": "N-QISM"}`. `title` butun hikoya uchun bir xil.
 
