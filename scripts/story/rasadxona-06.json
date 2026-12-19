@@ -1,0 +1,70 @@
+{
+ "id": "rasadxona-06",
+ "story": "yoqolgan-rasadxona",
+ "episode": 6,
+ "series": "Hikoya · Yo‘qolgan rasadxona",
+ "title": [
+  "YO‘QOLGAN",
+  "RASADXONA SIRI"
+ ],
+ "theme": "desert",
+ "cover": {
+  "text": [
+   "UMRINI",
+   "BITTA TEPALIKKA",
+   "BAG‘ISHLAGAN ODAM"
+  ],
+  "icons": [
+   "🧭",
+   "⛏️"
+  ],
+  "episode": "6-QISM"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "icons": [
+    "🏰",
+    "❓"
+   ],
+   "text": "Jadval Oksfordda nashr etildi. Lekin rasadxona o‘rnini hech kim bilmasdi...",
+   "say": "Oldingi qismda: jadval Oksfordda nashr etildi. Lekin rasadxona qayerdaligini hech kim bilmasdi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "👨‍🏫",
+    "📚"
+   ],
+   "label": "Vasiliy\nVyatkin",
+   "say": "Bu — Vasiliy Vyatkin. Samarqand muzeyining asoschisi. U sharq qo‘lyozmalarini o‘qiy olardi va Samarqand tarixini sevardi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "📜",
+    "🔍"
+   ],
+   "text": "Eski qo‘lyozmalar\nizini quvdi",
+   "say": "U yillar davomida eski qo‘lyozmalar va hujjatlardagi ishoralarni o‘rganib, rasadxona qaysi tepalikda bo‘lishi mumkinligini qidirdi."
+  },
+  {
+   "type": "number",
+   "icon": "⛏️",
+   "value": 1908,
+   "unit": "yil",
+   "label": "Qazishma: yer ostidan marmar yoy chiqdi",
+   "say": "Va bir ming to‘qqiz yuz sakkizinchi yil u qazishni boshladi. Biz birinchi qismda ko‘rgan marmar yoy aynan shunda topildi."
+  },
+  {
+   "type": "cliff",
+   "icons": [
+    "🪦",
+    "🌙"
+   ],
+   "text": "Vyatkin bu joyga\nshunchalik bog‘landiki\nhatto...",
+   "say": "Vyatkin bu joyga shunchalik bog‘lanib qoldiki, uning so‘nggi vasiyati hammani hayron qoldirdi. U nima deb vasiyat qildi?"
+  }
+ ],
+ "caption": "6-qism. Rasadxonani topgan odam — Vasiliy Vyatkin, Samarqand muzeyi asoschisi. 1908-yil u qo‘lyozmalar izidan borib, marmar yoyni topdi. 🧭⛏️\n\nLekin uning so‘nggi vasiyati hammani hayron qoldirdi...\n\n👇 Taxmin qiling: u nima deb vasiyat qildi?\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #yoqolganrasadxona #ulugbek #samarqand #tarix #oʻzbekiston"
+}

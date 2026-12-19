@@ -1,0 +1,69 @@
+{
+ "id": "rasadxona-05",
+ "story": "yoqolgan-rasadxona",
+ "episode": 5,
+ "series": "Hikoya · Yo‘qolgan rasadxona",
+ "title": [
+  "YO‘QOLGAN",
+  "RASADXONA SIRI"
+ ],
+ "theme": "desk",
+ "cover": {
+  "text": [
+   "OKSFORD",
+   "SAMARQAND",
+   "YULDUZLARINI O‘QIDI"
+  ],
+  "icons": [
+   "🏰",
+   "⭐"
+  ],
+  "episode": "5-QISM"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "icons": [
+    "🦅",
+    "📜"
+   ],
+   "text": "Ali Qushchi jadvalni Istanbulga olib bordi. 200 yil o‘tib u Yevropaga yetib bordi...",
+   "say": "Oldingi qismda: Ali Qushchi jadvalni Istanbulga olib bordi. Ikki yuz yil o‘tib u Yevropaga yetib bordi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "🏰",
+    "🎓"
+   ],
+   "label": "Oksford\nuniversiteti",
+   "say": "Bu — Angliyadagi Oksford universiteti. U yerda olimlar Ulug‘bek jadvalini lotin tiliga tarjima qila boshladi."
+  },
+  {
+   "type": "number",
+   "icon": "📖",
+   "value": 1665,
+   "unit": "yil, Oksford",
+   "label": "1018 yulduz katalogi lotin tilida nashr etildi",
+   "say": "Bir ming olti yuz oltmish beshinchi yil Ulug‘bekning yulduzlar katalogi Oksfordda lotin tilida nashr etildi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🎯"
+   ],
+   "text": "Tuzilganidan keyin\n~150 yil hech kim\nengib bo‘lmagan",
+   "say": "Bu jadval tuzilgan paytdan boshlab qariyb bir yarim asr davomida uning aniqligini hech kim ortda qoldira olmagan edi. Faqat Tixo Brage davrida undan aniqroq o‘lchovlar qilindi."
+  },
+  {
+   "type": "cliff",
+   "icons": [
+    "🗺️",
+    "❓"
+   ],
+   "text": "Yevropa jadvalni\no‘qirdi. Rasadxona\nqayerda edi?",
+   "say": "Yevropa Ulug‘bek jadvalini o‘qiyotgan bir paytda, Samarqanddagi rasadxonaning o‘rnini hech kim bilmasdi. Uni qanday qilib topishdi?"
+  }
+ ],
+ "caption": "5-qism. 1665-yil Oksfordda Ulug‘bekning 1018 yulduzlik katalogi lotin tilida nashr etildi. 🏰⭐\n\nLekin Samarqanddagi rasadxonaning o‘rnini hech kim bilmasdi...\n\n👇 Uni qanday topishgan deb o‘ylaysiz? Izohda yozing.\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #yoqolganrasadxona #ulugbek #samarqand #tarix #oʻzbekiston"
+}

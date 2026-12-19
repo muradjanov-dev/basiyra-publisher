@@ -3,7 +3,7 @@
   python producer/next.py basiyra_mind            # queue/<acc>/ ga qo'yadi, ssenariyni scripts/done/ ga o'tkazadi
   python producer/next.py basiyra_mind --preview  # preview/ ga qo'yadi, ssenariyga tegmaydi
 """
-import json, os, shutil, sys, urllib.parse, urllib.request
+import datetime as dt, json, os, shutil, sys, urllib.parse, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -29,7 +29,13 @@ def main():
     if not preview and any(p.is_dir() and (p / "video.mp4").exists() for p in q.iterdir()):
         print("navbatda tayyor video bor — yangisi kerak emas")
         return
-    bank = sorted((ROOT / "scripts").glob("*.json"))
+    # Davomli hikoya: har kuni STORY_HOUR (Toshkent vaqti) da navbatdagi qism chiqadi
+    story = sorted((ROOT / "scripts" / "story").glob("*.json"))
+    hour = (dt.datetime.utcnow() + dt.timedelta(hours=5)).hour
+    use_story = bool(story) and ("--story" in sys.argv or hour == int(os.environ.get("STORY_HOUR", "20")))
+    bank = story if use_story else sorted((ROOT / "scripts").glob("*.json"))
+    if use_story:
+        print("hikoya qismi:", bank[0].name)
     if not bank:
         print("OGOHLANTIRISH: ssenariylar banki bo'sh")
         notify("⚠️ Basiyra: ssenariylar banki bo'sh — yangi ssenariylar kerak")
@@ -38,7 +44,7 @@ def main():
     out = (ROOT / "preview" / sp.stem) if preview else (q / sp.stem)
     produce.produce(sp, out)
     if not preview:
-        done = ROOT / "scripts" / "done"; done.mkdir(parents=True, exist_ok=True)
+        done = sp.parent / "done"; done.mkdir(parents=True, exist_ok=True)
         shutil.move(str(sp), done / sp.name)
     left = len(bank) - (0 if preview else 1)
     print(f"bankda qoldi: {left}")

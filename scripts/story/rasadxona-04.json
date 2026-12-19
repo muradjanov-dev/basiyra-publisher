@@ -1,0 +1,72 @@
+{
+ "id": "rasadxona-04",
+ "story": "yoqolgan-rasadxona",
+ "episode": 4,
+ "series": "Hikoya · Yo‘qolgan rasadxona",
+ "title": [
+  "YO‘QOLGAN",
+  "RASADXONA SIRI"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "LOCHINCHI O‘G‘LI",
+   "YULDUZLARNI",
+   "QUTQARDI"
+  ],
+  "icons": [
+   "🦅",
+   "📜"
+  ],
+  "episode": "4-QISM"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "icons": [
+    "📜",
+    "🏃"
+   ],
+   "text": "Ulug‘bek halok bo‘ldi. Yulduzlar jadvalini bir kishi Samarqanddan olib ketdi...",
+   "say": "Oldingi qismda: Ulug‘bek halok bo‘ldi. Yulduzlar jadvalini esa bir kishi Samarqanddan olib ketdi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "🦅",
+    "👳"
+   ],
+   "label": "Ali Qushchi",
+   "say": "U — Ali Qushchi. Otasi Ulug‘bekning lochinchisi bo‘lgan, “qushchi” laqabi ham shundan. Ali esa Ulug‘bekning eng yaqin shogirdi edi."
+  },
+  {
+   "type": "steps",
+   "items": [
+    "Samarqand",
+    "Hirot",
+    "Tabriz",
+    "Istanbul"
+   ],
+   "say": "U uzoq yo‘l bosdi: Hirot, Tabriz va nihoyat Istanbul."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🕌",
+    "📖"
+   ],
+   "text": "Sulton Mehmed\nuni olimlar bilan\nkutib oldi",
+   "say": "Istanbulda Sulton Mehmed uni katta hurmat bilan kutib oldi. Ali Qushchi u yerda dars berib, Samarqand ilmini yangi avlodga o‘rgatdi."
+  },
+  {
+   "type": "cliff",
+   "icons": [
+    "⛵",
+    "🏰"
+   ],
+   "text": "200 yil o‘tib\njadval Yevropaga\nyetib bordi...",
+   "say": "Ammo Ulug‘bek jadvalining sayohati shu bilan tugamadi. Ikki yuz yil o‘tib, uni Yevropaning eng mashhur universitetlaridan birida kimdir qo‘liga oldi..."
+  }
+ ],
+ "caption": "4-qism. Yulduzlar jadvalini qutqargan odam — Ali Qushchi, Ulug‘bekning shogirdi. Samarqand → Hirot → Tabriz → Istanbul. 🦅📜\n\nLekin jadvalning sayohati tugamadi...\n\n👇 Sizningcha, qaysi universitet? Izohda yozing.\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #yoqolganrasadxona #ulugbek #samarqand #tarix #oʻzbekiston"
+}

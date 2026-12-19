@@ -1,0 +1,70 @@
+{
+ "id": "rasadxona-03",
+ "story": "yoqolgan-rasadxona",
+ "episode": 3,
+ "series": "Hikoya · Yo‘qolgan rasadxona",
+ "title": [
+  "YO‘QOLGAN",
+  "RASADXONA SIRI"
+ ],
+ "theme": "dusk",
+ "cover": {
+  "text": [
+   "OLIM HALOK BO‘LDI",
+   "KITOBI ESA",
+   "G‘OYIB BO‘LDI"
+  ],
+  "icons": [
+   "📜",
+   "🌑"
+  ],
+  "episode": "3-QISM"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "icons": [
+    "🏛️",
+    "⭐"
+   ],
+   "text": "Ulug‘bek rasadxonasida 1018 yulduz o‘lchandi. Lekin 1449-yil kutilmagan voqea yuz berdi...",
+   "say": "Oldingi qismda: Ulug‘bek rasadxonasida bir ming o‘n sakkiz yulduz o‘lchandi. Lekin bir ming to‘rt yuz qirq to‘qqizinchi yil kutilmagan voqea yuz berdi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "👑",
+    "⚔️"
+   ],
+   "text": "Taxt uchun\nkurash",
+   "say": "Taxt uchun kurashda Ulug‘bek hokimiyatdan ayrildi va halok bo‘ldi. Bu kurashda unga qarshi chiqqanlar orasida o‘z o‘g‘li ham bor edi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🏚️"
+   ],
+   "text": "Rasadxona\nqarovsiz qoldi\nva vayron bo‘ldi",
+   "say": "Olimlar tarqab ketdi. Rasadxona qarovsiz qoldi va vaqt o‘tib vayron bo‘ldi. Uning o‘rnini ham odamlar unutib yubordi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "📜",
+    "✨"
+   ],
+   "label": "Eng qimmat xazina —\nyulduzlar jadvali",
+   "say": "Lekin rasadxonaning eng qimmat xazinasi bino emas, yulduzlar jadvali yozilgan kitob edi."
+  },
+  {
+   "type": "cliff",
+   "icons": [
+    "📜",
+    "🏃"
+   ],
+   "text": "Kitobni bir kishi\nolib ketdi.\nU kim edi?",
+   "say": "Rivoyatlarga ko‘ra, o‘sha notinch kunlarda bir kishi bu jadvalni olib, Samarqanddan chiqib ketdi. U kim edi va kitobni qayerga olib bordi?"
+  }
+ ],
+ "caption": "3-qism. 1449-yil: taxt uchun kurashda Ulug‘bek halok bo‘ldi, rasadxona vayron bo‘ldi. 📜\n\nLekin eng qimmat xazina — yulduzlar jadvali — yo‘qolmadi. Uni bir kishi olib ketdi...\n\n👇 Sizningcha, u kim edi? Izohda yozing.\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #yoqolganrasadxona #ulugbek #samarqand #tarix #oʻzbekiston"
+}

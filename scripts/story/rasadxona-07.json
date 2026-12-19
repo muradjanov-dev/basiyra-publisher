@@ -1,0 +1,72 @@
+{
+ "id": "rasadxona-07",
+ "story": "yoqolgan-rasadxona",
+ "episode": 7,
+ "series": "Hikoya · Yo‘qolgan rasadxona",
+ "title": [
+  "YO‘QOLGAN",
+  "RASADXONA SIRI"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "U O‘ZI TOPGAN",
+   "RASADXONADA",
+   "DAFN ETILGAN"
+  ],
+  "icons": [
+   "🌙",
+   "🏛️"
+  ],
+  "episode": "7-QISM"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "icons": [
+    "🪦",
+    "🌙"
+   ],
+   "text": "Vyatkin rasadxonani topdi. Uning so‘nggi vasiyati hammani hayron qoldirdi...",
+   "say": "Oldingi qismda: Vyatkin rasadxonani topdi. Uning so‘nggi vasiyati esa hammani hayron qoldirdi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🏛️",
+    "🌙"
+   ],
+   "text": "Meni rasadxona\nyonida\ndafn eting",
+   "say": "Vyatkin o‘zi topgan rasadxona yonida dafn etilishni vasiyat qildi. Bir ming to‘qqiz yuz o‘ttiz ikkinchi yil u vafot etgach, vasiyati bajarildi."
+  },
+  {
+   "type": "steps",
+   "items": [
+    "1420-yillar — rasadxona quriladi",
+    "1449 — vayron bo‘ladi",
+    "1665 — Oksfordda jadval nashri",
+    "1908 — yer ostidan topiladi"
+   ],
+   "say": "Endi butun hikoyani bir ko‘zdan kechiraylik: qurilish, vayronlik, Oksford va qayta topilish."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "⭐"
+   ],
+   "text": "Bino vayron bo‘ldi\nilm esa\nyo‘l topdi",
+   "say": "Bino vayron bo‘ldi. Lekin ilm yo‘l topib, avloddan avlodga, shahardan shaharga o‘tdi."
+  },
+  {
+   "type": "cliff",
+   "icons": [
+    "📖",
+    "✨"
+   ],
+   "text": "Yangi hikoya\nertaga boshlanadi",
+   "stamp": "YANGI HIKOYA — ERTAGA 20:00",
+   "say": "“Yo‘qolgan rasadxona siri” shu yerda tugadi. Ertaga esa butunlay yangi hikoya boshlanadi. Uni o‘tkazib yubormang."
+  }
+ ],
+ "caption": "7-qism, final. Vyatkin o‘zi topgan Ulug‘bek rasadxonasi yonida dafn etilishni vasiyat qilgan — vasiyati bajarilgan. 🌙🏛️\n\nBino vayron bo‘ldi, ilm esa yo‘l topdi: Samarqand → Istanbul → Oksford → qayta Samarqand.\n\n👇 Keyingi hikoya qaysi mavzuda bo‘lsin? Izohda yozing.\n🔔 Yangi hikoya ertaga soat 20:00 da.\n\n#hikoya #yoqolganrasadxona #ulugbek #samarqand #tarix #oʻzbekiston"
+}

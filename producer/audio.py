@@ -150,16 +150,17 @@ SERIES_MOODS = {
     "bizning olimlar": ["wonder", "epic", "mystery"],
     "bolaga tushuntirgandek": ["calm", "wonder"],
     "tafakkur": ["mystery", "wonder", "calm"],
+    "hikoya": ["mystery", "epic"],
 }
 
 
 def plan(script, starts, durs):
     """qaysi musiqa va qaysi effekt qayerda — tasodifiy, lekin sahnaga mos."""
     rng = random.Random(script.get("id") or script.get("title", [""])[0])
-    ser = (script.get("series") or "").lower()
+    ser = "hikoya" if script.get("story") else (script.get("series") or "").lower()
     mood = script.get("music")
     if mood is None:
-        mood = None if rng.random() < .3 else rng.choice(SERIES_MOODS.get(ser, list(MOODS)))
+        mood = rng.choice(SERIES_MOODS["hikoya"]) if script.get("story") else None if rng.random() < .3 else rng.choice(SERIES_MOODS.get(ser, list(MOODS)))
     if mood == "none":
         mood = None
     prof = script.get("sfx")
@@ -186,6 +187,11 @@ def plan(script, starts, durs):
             ev.append((st + 1.6, rng.choice(["ding", "boom"]), .7))
         if ty in ("big", "quote", "steps") and rng.random() < p * .8:
             ev.append((st + .25, "paper", .7))
+        if ty == "cliff":
+            ev.append((st + .2, "riser", .55))
+            ev.append((st + max(.8, d - 1.5), "boom", .9))
+        if ty == "recap" and i == 0:
+            ev.append((st + .05, "whoosh", .6))
         if ty == "cta" and rng.random() < p:
             ev.append((st + .9, "sparkle", .7))
     return mood, prof, ev

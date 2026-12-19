@@ -39,3 +39,18 @@ Har sahnada ixtiyoriy `theme` (fonni almashtirish).
   Jumboq (javob caption oxirida, nuqtalardan keyin) · So‘zlar tarixi · Ixtirolar tarixi · Bilasizmi?
 - Fon (theme) mavzuga mos va xilma-xil bo'lsin; ketma-ket ikkita postda bir xil fon bo'lmasin.
 - Mavzu takrorlanmasin: `scripts/` va `scripts/done/` dagi barcha mavzularni tekshiring.
+
+# Davomli hikoyalar (scripts/story/*.json)
+
+Har kuni soat 20:00 dagi post (STORY_HOUR=20, Toshkent) — hikoyaning navbatdagi qismi. Fayl nomi: `<hikoya-slug>-NN.json` (nom bo'yicha tartib bilan chiqadi, keyin `scripts/story/done/` ga o'tadi).
+
+Qo'shimcha maydonlar: `"story": "<slug>"`, `"episode": N`, `"series": "Hikoya · <Hikoya nomi>"`, `"cover": {..., "episode": "N-QISM"}`. `title` butun hikoya uchun bir xil.
+
+Qism tuzilishi (5–6 sahna, 60–90 so'z):
+1. `recap` (2-qismdan boshlab) — `text`: oldingi qismning intrigasi 1 jumlada; `say` "Oldingi qismda: ..." bilan boshlanadi. 1-qism `hook` bilan boshlanadi.
+2. Oldingi qism savoliga JAVOB (birinchi 1–2 sahnada).
+3. Hikoyani rivojlantirish.
+4. Oxirgi sahna `cliff` — `text` (2–3 qator, eng qiziq joyda to'xtaydi, oxirgi qator sariq), `say` savol yoki tugallanmagan jumla bilan tugaydi; ixtiyoriy `stamp` (default "DAVOMI ERTAGA 20:00 DA"). Final qismda stamp: "YANGI HIKOYA — ERTAGA 20:00".
+Caption: "N-qism. ..." + intriga + taxmin so'raydigan savol + "🔔 Davomi ertaga soat 20:00 da."
+
+Hikoyalar haqiqiy tarixiy/ilmiy voqealarga asoslanadi (5–8 qism). Har bir fakt tekshiriladi; aniq bo'lmagani "rivoyatga ko'ra" deb beriladi.

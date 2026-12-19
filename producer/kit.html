@@ -133,6 +133,19 @@ const SC={
   c.font='italic 72px "Crimson Text"';const L=wrap('“'+s.text+'”',880);paperCard(W/2,1020,980,L.length*86+120,.015,cl((ut-.2)/.3));
   c.save();c.globalAlpha=cl((ut-.3)/.3);c.fillStyle='#2a1e12';c.textAlign='center';L.forEach((l,i)=>c.fillText(l,W/2,1020-(L.length-1)*43+i*86+24));c.restore();
   if(s.who)stroked('— '+s.who,W/2,1020+L.length*43+140,'64px Anton','#ffd21f',14,cl((ut-.6)/.3))},
+ recap(s,ut){c.fillStyle='rgba(0,0,0,.35)';c.fillRect(0,0,W,H);
+  c.save();c.globalAlpha=cl(ut/.25);c.font='700 40px "Fira Sans"';const tg='◀ OLDINGI QISMDA',tw=c.measureText(tg).width+50;c.fillStyle='#c8372d';rr(W/2-tw/2,540,tw,64,8);c.fill();c.fillStyle='#fff';c.textAlign='center';c.fillText(tg,W/2,585);c.restore();
+  c.font='italic 64px "Crimson Text"';const L=wrap(s.text||'',860);paperCard(W/2,900,960,L.length*80+110,-.012,cl((ut-.15)/.3),'#e9dcc0');
+  c.save();c.globalAlpha=cl((ut-.25)/.3);c.fillStyle='#2a1e12';c.textAlign='center';c.font='italic 64px "Crimson Text"';L.forEach((l,i)=>c.fillText(l,W/2,900-(L.length-1)*40+i*80+22));c.restore();
+  if(s.icons)icons(s.icons.slice(0,2),W/2,1250,170,ut,240)},
+ cliff(s,ut,d){const k=cl(ut/Math.max(1,d-1.6));c.fillStyle=`rgba(0,0,0,${.25+.45*k})`;c.fillRect(0,0,W,H);
+  const ic=s.icons||['❓'];const sz=260+80*eio(k);ic.slice(0,2).forEach((e,i)=>sticker(e,W/2+(i-(ic.length>1?.5:0))*(ic.length>1?320:0),700,sz,cl(ut/.3),Math.sin(ut*3+i)*.04,1));
+  const lines=String(s.text||'').toUpperCase().split('\n').flatMap(l=>{c.font='100px Anton';return wrap(l,940)});const fs=fitFont(lines,104,940);
+  lines.forEach((l,i)=>stroked(l,W/2,1060+i*(fs+16),`${fs}px Anton`,i===lines.length-1?'#ffd21f':'#fff',18,cl((ut-.3-i*.25)/.3)));
+  const st=Math.max(.8,d-1.5),a=cl((ut-st)/.12),sc=1+1.4*(1-eo(cl((ut-st)/.25)));
+  if(a>0){c.save();c.globalAlpha=a;c.translate(W/2,1500);c.rotate(-.06);c.scale(sc,sc);c.strokeStyle='#e0342a';c.lineWidth=10;c.font='92px Anton';const st1=s.stamp||'DAVOMI ERTAGA 20:00 DA',w=Math.min(980,c.measureText(st1).width+80);
+   rr(-w/2,-80,w,124,14);c.stroke();c.fillStyle='#e0342a';c.textAlign='center';let f=92;while(c.measureText(st1).width>w-60&&f>50){f-=4;c.font=f+'px Anton'}c.fillText(st1,0,f*.36);c.restore();
+   stroked(s.sub||'🔔 Obuna bo‘ling — davomini o‘tkazib yubormang',W/2,1650,'600 46px "Fira Sans"','#fff',9,cl((ut-st-.3)/.3))}},
  cta(s,ut){const ic=s.icons||['💬'];icons(ic.slice(0,2),W/2,700,230,ut,300);
   const lines=String(s.text||'Izohda yozing').toUpperCase().split('\n').flatMap(l=>{c.font='100px Anton';return wrap(l,920)});const fs=fitFont(lines,100,920);
   lines.forEach((l,i)=>stroked(l,W/2,1000+i*(fs+16),`${fs}px Anton`,i?'#ffd21f':'#fff',16,cl((ut-.3)/.3)));
@@ -152,6 +165,7 @@ function cover(t){const cv0=S.cover;if(!cv0)return false;
    c.save();c.font=`${fs}px Anton`;c.textAlign='center';c.fillStyle='#1a120a';c.fillText(l,W/2,y);c.restore()}
   else stroked(l,W/2,y,`${fs}px Anton`,'#fff',20,1);
   y+=fs+38});
+ if(cv0.episode){c.save();c.translate(W-170,380);c.rotate(.12);c.fillStyle='#e0342a';c.shadowColor='rgba(0,0,0,.5)';c.shadowBlur=16;rr(-150,-62,300,124,12);c.fill();c.shadowColor='transparent';c.fillStyle='#fff';c.textAlign='center';c.font='88px Anton';c.fillText(cv0.episode,0,32);c.restore()}
  if(S.series){c.save();c.font='700 40px "Fira Sans"';const tx=S.series.toUpperCase(),w=c.measureText(tx).width+60;c.translate(W/2,y+30);c.fillStyle='#c8372d';rr(-w/2,-38,w,68,8);c.fill();c.fillStyle='#fff';c.textAlign='center';c.fillText(tx,0,12);c.restore()}
  grade();return true}
 /* ---------- frame ---------- */
@@ -161,8 +175,8 @@ function draw(t){if(S.cover&&t<COVER){cover(t);return}
  const z=1+.035*(ut/d);c.save();c.translate(W/2,H/2);c.scale(z,z);c.translate(-W/2,-H/2);bg(t,s.theme||S.theme);c.restore();
  if(TH.paper&&!s.theme){}
  (SC[s.type]||SC.big)(s,ut,d);
- const first=si===0;if(s.type!=='cta')header(1,!first||ut>1e9);badge(1);
- if(s.type!=='cta')caption(si,ut-(S.lead||.25));
+ const first=si===0;if(s.type!=='cta'&&s.type!=='cliff')header(1,!first||ut>1e9);badge(1);
+ if(s.type!=='cta'&&!(s.type==='cliff'&&ut>Math.max(.8,d-1.5)))caption(si,ut-(S.lead||.25));
  grade();
  const fi=cl(ut/.25),fo=cl((d-ut)/.25);
  if(si===0&&S.cover&&t<COVER+CX){if(!covReady){const m=c;const g=COV.getContext('2d');c=g;cover(0);c=m;covReady=true}c.globalAlpha=1-cl((t-COVER)/CX);c.drawImage(COV,0,0);c.globalAlpha=1}

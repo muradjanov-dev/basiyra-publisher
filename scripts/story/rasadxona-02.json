@@ -1,0 +1,82 @@
+{
+ "id": "rasadxona-02",
+ "story": "yoqolgan-rasadxona",
+ "episode": 2,
+ "series": "Hikoya · Yo‘qolgan rasadxona",
+ "title": [
+  "YO‘QOLGAN",
+  "RASADXONA SIRI"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "BU YERDA",
+   "OSMON",
+   "O‘LCHANGAN"
+  ],
+  "icons": [
+   "🏛️",
+   "⭐"
+  ],
+  "episode": "2-QISM"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "icons": [
+    "⛏️",
+    "🪨"
+   ],
+   "text": "Samarqand yaqinida yer ostidan darajalar o‘yilgan ulkan marmar yoy topildi...",
+   "say": "Oldingi qismda: Samarqand yaqinida yer ostidan darajalar o‘yilgan ulkan marmar yoy topildi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "👑",
+    "🔭"
+   ],
+   "label": "Mirzo Ulug‘bek\nrasadxonasi",
+   "say": "Bu — Mirzo Ulug‘bek rasadxonasining qoldig‘i edi. U bir ming to‘rt yuz yigirmanchi yillarda qurilgan."
+  },
+  {
+   "type": "number",
+   "icon": "🏛️",
+   "value": 30,
+   "prefix": ">",
+   "suffix": " M",
+   "unit": "balandlik, 3 qavat",
+   "label": "Aylana bino, diametri qariyb 46 metr",
+   "say": "Taxminlarga ko‘ra bino uch qavatli, balandligi o‘ttiz metrdan ortiq aylana inshoot bo‘lgan."
+  },
+  {
+   "type": "number",
+   "icon": "📐",
+   "value": 40,
+   "prefix": "~",
+   "suffix": " M",
+   "unit": "asbob radiusi",
+   "label": "Topilgan yoy — ulkan meridian asbobining qismi",
+   "say": "Topilgan yoy esa radiusi qariyb qirq metr bo‘lgan ulkan o‘lchov asbobining bir qismi edi."
+  },
+  {
+   "type": "number",
+   "icon": "⭐",
+   "value": 1018,
+   "unit": "yulduz",
+   "label": "Ulug‘bek jadvalidagi yulduzlar",
+   "say": "Shu yerda Ulug‘bek va olimlari bir ming o‘n sakkiz yulduzning o‘rnini hisoblab chiqdi."
+  },
+  {
+   "type": "cliff",
+   "icons": [
+    "⏳",
+    "⚔️"
+   ],
+   "text": "Lekin 1449-yil\nkutilmagan voqea\nyuz berdi...",
+   "stamp": "DAVOMI ERTAGA 20:00 DA",
+   "say": "Lekin bu buyuk rasadxona uzoq yashamadi. Bir ming to‘rt yuz qirq to‘qqizinchi yil Samarqandda hamma narsani o‘zgartirgan voqea yuz berdi..."
+  }
+ ],
+ "caption": "2-qism. Marmar yoy — Mirzo Ulug‘bek rasadxonasining qoldig‘i. Bu yerda 1018 yulduzning o‘rni hisoblangan. 🏛️⭐\n\nLekin 1449-yilda hammasi o‘zgardi...\n\n👇 Sizningcha, nima bo‘lgan? Izohda yozing.\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #yoqolganrasadxona #ulugbek #samarqand #tarix #oʻzbekiston"
+}

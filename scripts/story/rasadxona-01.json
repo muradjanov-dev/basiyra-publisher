@@ -1,0 +1,68 @@
+{
+ "id": "rasadxona-01",
+ "story": "yoqolgan-rasadxona",
+ "episode": 1,
+ "series": "Hikoya · Yo‘qolgan rasadxona",
+ "title": [
+  "YO‘QOLGAN",
+  "RASADXONA SIRI"
+ ],
+ "theme": "desert",
+ "cover": {
+  "text": [
+   "450 YIL",
+   "YER OSTIDA",
+   "YOTGAN SIR"
+  ],
+  "icons": [
+   "⛏️",
+   "🏜️"
+  ],
+  "episode": "1-QISM"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "⛏️",
+    "🏜️"
+   ],
+   "say": "Samarqand yaqinidagi bir tepalik ostida to‘rt yuz ellik yildan ortiq bir sir yotgan. Hech kim uning u yerdaligini bilmagan."
+  },
+  {
+   "type": "number",
+   "icon": "📅",
+   "value": 1908,
+   "unit": "yil, Samarqand",
+   "label": "Bir arxeolog tepalikni qaziy boshlaydi",
+   "say": "Bir ming to‘qqiz yuz sakkizinchi yil. Bir arxeolog eski qo‘lyozmalarni o‘rganib, shu tepalikni qaziy boshlaydi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🪨"
+   ],
+   "text": "Yer ostidan\nulkan marmar\nyoy chiqadi",
+   "say": "Bir necha kundan keyin belkurak qattiq narsaga uriladi. Yer ostidan ulkan, silliq marmar yoy chiqib keladi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "📏",
+    "🔢"
+   ],
+   "label": "Har bir darajasi\n70 santimetr",
+   "say": "Yoy ustida darajalar va raqamlar o‘yilgan. Har bir darajaning uzunligi qariyb yetmish santimetr."
+  },
+  {
+   "type": "cliff",
+   "icons": [
+    "❓",
+    "🪨"
+   ],
+   "text": "Bu yoy nima edi?\nUni kim qurgan?",
+   "say": "Bu yoy yer yuzidagi eng ulkan ilmiy asboblardan birining bo‘lagi edi. Lekin uni kim qurgan? Va nega u to‘rt yarim asr yer ostida unutilib yotdi?"
+  }
+ ],
+ "caption": "1-qism. 1908-yil, Samarqand. Tepalik ostidan ulkan marmar yoy chiqadi — darajalar va raqamlar o‘yilgan. ⛏️\n\nBu nima edi? Uni kim qurgan?\n\n👇 Sizningcha, bu nima? Izohda yozing.\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #yoqolganrasadxona #ulugbek #samarqand #tarix #oʻzbekiston"
+}
