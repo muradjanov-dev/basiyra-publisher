@@ -92,6 +92,8 @@ def voice_for(gender):
 def allowed(need, priority=False):
     """oylik kreditni oy oxirigacha teng taqsimlaydi; hikoya (story) qismlari ustuvor"""
     import time
+    if cfg().get("eleven", {}).get("only_story") and not priority:
+        return False, -1, 0
     left, s = remaining()
     if left - need < 200:
         return False, left, 0
