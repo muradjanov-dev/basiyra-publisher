@@ -81,7 +81,7 @@ def build_queue_item(sp, qdir):
     subprocess.run(git + ["commit", "-m", f"Auto: carousel {stem}"], check=True)
     sha = subprocess.run(git + ["rev-parse", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()
     for _ in range(3):
-        if subprocess.run(git + ["pull", "--rebase", "-q"]).returncode == 0 and subprocess.run(git + ["push", "-q"]).returncode == 0:
+        if subprocess.run(git + ["pull", "--rebase", "--autostash", "-q"]).returncode == 0 and subprocess.run(git + ["push", "-q"]).returncode == 0:
             break
     sha = subprocess.run(git + ["rev-parse", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()
     urls = [f"https://raw.githubusercontent.com/{repo}/{sha}/carousel/{stem}/{f.name}" for f in files]
