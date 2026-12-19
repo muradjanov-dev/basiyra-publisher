@@ -36,10 +36,20 @@ def use_eleven_now(sp):
         print("ElevenLabs tekshiruvi:", str(e)[:150]); return False
 
 
-def fetch_prerendered(stem, out):
+UPCOMING = ROOT / "state" / "upcoming.json"
+
+
+def upcoming():
+    try:
+        return json.loads(UPCOMING.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return []
+
+
+def fetch_prerendered(stem, out, tag="videos"):
     """oldindan yasalgan videoni GitHub Release'dan oladi (bo'lmasa False)"""
     repo = os.environ.get("GITHUB_REPOSITORY", "muradjanov-dev/basiyra-publisher")
-    base = f"https://github.com/{repo}/releases/download/videos/{stem}"
+    base = f"https://github.com/{repo}/releases/download/{tag}/{stem}"
     try:
         out.mkdir(parents=True, exist_ok=True)
         meta = urllib.request.urlopen(base + ".json", timeout=60).read()
@@ -102,7 +112,14 @@ def main():
         print("OGOHLANTIRISH: ssenariylar banki bo'sh")
         notify("⚠️ Basiyra: ssenariylar banki bo'sh — yangi ssenariylar kerak")
         return
-    sp = bank[0] if use_story else pick(bank)
+    up = [u for u in upcoming() if (ROOT / "scripts" / f"{u}.json").exists()]
+    if not use_story and up and not preview:   # siz ko'rib chiqqan navbatdagi video — qayta yasalmaydi
+        sp = ROOT / "scripts" / f"{up[0]}.json"; out = q / sp.stem
+        if fetch_prerendered(sp.stem, out, "previews"):
+            UPCOMING.write_text(json.dumps(up[1:], ensure_ascii=False), encoding="utf-8")
+            done = sp.parent / "done"; done.mkdir(parents=True, exist_ok=True); shutil.move(str(sp), done / sp.name)
+            print("ko'rib chiqilgan video navbatga qo'yildi:", sp.stem); return
+    sp = bank[0] if use_story else pick([b for b in bank if b.stem not in up] or bank)
     out = (ROOT / "preview" / sp.stem) if preview else (q / sp.stem)
     use_eleven_now(sp)   # hisobot uchun
     try:   # har doim yangi yasaymiz: yangi ovozlar va jonli musiqa bilan; tayyor video faqat zaxira

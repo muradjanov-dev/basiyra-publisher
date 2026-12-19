@@ -1,0 +1,39 @@
+"""Keyingi N ta postni oldindan yasab, ko'rib chiqish uchun 'previews' release'ga qo'yadi.
+state/upcoming.json — shu tartibda chiqadi (qayta yasalmaydi).
+  python producer/previews.py 3
+"""
+import json, shutil, subprocess, sys
+from pathlib import Path
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "producer"))
+import next as nx, produce  # noqa: E402
+
+
+def main():
+    n = int(sys.argv[1]) if len(sys.argv) > 1 else 3
+    have = [u for u in nx.upcoming() if (ROOT / "scripts" / f"{u}.json").exists()]
+    bank = sorted((ROOT / "scripts").glob("*.json"))
+    chosen = list(have)
+    while len(chosen) < n:
+        rest = [b for b in bank if b.stem not in chosen]
+        if not rest:
+            break
+        chosen.append(nx.pick(rest).stem)
+    out = ROOT / "previews_out"; out.mkdir(exist_ok=True)
+    files = []
+    for stem in chosen[len(have):]:
+        d = out / stem
+        produce.produce(ROOT / "scripts" / f"{stem}.json", d)
+        shutil.copy(d / "video.mp4", out / f"{stem}.mp4"); shutil.copy(d / "post.json", out / f"{stem}.json")
+        files += [str(out / f"{stem}.mp4"), str(out / f"{stem}.json")]
+    if files:
+        subprocess.run(["gh", "release", "view", "previews"], capture_output=True).returncode or None
+        if subprocess.run(["gh", "release", "view", "previews"], capture_output=True).returncode:
+            subprocess.run(["gh", "release", "create", "previews", "--title", "Previews", "--notes", "Ko'rib chiqish uchun navbatdagi videolar"], check=True)
+        subprocess.run(["gh", "release", "upload", "previews", *files, "--clobber"], check=True)
+    nx.UPCOMING.write_text(json.dumps(chosen, ensure_ascii=False), encoding="utf-8")
+    print("navbat:", chosen)
+
+
+if __name__ == "__main__":
+    main()
