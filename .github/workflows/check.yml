@@ -1,0 +1,17 @@
+name: Token check
+
+on:
+  push:
+    paths: [".check-now"]
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check token permissions
+        env:
+          IG_TOKEN_MAIN: ${{ secrets.IG_TOKEN_MAIN }}
+        run: python3 publisher/dm_bot.py --check

@@ -75,7 +75,30 @@ def send_private(acc, token, comment_id, text):
                {"recipient": {"comment_id": comment_id}, "message": {"text": text}})
 
 
+def check():
+    """Token ruxsatlarini tekshiradi (tokenning o'zini chiqarmaydi)."""
+    accounts = json.loads((ROOT / "config" / "accounts.json").read_text(encoding="utf-8"))
+    for name, acc in accounts.items():
+        token = clean_token(os.environ.get(acc["token_secret"], ""))
+        print(f"=== {name} ===")
+        def t(label, fn):
+            try:
+                r = fn(); print(f"OK   {label}: {r}")
+            except RuntimeError as e:
+                print(f"XATO {label}: {e}")
+        t("ruxsatlar (/me/permissions)", lambda: ", ".join(f"{p['permission']}={p['status']}" for p in req("GET", f"{GRAPH}/me/permissions", {"access_token": token}).get("data", [])))
+        t("Instagram akkaunt", lambda: req("GET", f"{GRAPH}/{acc['ig_user_id']}", {"fields": "username,followers_count,media_count", "access_token": token}))
+        t("ulangan Facebook sahifalar (/me/accounts)", lambda: [(p.get("name"), p.get("id"), (p.get("instagram_business_account") or {}).get("id")) for p in req("GET", f"{GRAPH}/me/accounts", {"fields": "name,id,instagram_business_account", "access_token": token}).get("data", [])])
+        media = []
+        t("oxirgi postlar", lambda: media.extend(req("GET", f"{GRAPH}/{acc['ig_user_id']}/media", {"fields": "id,permalink,comments_count", "limit": 3, "access_token": token}).get("data", [])) or media)
+        if media:
+            t("izohlarni o'qish (instagram_manage_comments)", lambda: [(c.get("username"), c.get("text")) for c in req("GET", f"{GRAPH}/{media[0]['id']}/comments", {"fields": "id,text,username", "access_token": token}).get("data", [])][:5])
+        t("DM suhbatlar (instagram_manage_messages)", lambda: len(req("GET", f"{GRAPH}/{acc['ig_user_id']}/conversations", {"platform": "instagram", "access_token": token}).get("data", [])))
+
+
 def main():
+    if "--check" in sys.argv:
+        return check()
     dry = "--dry-run" in sys.argv
     accounts = json.loads((ROOT / "config" / "accounts.json").read_text(encoding="utf-8"))
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
