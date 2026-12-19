@@ -143,7 +143,12 @@ LAST_TRACK = {}
 def real_music(mood, dur, rng):
     """haqiqiy ijro etilgan trekdan tasodifiy joydan bo'lak (CC BY 4.0)"""
     import subprocess
-    tracks = (MUSIC.get("tracks") or {}).get(mood)
+    el = (MUSIC.get("eleven") or {})
+    pool = el.get(mood) or [x for v in el.values() for x in v]
+    if pool:   # jonli ElevenLabs musiqasi ustuvor; eski sekin treklardan faqat tanlab olinganlari
+        tracks = pool + [t for t in (MUSIC.get("tracks") or {}).get(mood, []) if t.get("keep")]
+    else:
+        tracks = (MUSIC.get("tracks") or {}).get(mood)
     if not tracks:
         return None
     t = tracks[int(rng.integers(len(tracks)))]
@@ -159,7 +164,7 @@ def real_music(mood, dur, rng):
     rms = np.sqrt((y ** 2).mean()) + 1e-6; y *= 0.12 / rms        # bir xil balandlik
     fi, fo = int(SR * 1.5), int(SR * 2.5)
     y[:fi] *= np.linspace(0, 1, fi); y[-fo:] *= np.linspace(1, 0, fo)
-    LAST_TRACK.update(title=t["title"], credit=MUSIC.get("credit"))
+    LAST_TRACK.update(title=t["title"], credit=t.get("credit", MUSIC.get("credit")))
     return np.clip(y, -1, 1)
 
 

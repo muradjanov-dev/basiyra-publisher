@@ -104,8 +104,13 @@ def main():
         return
     sp = bank[0] if use_story else pick(bank)
     out = (ROOT / "preview" / sp.stem) if preview else (q / sp.stem)
-    if use_eleven_now(sp) or not fetch_prerendered(sp.stem, out):
+    use_eleven_now(sp)   # hisobot uchun
+    try:   # har doim yangi yasaymiz: yangi ovozlar va jonli musiqa bilan; tayyor video faqat zaxira
         produce.produce(sp, out)
+    except Exception as e:  # noqa: BLE001
+        print("yasashda xato, tayyor zaxira video olinadi:", str(e)[:200])
+        if not fetch_prerendered(sp.stem, out):
+            raise
     if not preview:
         done = sp.parent / "done"; done.mkdir(parents=True, exist_ok=True)
         shutil.move(str(sp), done / sp.name)

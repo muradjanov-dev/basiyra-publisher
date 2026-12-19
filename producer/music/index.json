@@ -16,7 +16,8 @@
    },
    {
     "file": "from-here.ogg",
-    "title": "From Here"
+    "title": "From Here",
+    "keep": true
    },
    {
     "file": "the-forest-awakes.ogg",
@@ -30,7 +31,8 @@
    },
    {
     "file": "find-you.ogg",
-    "title": "Find You"
+    "title": "Find You",
+    "keep": true
    },
    {
     "file": "hidden-tears.ogg",
@@ -44,7 +46,8 @@
   "mystery": [
    {
     "file": "ominosity.ogg",
-    "title": "Ominosity"
+    "title": "Ominosity",
+    "keep": true
    },
    {
     "file": "the-haunting.ogg",
@@ -52,7 +55,8 @@
    },
    {
     "file": "nevermore.ogg",
-    "title": "Nevermore"
+    "title": "Nevermore",
+    "keep": true
    },
    {
     "file": "deeper.ogg",
@@ -62,7 +66,8 @@
   "epic": [
    {
     "file": "destiny.ogg",
-    "title": "Destiny"
+    "title": "Destiny",
+    "keep": true
    },
    {
     "file": "faith.ogg",
