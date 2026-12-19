@@ -1,0 +1,180 @@
+{
+ "posts": {
+  "001-beruniy": {
+   "series": "?",
+   "title": "001-beruniy.json",
+   "words": 0,
+   "published_at": "2026-12-19T09:35:30.727750+00:00",
+   "permalink": "https://www.instagram.com/reel/DhIBMAQAHZN/",
+   "voice": null,
+   "metrics": {
+    "views": 17,
+    "reach": 7,
+    "saved": 0,
+    "shares": 4,
+    "likes": 6,
+    "comments": 2,
+    "total_interactions": 16,
+    "ig_reels_avg_watch_time": 10988
+   },
+   "score": 151
+  },
+  "002-ulugbek": {
+   "series": "Bizning olimlar",
+   "title": "ULUGʻBEK 1018 YULDUZNI QANDAY SANAGAN?",
+   "words": 87,
+   "published_at": "2026-12-19T13:10:00+00:00",
+   "permalink": "https://www.instagram.com/reel/DhIY01MAKc1/",
+   "voice": null,
+   "metrics": {
+    "views": 140,
+    "reach": 120,
+    "saved": 0,
+    "shares": 10,
+    "likes": 11,
+    "comments": 8,
+    "total_interactions": 32,
+    "ig_reels_avg_watch_time": 6492
+   },
+   "score": 487
+  },
+  "003-internet": {
+   "series": "Bolaga tushuntirgandek",
+   "title": "INTERNET QANDAY ISHLAYDI?",
+   "words": 82,
+   "published_at": "2026-12-19T14:40:01.661135+00:00",
+   "permalink": "https://www.instagram.com/reel/DhIkBm2T6mT/",
+   "voice": null,
+   "metrics": {
+    "views": 138,
+    "reach": 112,
+    "saved": 0,
+    "shares": 0,
+    "likes": 6,
+    "comments": 1,
+    "total_interactions": 8,
+    "ig_reels_avg_watch_time": 9888
+   },
+   "score": 164
+  },
+  "004-kor-nuqta": {
+   "series": "Tafakkur",
+   "title": "MIYANGIZ SIZNI ALDAYAPTI",
+   "words": 90,
+   "published_at": "2026-12-19T16:18:46.905004+00:00",
+   "permalink": "https://www.instagram.com/reel/DhIvUvbBXX-/",
+   "voice": null,
+   "metrics": {
+    "views": 139,
+    "reach": 119,
+    "saved": 0,
+    "shares": 11,
+    "likes": 5,
+    "comments": 8,
+    "total_interactions": 25,
+    "ig_reels_avg_watch_time": 8842
+   },
+   "score": 493
+  },
+  "005-xorazmiy": {
+   "series": "Bizning olimlar",
+   "title": "ALGORITM SO‘ZI QAYERDAN KELGAN?",
+   "words": 76,
+   "published_at": "2026-12-19T18:05:16.402784+00:00",
+   "permalink": "https://www.instagram.com/reel/DhI7g9aOFtH/",
+   "voice": null,
+   "metrics": {
+    "views": 1,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 23957
+   },
+   "score": 4
+  },
+  "006-osmon-kok": {
+   "series": "Bolaga tushuntirgandek",
+   "title": "NEGA OSMON KO‘K?",
+   "words": 80,
+   "published_at": "2026-12-19T18:24:56.788978+00:00",
+   "permalink": "https://www.instagram.com/reel/DhI9wLThs8B/",
+   "voice": "elevenlabs",
+   "metrics": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 0
+   },
+   "score": 3
+  },
+  "01-rasadxona-01": {
+   "series": "Hikoya · Yo‘qolgan rasadxona",
+   "title": "YO‘QOLGAN RASADXONA SIRI",
+   "words": 88,
+   "published_at": "2026-12-19T15:21:24.092373+00:00",
+   "permalink": "https://www.instagram.com/reel/DhIovnDOcwR/",
+   "voice": null,
+   "metrics": {
+    "views": 9,
+    "reach": 5,
+    "saved": 0,
+    "shares": 9,
+    "likes": 6,
+    "comments": 7,
+    "total_interactions": 24,
+    "ig_reels_avg_watch_time": 11174
+   },
+   "score": 308
+  }
+ },
+ "series": {
+  "Tafakkur": {
+   "n": 1,
+   "score": 123.25,
+   "views": 139,
+   "shares": 11,
+   "saved": 0,
+   "avg": 123.2
+  },
+  "Hikoya · Yo‘qolgan rasadxona": {
+   "n": 1,
+   "score": 77.0,
+   "views": 9,
+   "shares": 9,
+   "saved": 0,
+   "avg": 77.0
+  },
+  "Bizning olimlar": {
+   "n": 2,
+   "score": 122.75,
+   "views": 141,
+   "shares": 10,
+   "saved": 0,
+   "avg": 61.4
+  },
+  "?": {
+   "n": 1,
+   "score": 56.54588565770833,
+   "views": 17,
+   "shares": 4,
+   "saved": 0,
+   "avg": 56.5
+  },
+  "Bolaga tushuntirgandek": {
+   "n": 2,
+   "score": 41.75,
+   "views": 138,
+   "shares": 0,
+   "saved": 0,
+   "avg": 20.9
+  }
+ },
+ "updated": "2026-12-19T18:34:45.459676+00:00"
+}
