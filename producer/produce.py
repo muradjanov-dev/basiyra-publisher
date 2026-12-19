@@ -261,6 +261,16 @@ def produce(script_path, out_dir, fake=False):
     if "style" not in script and not script.get("story"):
         import random   # ~40% postlar — kinetik tipografiya uslubida
         script["style"] = "collage"   # birinchi post uslubi (personaj + manzara); kinetik faqat aniq so'ralganda
+    if "look" not in script:   # uslub terisi navbatma-navbat: lenta bir xil ko'rinmasin (hikoya qismlari bir xil teri)
+        import hashlib
+        try:
+            looks = json.loads((ROOT / "config" / "features.json").read_text(encoding="utf-8")).get("looks")
+        except Exception:  # noqa: BLE001
+            looks = None
+        looks = looks or ["collage", "gilded", "riso", "ink", "chalk", "poster"]
+        key = script.get("story") or script.get("id") or str(script.get("title"))
+        script["look"] = looks[int(hashlib.md5(("look" + key).encode()).hexdigest()[:8], 16) % len(looks)]
+    print("uslub terisi:", script["look"])
     out_dir = Path(out_dir); out_dir.mkdir(parents=True, exist_ok=True)
     work = Path(tempfile.mkdtemp())
     mp3s, durs, caps = [], [], []
@@ -276,7 +286,7 @@ def produce(script_path, out_dir, fake=False):
         script["caption"] = script["caption"].rstrip() + f"\n\n🎵 {info['credit']}"
     for a, b in (("«", '"'), ("»", '"'), ("“", '"'), ("”", '"')):   # Instagram yuklashda muammo bermasligi uchun
         script["caption"] = script["caption"].replace(a, b)
-    post = {"caption": script["caption"], "share_to_feed": True, "source": Path(script_path).name, "sound": info, "voice": vinfo}
+    post = {"caption": script["caption"], "share_to_feed": True, "source": Path(script_path).name, "sound": info, "voice": vinfo, "look": script.get("look")}
     if dm:
         post["dm"] = {k: dm[k] for k in ("keyword", "reply", "public_reply") if k in dm}
     (out_dir / "post.json").write_text(json.dumps(post, ensure_ascii=False, indent=2), encoding="utf-8")
