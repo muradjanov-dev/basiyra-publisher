@@ -1,0 +1,26 @@
+name: Analytics (insights → series ranking, weekly report)
+on:
+  workflow_dispatch:
+  push:
+    paths: [".analytics-now"]
+permissions:
+  contents: write
+concurrency: { group: state-write, cancel-in-progress: false }
+jobs:
+  analytics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect insights
+        env:
+          IG_TOKEN_MAIN: ${{ secrets.IG_TOKEN_MAIN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 publisher/analytics.py
+      - name: Save
+        run: |
+          git config user.name "publisher-bot"; git config user.email "publisher-bot@users.noreply.github.com"
+          git add state/analytics.json state/analytics.md
+          git commit -m "Auto: analytics" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

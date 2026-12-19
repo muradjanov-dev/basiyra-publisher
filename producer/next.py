@@ -54,6 +54,35 @@ def fetch_prerendered(stem, out):
         return False
 
 
+def pick(bank):
+    """natijalarga qarab: kuchli seriyalar ko'proq, lekin har 4-postda yangi/sinov mavzu va ketma-ket bir xil seriya yo'q"""
+    import random
+    try:
+        st = json.loads((ROOT / "state" / "analytics.json").read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return bank[0]
+    ser = {k: v.get("avg", 0) for k, v in st.get("series", {}).items() if v.get("n", 0) >= 2}
+    if not ser:
+        return bank[0]
+    last = max(st.get("posts", {}).values(), key=lambda p: p.get("published_at") or "", default={}).get("series")
+    cands = []
+    for sp in bank[:14]:
+        try:
+            se = json.loads(sp.read_text(encoding="utf-8")).get("series", "?")
+        except Exception:  # noqa: BLE001
+            continue
+        cands.append((sp, se))
+    n_done = len(st.get("posts", {}))
+    if n_done % 4 == 3:   # sinov: hali o'lchanmagan seriyalar
+        new = [c for c in cands if c[1] not in ser and c[1] != last]
+        if new:
+            print("tanlov: sinov seriyasi", new[0][1]); return new[0][0]
+    top = max(ser.values()) or 1
+    ranked = sorted([c for c in cands if c[1] != last] or cands, key=lambda c: -(ser.get(c[1], top * .6) + random.random() * top * .15))
+    print("tanlov:", ranked[0][1], "| reyting:", {k: round(v) for k, v in ser.items()})
+    return ranked[0][0]
+
+
 def main():
     acc = sys.argv[1]
     preview = "--preview" in sys.argv
@@ -73,7 +102,7 @@ def main():
         print("OGOHLANTIRISH: ssenariylar banki bo'sh")
         notify("⚠️ Basiyra: ssenariylar banki bo'sh — yangi ssenariylar kerak")
         return
-    sp = bank[0]
+    sp = bank[0] if use_story else pick(bank)
     out = (ROOT / "preview" / sp.stem) if preview else (q / sp.stem)
     if use_eleven_now(sp) or not fetch_prerendered(sp.stem, out):
         produce.produce(sp, out)
