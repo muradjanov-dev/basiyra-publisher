@@ -40,10 +40,79 @@ def cfg():
     return json.loads(CFG.read_text(encoding="utf-8")) if CFG.exists() else {}
 
 
+STATE = ROOT / "state" / "eleven.json"
+
+
+def state():
+    try:
+        return json.loads(STATE.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+def save_state(st):
+    STATE.parent.mkdir(parents=True, exist_ok=True)
+    STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def auto_pick(gender):
+    """config bo'sh bo'lsa — kutubxonadagi eng ko'p ishlatilgan o'zbekcha ovozni olib, saqlaydi"""
+    st = state()
+    if st.get("voices", {}).get(gender):
+        return st["voices"][gender]
+    for params in ({"language": "uz", "gender": gender, "page_size": 30, "sort": "usage_character_count_1y"},
+                   {"language": "uz", "gender": gender, "page_size": 30}):
+        vs = call("GET", "/v1/shared-voices", params).get("voices", [])
+        vs = [v for v in vs if (v.get("gender") or "").lower() == gender] or vs
+        for v in vs:
+            try:
+                r = add_shared(v["public_owner_id"], v["voice_id"], f"Basiyra {gender} - {v.get('name','')}"[:60])
+                vid = r.get("voice_id") or v["voice_id"]
+            except RuntimeError as e:
+                print("ovoz qo'shilmadi:", str(e)[:120]); continue
+            st.setdefault("voices", {})[gender] = vid
+            st.setdefault("voice_names", {})[gender] = v.get("name")
+            save_state(st)
+            print(f"ElevenLabs {gender} ovoz tanlandi: {v.get('name')} ({vid})")
+            return vid
+    return None
+
+
 def voice_for(gender):
     c = cfg().get("eleven", {})
     ids = c.get(gender) or []
-    return ids[0] if ids else None
+    if ids:
+        return ids[0]
+    try:
+        return auto_pick(gender)
+    except Exception as e:  # noqa: BLE001
+        print("ovoz tanlashda xato:", str(e)[:150]); return None
+
+
+def allowed(need, priority=False):
+    """oylik kreditni oy oxirigacha teng taqsimlaydi; hikoya (story) qismlari ustuvor"""
+    import time
+    left, s = remaining()
+    if left - need < 200:
+        return False, left, 0
+    reset = int(s.get("next_character_count_reset_unix") or 0)
+    days = max(1.0, (reset - time.time()) / 86400) if reset else 30.0
+    per_day = left / days
+    today = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 5 * 3600))
+    used = state().get("used", {}).get(today, 0)
+    ok = priority or used + need <= per_day * 1.05
+    return ok, left, int(per_day - used)
+
+
+def record(chars):
+    import time
+    st = state()
+    today = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 5 * 3600))
+    u = st.setdefault("used", {})
+    u[today] = u.get(today, 0) + chars
+    for k in sorted(u)[:-14]:
+        u.pop(k)
+    save_state(st)
 
 
 def tts(text, voice_id, mp3):

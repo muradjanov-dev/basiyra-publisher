@@ -222,19 +222,19 @@ def narrate(script, work, fake):
     says = [sc["say"] for sc in script["scenes"]]
     provider = "edge"
     if not fake and eleven.enabled():
-        vid = eleven.voice_for(gender)
         try:
-            left, _ = eleven.remaining()
-            need = sum(len(x) for x in says) + 50
-            reserve = int(os.environ.get("ELEVEN_RESERVE", "0"))
-            print(f"ElevenLabs: qoldi {left}, kerak {need}, ovoz {gender} {vid}")
-            if vid and left - need >= reserve:
+            need = sum(len(x) for x in says) + 20
+            ok, left, today_left = eleven.allowed(need, priority=bool(script.get("story")))
+            vid = eleven.voice_for(gender) if ok else None
+            print(f"ElevenLabs: qoldi {left}, bugungi limit {today_left}, kerak {need}, ovoz {gender} {vid}")
+            if vid:
                 out = []
                 for i, t in enumerate(says):
                     mp3 = work / f"s{i}.mp3"
                     out.append((mp3, eleven.tts(t, vid, mp3)))
+                eleven.record(need)
                 return out, {"provider": "elevenlabs", "gender": gender, "voice": vid}
-            print("ElevenLabs: kredit yetmaydi yoki ovoz tanlanmagan — bepul ovoz")
+            print("ElevenLabs: bugungi ulush tugadi yoki ovoz yo'q — bepul ovoz")
         except Exception as e:  # noqa: BLE001
             print("ElevenLabs xatosi, bepul ovozga o'tildi:", str(e)[:200])
     voice = EDGE_VOICES[gender]

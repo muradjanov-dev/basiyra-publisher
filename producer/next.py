@@ -22,19 +22,15 @@ def notify(text):
 
 
 def use_eleven_now(sp):
-    """ElevenLabs kaliti va krediti bo'lsa — videoni yangi ovoz bilan hozir yasaymiz"""
+    """ElevenLabs kaliti bo'lsa va bugungi ulush yetsa — videoni yangi ovoz bilan hozir yasaymiz"""
     try:
         import eleven
         if not eleven.enabled():
             return False
         script = json.loads(sp.read_text(encoding="utf-8"))
-        g = produce.pick_gender(script)
-        if not eleven.voice_for(g):
-            return False
-        left, _ = eleven.remaining()
-        need = sum(len(x["say"]) for x in script["scenes"]) + 50
-        ok = left - need >= int(os.environ.get("ELEVEN_RESERVE", "0"))
-        print(f"ElevenLabs: {'ishlatiladi' if ok else 'kredit yetmaydi'} (qoldi {left}, kerak {need})")
+        need = sum(len(x["say"]) for x in script["scenes"]) + 20
+        ok, left, today_left = eleven.allowed(need, priority=bool(script.get("story")))
+        print(f"ElevenLabs: {'ishlatiladi' if ok else 'bugungi ulush tugadi, tayyor video'} (qoldi {left}, bugun {today_left}, kerak {need})")
         return ok
     except Exception as e:  # noqa: BLE001
         print("ElevenLabs tekshiruvi:", str(e)[:150]); return False
