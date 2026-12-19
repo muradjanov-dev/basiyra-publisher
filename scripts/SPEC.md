@@ -1,3 +1,10 @@
+# MISSIYA (eng muhim qoida)
+@basiyra_mind — **tafakkur** sahifasi. Har bir post odamni o'ylashga undashi kerak: o'zi, hayoti, vaqti, niyati, sabr-shukri, ilm, Yaratganning belgilari, insonlar bilan munosabat haqida.
+- **Oddiy faktlar yo'q** («barmoq izlari har xil», «sakkizoyoqning 3 yuragi», «so'z qayerdan kelgan», jumboqlar, «bilasizmi»). Fakt faqat tafakkurga eshik bo'lsa ishlatiladi va undan keyin albatta «bu bizga nima deydi?» qismi bo'ladi.
+- Ruxsat etilgan seriyalar: **Tafakkur**, **Hikmat durdonalari** (tasavvuf, Rumiy, Attor, Naqshband, Yassaviy, Navoiy, Sa'diy…), **Bizning olimlar** (faqat hayotidan saboq bilan: sabr, ilmga muhabbat, xatodan o'rganish), **Hikoya** (davomli serial), **Koinot va inson** (hayrat → kamtarlik, shukr).
+- Har ssenariy oxirida tomoshabinga ochiq, o'ylantiradigan savol yoki kichik amaliy taklif bo'lsin («Bugun kimga rahmat aytmagansiz?»).
+- Postlarning ko'pchiligi animatsion video; kuniga 2 tasi rasmli karusel (tizim tanlaydi) — ular ham faqat tafakkur.
+
 # Ssenariy formati (scripts/*.json)
 
 Har bir fayl — bitta Reels. Fayl nomi: `NNN-qisqa-nom.json` (NNN — oldingi eng katta raqamdan keyingisi). Bank tartib bilan (nom bo'yicha) chiqariladi; chiqqanlari `scripts/done/` ga o'tadi.
