@@ -322,5 +322,22 @@
    "sync": 0,
    "dur": 3.604
   }
+ ],
+ "brand": [
+  {
+   "file": "brand-sting-1.wav",
+   "sync": 0,
+   "dur": 2.4
+  },
+  {
+   "file": "brand-sting-2.wav",
+   "sync": 0,
+   "dur": 2.4
+  },
+  {
+   "file": "brand-sting-3.wav",
+   "sync": 0,
+   "dur": 2.4
+  }
  ]
 }
