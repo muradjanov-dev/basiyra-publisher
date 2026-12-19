@@ -1,0 +1,41 @@
+name: Voice (free Uzbek TTS)
+
+on:
+  push:
+    paths: ["voice/**.txt", ".github/workflows/voice.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: voice
+  cancel-in-progress: false
+
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install edge-tts==7.0.2
+      - name: Generate missing voice files
+        env:
+          VOICE: uz-UZ-SardorNeural
+        run: |
+          for t in $(find voice -name '*.txt' | sort); do
+            mp3="${t%.txt}.mp3"; vtt="${t%.txt}.vtt"
+            if [ ! -f "$mp3" ] || [ "$t" -nt "$mp3" ]; then
+              voice="$VOICE"; [ -f "$(dirname $t)/voice.cfg" ] && voice="$(cat $(dirname $t)/voice.cfg)"
+              edge-tts --voice "$voice" --rate=+0% --file "$t" --write-media "$mp3" --write-subtitles "$vtt"
+              echo "made $mp3"
+            fi
+          done
+      - name: Commit
+        run: |
+          git config user.name "voice-bot"
+          git config user.email "voice-bot@users.noreply.github.com"
+          git add voice
+          git diff --cached --quiet || (git commit -m "Voice files" && git pull --rebase && git push)

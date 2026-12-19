@@ -6,6 +6,8 @@ on:
     - cron: "0 4 * * *"
     - cron: "0 8 * * *"
     - cron: "0 15 * * *"
+  push:
+    paths: [".publish-now"]
   workflow_dispatch:
     inputs:
       mode:
