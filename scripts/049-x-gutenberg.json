@@ -1,0 +1,69 @@
+{
+ "series": "Ixtirolar tarixi",
+ "title": [
+  "KITOBLARNI KIM",
+  "ARZONLASHTIRGAN?"
+ ],
+ "theme": "desk",
+ "cover": {
+  "text": [
+   "BIR KITOB =",
+   "BIR YILLIK",
+   "QO‘L MEHNATI"
+  ],
+  "icons": [
+   "📖",
+   "🖨️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Bir paytlar bitta kitobni qo‘lda ko‘chirish oylab vaqt olardi. Keyin hammasi o‘zgardi.",
+   "icons": [
+    "📖",
+    "🖨️"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "O‘n beshinchi asr o‘rtalarida Germaniyada Iogann Gutenberg harflari almashtiriladigan bosma usulini rivojlantirdi.",
+   "icons": [
+    "🧔",
+    "🔠"
+   ],
+   "label": "Iogann Gutenberg",
+   "act": {
+    "type": "build",
+    "icon": "🔠"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Metall harflarni terib, sahifani bosish, keyin harflarni yana boshqa sahifaga ishlatish mumkin edi.",
+   "text": "Harflar —\nqayta\nishlatiladi"
+  },
+  {
+   "type": "big",
+   "say": "Kitoblar arzonlashdi va bilim keng tarqala boshladi.",
+   "text": "Bilim — hamma\nuchun",
+   "act": {
+    "type": "split",
+    "icon": "📖",
+    "n": 8
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📖"
+   ],
+   "text": "Oxirgi o‘qigan kitobingiz\nqaysi?",
+   "say": "Oxirgi o‘qigan kitobingiz qaysi? Izohda yozing."
+  }
+ ],
+ "caption": "Bir paytlar bitta kitobni qo‘lda ko‘chirish oylab vaqt olardi. Keyin hammasi o‘zgardi.\n\nXV asr o‘rtalarida Gutenberg harflari almashtiriladigan bosma usulini rivojlantirdi — kitoblar arzonlashdi.\n\n👇 Oxirgi o‘qigan kitobingiz qaysi? Izohda yozing.\n\n#ixtirolar #tarix #ilm #kitob",
+ "id": "049-x-gutenberg"
+}

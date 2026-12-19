@@ -1,0 +1,64 @@
+{
+ "series": "Inson tanasi",
+ "title": [
+  "KO‘ZING NECHTA",
+  "RANGNI AJRATADI?"
+ ],
+ "theme": "day",
+ "cover": {
+  "text": [
+   "MILLIONLAB",
+   "RANG",
+   "3 TA HUJAYRA BILAN"
+  ],
+  "icons": [
+   "👁️",
+   "🌈"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Ko‘zimiz millionlab rang tuslarini farqlay oladi. Lekin buning uchun atigi uch xil hujayra kifoya.",
+   "icons": [
+    "👁️",
+    "🌈"
+   ]
+  },
+  {
+   "type": "number",
+   "say": "Ko‘zimizda rangni sezuvchi uch xil hujayra bor: qizilga, yashilga va ko‘kka sezgir.",
+   "value": 3,
+   "unit": "xil",
+   "label": "Rangni sezuvchi hujayralar (qizil, yashil, ko‘k)",
+   "icon": "👁️"
+  },
+  {
+   "type": "big",
+   "say": "Miya bu uch signalni xuddi rassom kabi aralashtirib, millionlab tus hosil qiladi.",
+   "text": "Miya ranglarni\naralashtiradi",
+   "act": {
+    "type": "merge",
+    "icon": "🎨",
+    "icon2": "🌈"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Telefon ekrani ham faqat qizil, yashil va ko‘k nuqtalardan iborat.",
+   "text": "Ekranlar ham\nshunday\nishlaydi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "👁️"
+   ],
+   "text": "Sevimli rangingiz\nqaysi?",
+   "say": "Sevimli rangingiz qaysi? Izohda yozing."
+  }
+ ],
+ "caption": "Ko‘zimiz millionlab rang tuslarini farqlay oladi. Lekin buning uchun atigi uch xil hujayra kifoya.\n\nKo‘zda 3 xil rang sezuvchi hujayra bor; miya ularni aralashtirib millionlab tus hosil qiladi.\n\n👇 Sevimli rangingiz qaysi? Izohda yozing.\n\n#insontanasi #ilm #bilasizmi",
+ "id": "112-kozdagi-ranglar"
+}

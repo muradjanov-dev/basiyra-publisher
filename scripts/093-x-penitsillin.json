@@ -1,0 +1,64 @@
+{
+ "series": "Ixtirolar tarixi",
+ "title": [
+  "UNUTILGAN IDISH",
+  "MILLIONLAB HAYOTNI QUTQARDI"
+ ],
+ "theme": "lab",
+ "cover": {
+  "text": [
+   "MOG‘OR",
+   "BAKTERIYANI",
+   "O‘LDIRDI"
+  ],
+  "icons": [
+   "🧫",
+   "🍄"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Bir olim ta’tilga ketishdan oldin yuvilmagan idishlarni qoldirib ketdi. Bu tarixni o‘zgartirdi.",
+   "icons": [
+    "🧫",
+    "🍄"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bir ming to‘qqiz yuz yigirma sakkizinchi yilda Aleksandr Fleming qaytib kelib, bir idishda mog‘or o‘sganini ko‘rdi.",
+   "icons": [
+    "👨‍🔬",
+    "🧫"
+   ],
+   "label": "Aleksandr Fleming,\n1928"
+  },
+  {
+   "type": "big",
+   "say": "Mog‘or atrofida bakteriyalar o‘lgan edi.",
+   "text": "Mog‘or atrofida\nbakteriya\nyo‘q edi",
+   "act": {
+    "type": "grow",
+    "icon": "🍄"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Fleming buni e’tiborsiz qoldirmadi. Keyinchalik olimlar undan dori ishlab chiqarishdi.",
+   "text": "Kuzatuvchanlik —\nkashfiyot\nkaliti"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🧫"
+   ],
+   "text": "Tasodifni payqash uchun\nnima kerak?",
+   "say": "Tasodifni payqash uchun nima kerak? Izohda yozing."
+  }
+ ],
+ "caption": "Bir olim ta’tilga ketishdan oldin yuvilmagan idishlarni qoldirib ketdi. Bu tarixni o‘zgartirdi.\n\n1928-yilda Fleming mog‘or atrofida bakteriyalar o‘lganini payqagan — penitsillin kashfiyoti shundan boshlangan.\n\n👇 Tasodifni payqash uchun nima kerak? Izohda yozing.\n\n#ixtirolar #tarix #ilm #kashfiyot",
+ "id": "093-x-penitsillin"
+}

@@ -1,0 +1,68 @@
+{
+ "series": "Bizning olimlar",
+ "title": [
+  "BOBUR",
+  "KUNDALIK YOZGANMI?"
+ ],
+ "theme": "dusk",
+ "cover": {
+  "text": [
+   "PODSHOH",
+   "O‘Z XATOLARINI",
+   "YOZIB QOLDIRGAN"
+  ],
+  "icons": [
+   "📖",
+   "👑"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Bir podshoh o‘z g‘alabalari bilan birga xatolari va qayg‘ularini ham ochiq yozib qoldirgan.",
+   "icons": [
+    "📖",
+    "👑"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bu — Zahiriddin Muhammad Bobur, Andijondan chiqqan sarkarda va shoir.",
+   "icons": [
+    "👑",
+    "✒️"
+   ],
+   "label": "Zahiriddin\nMuhammad Bobur"
+  },
+  {
+   "type": "big",
+   "say": "Uning “Boburnoma” asari — turkiy tildagi eng mashhur xotira kitoblaridan biri.",
+   "text": "«Boburnoma» —\nsamimiy xotiralar",
+   "act": {
+    "type": "write",
+    "icon": "✒️"
+   }
+  },
+  {
+   "type": "big",
+   "say": "U kitobida shaharlar, odamlar, hatto qovun va uzumlarni ham shunday tasvirlaganki, o‘qigan odam ko‘z oldiga keltiradi.",
+   "text": "Tabiat, odamlar,\nmevalar...",
+   "icons": [
+    "🍈",
+    "🍇"
+   ]
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📖"
+   ],
+   "text": "Siz kundalik\nyozasizmi?",
+   "say": "Siz kundalik yozasizmi? Izohda yozing."
+  }
+ ],
+ "caption": "Bir podshoh o‘z g‘alabalari bilan birga xatolari va qayg‘ularini ham ochiq yozib qoldirgan.\n\n«Boburnoma» — Boburning samimiy xotiralari: g‘alabalar ham, xatolar ham, tabiat va odamlar ham.\n\n👇 Siz kundalik yozasizmi? Izohda yozing.\n\n#bizningolimlar #tarix #ilm #oʻzbekiston #bobur #boburnoma",
+ "id": "129-bobur-boburnoma"
+}

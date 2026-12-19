@@ -1,0 +1,65 @@
+{
+ "series": "Bizning olimlar",
+ "title": [
+  "FARG‘ONIY",
+  "NIL DARYOSINI O‘LCHAGAN"
+ ],
+ "theme": "sea",
+ "cover": {
+  "text": [
+   "1100 YILDAN BERI",
+   "TURGAN",
+   "O‘LCHAGICH"
+  ],
+  "icons": [
+   "🌊",
+   "📏"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Misrda ming yildan ortiq vaqtdan beri turgan bir inshoot bor. Uni qurishda farg‘onalik olimning qo‘li bor.",
+   "icons": [
+    "🌊",
+    "📏"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bu — Qohiradagi nilometr: Nil daryosi suvining balandligini o‘lchaydigan inshoot.",
+   "icons": [
+    "🏛️",
+    "🌊"
+   ],
+   "label": "Nilometr —\nsuv o‘lchagich"
+  },
+  {
+   "type": "big",
+   "say": "Rivoyatlarga ko‘ra, sakkiz yuz oltmish birinchi yilda u Ahmad al-Farg‘oniy rahbarligida qurilgan.",
+   "text": "Farg‘oniy\nloyihasi bilan\nqurilgan",
+   "act": {
+    "type": "measure",
+    "icon": "📏",
+    "text": "suv sathi"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Nil qanchalik ko‘tarilsa, dalalar shunchalik sug‘orilgan. Hosil va soliq ham shunga qarab belgilangan.",
+   "text": "Suv sathi —\nhosil va soliq\nbelgisi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🌊"
+   ],
+   "text": "Farg‘oniyning yana qaysi\nishlarini bilasiz?",
+   "say": "Farg‘oniyning yana qaysi ishlarini bilasiz? Izohda yozing."
+  }
+ ],
+ "caption": "Misrda ming yildan ortiq vaqtdan beri turgan bir inshoot bor. Uni qurishda farg‘onalik olimning qo‘li bor.\n\nQohiradagi nilometr IX asrda al-Farg‘oniy loyihasi bilan qurilgan deb hisoblanadi.\n\n👇 Farg‘oniyning yana qaysi ishlarini bilasiz? Izohda yozing.\n\n#bizningolimlar #tarix #ilm #oʻzbekiston #fargoniy #misr",
+ "id": "052-fargoniy-nilomer"
+}

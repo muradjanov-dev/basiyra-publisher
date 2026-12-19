@@ -1,0 +1,62 @@
+{
+ "series": "Inson tanasi",
+ "title": [
+  "TANANGDA",
+  "KIMLAR YASHAYDI?"
+ ],
+ "theme": "forest",
+ "cover": {
+  "text": [
+   "BAKTERIYALAR",
+   "HUJAYRALARINGDEK",
+   "KO‘P"
+  ],
+  "icons": [
+   "🦠",
+   "🧍"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Tanangizda o‘z hujayralaringiz soniga yaqin miqdorda bakteriya yashaydi.",
+   "icons": [
+    "🦠",
+    "🧍"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Ularning aksariyati ichakda yashaydi va ko‘pi bizga foydali.",
+   "text": "Ko‘pi —\nichakda",
+   "act": {
+    "type": "count",
+    "icon": "🦠",
+    "n": 24,
+    "text": "trillionlab"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Ular biz o‘zimiz hazm qila olmaydigan tolalarni parchalashga yordam beradi.",
+   "text": "Ovqatni hazm\nqilishga yordam\nberadi"
+  },
+  {
+   "type": "big",
+   "say": "Olimlarning yangi hisobiga ko‘ra, bakteriyalar va inson hujayralari soni taxminan bir xil.",
+   "text": "Taxminan\n1 ga 1"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🦠"
+   ],
+   "text": "Bu fakt sizni\nhayratlantirdimi?",
+   "say": "Bu fakt sizni hayratlantirdimi? Izohda yozing."
+  }
+ ],
+ "caption": "Tanangizda o‘z hujayralaringiz soniga yaqin miqdorda bakteriya yashaydi.\n\nYangi hisoblarga ko‘ra, tanadagi bakteriyalar soni inson hujayralari soniga taxminan teng.\n\n👇 Bu fakt sizni hayratlantirdimi? Izohda yozing.\n\n#insontanasi #ilm #bilasizmi",
+ "id": "079-ichak-bakteriyalar"
+}

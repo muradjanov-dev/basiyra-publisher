@@ -1,0 +1,70 @@
+{
+ "series": "Bolaga tushuntirgandek",
+ "title": [
+  "KAMALAK QAYERDAN",
+  "PAYDO BO‘LADI?"
+ ],
+ "theme": "day",
+ "cover": {
+  "text": [
+   "KAMALAK",
+   "HAR KIMDA",
+   "BOSHQACHA!"
+  ],
+  "icons": [
+   "🌈",
+   "☀️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Yomg‘irdan keyin osmonda kamalak paydo bo‘ladi. Lekin u aslida qayerda turibdi?",
+   "icons": [
+    "🌈",
+    "☀️"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Quyosh nuri yomg‘ir tomchisiga kiradi, ichida egiladi va qaytib chiqadi.",
+   "icons": [
+    "☀️",
+    "💧"
+   ],
+   "label": "Quyosh + tomchi",
+   "act": {
+    "type": "beam",
+    "icon": "☀️",
+    "target": "💧"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Tomchi xuddi kichkina prizma: oq nurni qizil, sariq, yashil va ko‘k ranglarga ajratadi.",
+   "text": "Oq nur ranglarga\najraladi",
+   "act": {
+    "type": "split",
+    "icon": "🌈",
+    "n": 7
+   }
+  },
+  {
+   "type": "big",
+   "say": "Kamalakni ko‘rish uchun quyosh orqangda, yomg‘ir esa oldingda bo‘lishi kerak. Har kim o‘z kamalagini ko‘radi.",
+   "text": "Quyosh doim\norqangda bo‘ladi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🌈"
+   ],
+   "text": "Eng chiroyli kamalakni\nqayerda ko‘rgansiz?",
+   "say": "Eng chiroyli kamalakni qayerda ko‘rgansiz? Izohda yozing."
+  }
+ ],
+ "caption": "Yomg‘irdan keyin osmonda kamalak paydo bo‘ladi. Lekin u aslida qayerda turibdi?\n\nKamalak — tomchilarda singan quyosh nuri. Uni ko‘rish uchun quyosh orqangizda bo‘lishi kerak.\n\n👇 Eng chiroyli kamalakni qayerda ko‘rgansiz? Izohda yozing.\n\n#soddatilda #ilm #fan #bolalar",
+ "id": "031-kamalak"
+}

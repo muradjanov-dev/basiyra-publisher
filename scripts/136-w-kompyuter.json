@@ -1,0 +1,62 @@
+{
+ "series": "So‘zlar tarixi",
+ "title": [
+  "«KOMPYUTER» —",
+  "AVVAL ODAM BO‘LGAN"
+ ],
+ "theme": "lab",
+ "cover": {
+  "text": [
+   "KOMPYUTERLAR",
+   "ODAMLAR",
+   "EDI"
+  ],
+  "icons": [
+   "💻",
+   "👩"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Yuz yil oldin “kompyuter” mashina emas, kasb nomi bo‘lgan.",
+   "icons": [
+    "💻",
+    "👩"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Inglizcha “computer” — hisoblaydigan odam degani. Ular qo‘lda murakkab hisob-kitoblarni bajargan.",
+   "text": "«Hisoblovchi»\nodamlar"
+  },
+  {
+   "type": "big",
+   "say": "Rasadxonalar va laboratoriyalarda bu ishni ko‘pincha ayollar bajargan.",
+   "text": "Ko‘pi —\nayollar",
+   "act": {
+    "type": "count",
+    "icon": "👩",
+    "n": 12,
+    "text": "hisoblovchilar"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Elektron mashinalar paydo bo‘lgach, bu nom ularga o‘tdi.",
+   "text": "Keyin nom\nmashinaga\no‘tdi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "💻"
+   ],
+   "text": "Siz kompyutersiz bir kun\nyashay olasizmi?",
+   "say": "Siz kompyutersiz bir kun yashay olasizmi? Izohda yozing."
+  }
+ ],
+ "caption": "Yuz yil oldin “kompyuter” mashina emas, kasb nomi bo‘lgan.\n\n«Computer» dastlab qo‘lda hisoblaydigan odamlarning kasbi bo‘lgan; keyin nom mashinaga o‘tgan.\n\n👇 Siz kompyutersiz bir kun yashay olasizmi? Izohda yozing.\n\n#sozlartarixi #til #bilasizmi #kompyuter",
+ "id": "136-w-kompyuter"
+}

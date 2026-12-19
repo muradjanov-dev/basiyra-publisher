@@ -1,0 +1,69 @@
+{
+ "series": "Hikmat durdonalari",
+ "title": [
+  "QORONG‘I XONADAGI",
+  "FIL HIKOYASI"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "HAR KIM",
+   "HAQIQATNING",
+   "BIR QISMINI USHLAYDI"
+  ],
+  "icons": [
+   "🐘",
+   "🌑"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Rumiyning “Masnaviy”sida qorong‘i xonadagi fil haqida bir hikoya bor.",
+   "icons": [
+    "🐘",
+    "🌑"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Hech qachon fil ko‘rmagan odamlar uni qorong‘i xonada qo‘l bilan ushlab bilmoqchi bo‘lishdi.",
+   "text": "Odamlar filni\nqo‘l bilan\nushlab ko‘rishdi",
+   "act": {
+    "type": "split",
+    "icon": "✋",
+    "n": 4
+   }
+  },
+  {
+   "type": "steps",
+   "say": "Biri xartumini ushlab “bu nov” dedi, biri qulog‘ini ushlab “yelpig‘ich” dedi, yana biri oyog‘ini ushlab “ustun” dedi.",
+   "items": [
+    "Xartumini ushlagan — «nov» dedi",
+    "Qulog‘ini ushlagan — «yelpig‘ich» dedi",
+    "Oyog‘ini ushlagan — «ustun» dedi"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Rumiy aytadi: agar har birining qo‘lida sham bo‘lganida, bahs ham bo‘lmas edi.",
+   "text": "Shamni\nyoqing",
+   "act": {
+    "type": "grow",
+    "icon": "🕯️"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🐘"
+   ],
+   "text": "Siz qachon haqiqatning faqat\nbir qismini ko‘rgansiz?",
+   "say": "Siz qachon haqiqatning faqat bir qismini ko‘rgansiz? Izohda yozing."
+  }
+ ],
+ "caption": "Rumiyning “Masnaviy”sida qorong‘i xonadagi fil haqida bir hikoya bor.\n\nRumiyning «Masnaviy»sidagi hikoya: qorong‘ida har kim filning bir qismini ushlab, uni turlicha ta’riflaydi.\n\n👇 Siz qachon haqiqatning faqat bir qismini ko‘rgansiz? Izohda yozing.\n\n#hikmat #tasavvuf #adabiyot #maʼnaviyat #rumiy #masnaviy",
+ "id": "040-h-fil-qorongu"
+}

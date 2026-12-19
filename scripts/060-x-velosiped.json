@@ -1,0 +1,65 @@
+{
+ "series": "Ixtirolar tarixi",
+ "title": [
+  "BIRINCHI VELOSIPEDDA",
+  "PEDAL YO‘Q EDI"
+ ],
+ "theme": "forest",
+ "cover": {
+  "text": [
+   "OYOQ BILAN",
+   "ITARIB",
+   "YURILGAN"
+  ],
+  "icons": [
+   "🚲",
+   "🦶"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Birinchi velosipedda pedal ham, zanjir ham bo‘lmagan.",
+   "icons": [
+    "🚲",
+    "🦶"
+   ]
+  },
+  {
+   "type": "number",
+   "say": "Bir ming sakkiz yuz o‘n yettinchi yilda nemis ixtirochisi Karl Drays yog‘ochdan “yuguruvchi mashina” yasadi.",
+   "value": 1817,
+   "unit": "yil",
+   "label": "Karl Drays «yuguruvchi mashina»si",
+   "icon": "🪵"
+  },
+  {
+   "type": "big",
+   "say": "Unda o‘tirib, yerni oyoq bilan itarib yurilgan.",
+   "text": "Yerni oyoq bilan\nitarib yurilgan",
+   "act": {
+    "type": "travel",
+    "icon": "🚲",
+    "from": "",
+    "to": ""
+   }
+  },
+  {
+   "type": "big",
+   "say": "Pedal va zanjirli velosipedlar o‘nlab yillardan keyin paydo bo‘ldi.",
+   "text": "Pedal va zanjir —\nkeyinroq"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🚲"
+   ],
+   "text": "Velosiped haydashni qachon\no‘rgangansiz?",
+   "say": "Velosiped haydashni qachon o‘rgangansiz? Izohda yozing."
+  }
+ ],
+ "caption": "Birinchi velosipedda pedal ham, zanjir ham bo‘lmagan.\n\nIlk velosiped (1817, Karl Drays) pedalsiz bo‘lgan — yer oyoq bilan itarilgan.\n\n👇 Velosiped haydashni qachon o‘rgangansiz? Izohda yozing.\n\n#ixtirolar #tarix #ilm #velosiped",
+ "id": "060-x-velosiped"
+}

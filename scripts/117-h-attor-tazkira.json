@@ -1,0 +1,63 @@
+{
+ "series": "Hikmat durdonalari",
+ "title": [
+  "ATTOR YOZGAN",
+  "SABOQLAR KITOBI"
+ ],
+ "theme": "dusk",
+ "cover": {
+  "text": [
+   "YUZGA YAQIN",
+   "ULUG‘ INSON",
+   "HAYOTIDAN SABOQ"
+  ],
+  "icons": [
+   "📖",
+   "🕯️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Fariduddin Attor nafaqat she’r, balki yuzga yaqin ulug‘ insonning hayotini ham yozib qoldirgan.",
+   "icons": [
+    "📖",
+    "🕯️"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bu — uning “Tazkirat ul-avliyo”, ya’ni “Avliyolar zikri” asari.",
+   "icons": [
+    "📖"
+   ],
+   "label": "«Tazkirat\nul-avliyo»"
+  },
+  {
+   "type": "big",
+   "say": "Unda ulug‘ insonlarning hayotidan qisqa hikoyalar va hikmatli so‘zlar jamlangan.",
+   "text": "Hikoyalar —\nsaboq uchun",
+   "act": {
+    "type": "write",
+    "icon": "✒️"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Keyinchalik Alisher Navoiy ham turkiy tilda shunga o‘xshash “Nasoyim ul-muhabbat” asarini yozgan.",
+   "text": "Navoiy ham\nshunday kitob\nyozgan"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📖"
+   ],
+   "text": "Sizni kimning hayoti\nilhomlantiradi?",
+   "say": "Sizni kimning hayoti ilhomlantiradi? Izohda yozing."
+  }
+ ],
+ "caption": "Fariduddin Attor nafaqat she’r, balki yuzga yaqin ulug‘ insonning hayotini ham yozib qoldirgan.\n\nAttorning «Tazkirat ul-avliyo» asarida ulug‘ insonlar hayotidan saboqlar jamlangan; Navoiy ham «Nasoyim ul-muhabbat»ni yozgan.\n\n👇 Sizni kimning hayoti ilhomlantiradi? Izohda yozing.\n\n#hikmat #tasavvuf #adabiyot #maʼnaviyat #attor",
+ "id": "117-h-attor-tazkira"
+}

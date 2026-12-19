@@ -1,0 +1,63 @@
+{
+ "series": "Bilasizmi?",
+ "title": [
+  "TOSHKENT METROSI",
+  "QACHON OCHILGAN?"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "MARKAZIY OSIYODA",
+   "BIRINCHI",
+   "METRO"
+  ],
+  "icons": [
+   "🚇",
+   "🏛️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Toshkent metrosi Markaziy Osiyodagi birinchi metro bo‘lgan.",
+   "icons": [
+    "🚇",
+    "🏛️"
+   ]
+  },
+  {
+   "type": "number",
+   "say": "U bir ming to‘qqiz yuz yetmish yettinchi yilda ochilgan.",
+   "value": 1977,
+   "unit": "yil",
+   "label": "Toshkent metrosi ochilgan yil",
+   "icon": "🚇"
+  },
+  {
+   "type": "big",
+   "say": "Toshkent zilzilalar xavfi bor hududda joylashgan, shuning uchun metro zilzilaga chidamli qilib qurilgan.",
+   "text": "Zilzilaga\nchidamli",
+   "act": {
+    "type": "build",
+    "icon": "🏗️"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Bekatlarning ko‘pi o‘ziga xos bezaklari bilan mashhur: har biri o‘ziga xos san’at asari.",
+   "text": "Har bekat —\nmuzey"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🚇"
+   ],
+   "text": "Sevimli metro bekatingiz\nqaysi?",
+   "say": "Sevimli metro bekatingiz qaysi? Izohda yozing."
+  }
+ ],
+ "caption": "Toshkent metrosi Markaziy Osiyodagi birinchi metro bo‘lgan.\n\nToshkent metrosi 1977-yilda ochilgan — Markaziy Osiyodagi birinchi metro; zilzilaga chidamli qilib qurilgan.\n\n👇 Sevimli metro bekatingiz qaysi? Izohda yozing.\n\n#bilasizmi #qiziqarli #faktlar #toshkent #metro",
+ "id": "083-y-metro"
+}

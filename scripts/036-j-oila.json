@@ -1,0 +1,61 @@
+{
+ "series": "Jumboq",
+ "title": [
+  "OILADA NECHTA",
+  "BOLA BOR?"
+ ],
+ "theme": "lab",
+ "cover": {
+  "text": [
+   "3 OPA-SINGIL,",
+   "HAR BIRINING",
+   "1 AKASI BOR"
+  ],
+  "icons": [
+   "👨‍👩‍👧‍👦",
+   "🧩"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Bu oddiy savolda ko‘pchilik shoshilib xato javob beradi.",
+   "icons": [
+    "👨‍👩‍👧‍👦",
+    "🧩"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Oilada uchta opa-singil bor.",
+   "text": "3 opa-singil",
+   "icons": [
+    "👧",
+    "👧",
+    "👧"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Ularning har birining bittadan akasi bor.",
+   "text": "Har birining\nbitta akasi\nbor"
+  },
+  {
+   "type": "big",
+   "say": "Savol: oilada jami nechta bola bor?",
+   "text": "Oilada jami\nnechta bola?"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "👨‍👩‍👧‍👦"
+   ],
+   "text": "Javobingizni\nyozing",
+   "say": "Javobingizni yozing Izohda yozing."
+  }
+ ],
+ "caption": "Bu oddiy savolda ko‘pchilik shoshilib xato javob beradi.\n\nUchta opa-singilning har birining bittadan akasi bor. Oilada jami nechta bola?\n\n👇 Javobingizni yozing Izohda yozing.\n\n.\n.\n.\n.\n.\nJavob: 4 ta. Aka bitta — u uchalasiga ham aka. Ko‘pchilik 6 deydi.\n\n#jumboq #mantiq #tafakkur #miya",
+ "id": "036-j-oila"
+}

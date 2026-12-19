@@ -1,0 +1,65 @@
+{
+ "series": "Inson tanasi",
+ "title": [
+  "QON TANANI",
+  "QANCHA VAQTDA AYLANADI?"
+ ],
+ "theme": "dusk",
+ "cover": {
+  "text": [
+   "BIR DAQIQADA",
+   "BUTUN TANA",
+   "AYLANIB CHIQADI"
+  ],
+  "icons": [
+   "❤️",
+   "⏱️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Qoningiz butun tanangizni taxminan bir daqiqada aylanib chiqadi.",
+   "icons": [
+    "❤️",
+    "⏱️"
+   ]
+  },
+  {
+   "type": "number",
+   "say": "Kattalar tanasida taxminan besh litr qon bor.",
+   "value": 5,
+   "unit": "litr",
+   "label": "Kattalardagi qonning taxminiy hajmi",
+   "icon": "🩸",
+   "prefix": "~"
+  },
+  {
+   "type": "big",
+   "say": "Tinch holatda yurak bir daqiqada taxminan shuncha qonni haydaydi.",
+   "text": "Yurak har daqiqada\nshuncha qonni\nhaydaydi",
+   "act": {
+    "type": "orbit",
+    "center": "❤️",
+    "icon": "🩸"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Yugurganda bu tezlik bir necha barobar oshadi.",
+   "text": "Yugurganda —\nbir necha barobar\ntez"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "❤️"
+   ],
+   "text": "Yuragingizga qanday\ng‘amxo‘rlik qilasiz?",
+   "say": "Yuragingizga qanday g‘amxo‘rlik qilasiz? Izohda yozing."
+  }
+ ],
+ "caption": "Qoningiz butun tanangizni taxminan bir daqiqada aylanib chiqadi.\n\nKattalarda ~5 litr qon bor; tinch holatda yurak uni ~1 daqiqada butun tana bo‘ylab aylantiradi.\n\n👇 Yuragingizga qanday g‘amxo‘rlik qilasiz? Izohda yozing.\n\n#insontanasi #ilm #bilasizmi",
+ "id": "161-yurak-tomir-tezlik"
+}

@@ -1,0 +1,66 @@
+{
+ "series": "Ixtirolar tarixi",
+ "title": [
+  "CHANG YUTGICHNING",
+  "BIRINCHISI OTDA YURGAN"
+ ],
+ "theme": "desk",
+ "cover": {
+  "text": [
+   "OT ARAVADAGI",
+   "ULKAN",
+   "CHANG YUTGICH"
+  ],
+  "icons": [
+   "🧹",
+   "🐎"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Ilk chang yutgichlardan biri shunchalik katta bo‘lganki, uni ot tortib yurgan.",
+   "icons": [
+    "🧹",
+    "🐎"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bir ming to‘qqiz yuz birinchi yilda ingliz muhandisi Xyubert But chang so‘ruvchi mashinani patentladi.",
+   "icons": [
+    "👨‍🔧",
+    "🏠"
+   ],
+   "label": "Xyubert But,\n1901"
+  },
+  {
+   "type": "big",
+   "say": "Mashina uy oldida turar, uzun shlanglar esa derazadan ichkariga kiritilardi.",
+   "text": "Uy oldida\nturib so‘rardi",
+   "act": {
+    "type": "travel",
+    "icon": "🐎",
+    "from": "",
+    "to": "🏠"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Bugun esa kichkina robot chang yutgich uyda o‘zi yurib tozalaydi.",
+   "text": "Bugun —\nrobot\nchang yutgich"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🧹"
+   ],
+   "text": "Uyingizda robot\nchang yutgich bormi?",
+   "say": "Uyingizda robot chang yutgich bormi? Izohda yozing."
+  }
+ ],
+ "caption": "Ilk chang yutgichlardan biri shunchalik katta bo‘lganki, uni ot tortib yurgan.\n\n1901-yilda Xyubert Butning chang so‘ruvchi mashinasi ulkan bo‘lgan — uy oldida turib ishlagan.\n\n👇 Uyingizda robot chang yutgich bormi? Izohda yozing.\n\n#ixtirolar #tarix #ilm #ixtiro",
+ "id": "164-x-chang-yutgich"
+}

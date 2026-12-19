@@ -1,0 +1,63 @@
+{
+ "series": "Tafakkur",
+ "title": [
+  "NECHTA DO‘STING",
+  "BO‘LISHI MUMKIN?"
+ ],
+ "theme": "forest",
+ "cover": {
+  "text": [
+   "MIYA",
+   "150 TA ODAMNI",
+   "SIG‘DIRADI"
+  ],
+  "icons": [
+   "👥",
+   "🧠"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Bir olimning fikricha, miyamiz bir vaqtda faqat ma’lum sondagi yaqin munosabatni ko‘tara oladi.",
+   "icons": [
+    "👥",
+    "🧠"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bu — antropolog Robin Danbar. U bu sonni taxminan bir yuz ellik deb hisoblagan.",
+   "icons": [
+    "👨‍🔬"
+   ],
+   "label": "Robin Danbar"
+  },
+  {
+   "type": "number",
+   "say": "Ya’ni, biz taxminan bir yuz ellikta odam bilan mazmunli munosabat saqlay olamiz.",
+   "value": 150,
+   "unit": "kishi",
+   "label": "Danbar soni (taxminiy)",
+   "icon": "👥",
+   "prefix": "~"
+  },
+  {
+   "type": "big",
+   "say": "Eng yaqin doira esa juda kichik: taxminan besh kishi. Ular uchun vaqt topish muhim.",
+   "text": "Ichki doira —\nbor-yo‘g‘i\n5 kishi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "👥"
+   ],
+   "text": "Sizning eng yaqin 5 kishingiz\nkimlar?",
+   "say": "Sizning eng yaqin beshta odamingiz kimlar? Izohda yozing."
+  }
+ ],
+ "caption": "Bir olimning fikricha, miyamiz bir vaqtda faqat ma’lum sondagi yaqin munosabatni ko‘tara oladi.\n\nDanbar soni (~150) — mazmunli munosabatlarning taxminiy chegarasi; eng yaqin doira ~5 kishi. Bu gipoteza, olimlar hali bahslashadi.\n\n👇 Sizning eng yaqin 5 kishingiz kimlar? Izohda yozing.\n\n#tafakkur #hikmat #rivojlanish #munosabat",
+ "id": "120-dunbar"
+}

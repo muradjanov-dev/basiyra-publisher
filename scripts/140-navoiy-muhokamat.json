@@ -1,0 +1,63 @@
+{
+ "series": "Bizning olimlar",
+ "title": [
+  "NAVOIY TILIMIZNI",
+  "QANDAY HIMOYA QILGAN?"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "100 TA FE’L",
+   "BIR TILNING",
+   "BOYLIGI"
+  ],
+  "icons": [
+   "📖",
+   "🗣️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Besh yuz yil oldin bir shoir ona tilining boyligini isbotlash uchun butun bir kitob yozgan.",
+   "icons": [
+    "📖",
+    "🗣️"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bu — Alisher Navoiyning “Muhokamat ul-lug‘atayn”, ya’ni “Ikki til muhokamasi” asari.",
+   "icons": [
+    "👳",
+    "📜"
+   ],
+   "label": "Alisher Navoiy,\n«Muhokamat\nul-lug‘atayn»"
+  },
+  {
+   "type": "number",
+   "say": "Navoiy turkiy tilda nozik ma’no farqlarini bildiradigan yuzta fe’lni misol qilib keltirgan.",
+   "value": 100,
+   "unit": "fe’l",
+   "label": "Turkiyda nozik ma’noli fe’llar misoli",
+   "icon": "✍️"
+  },
+  {
+   "type": "big",
+   "say": "U shoirlarni o‘z ona tilida yozishga chaqirgan va buni o‘z ijodi bilan isbotlagan.",
+   "text": "Ona tilida\nijod qilishga\nchaqiriq"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📖"
+   ],
+   "text": "Sevimli o‘zbekcha\nso‘zingiz qaysi?",
+   "say": "Sevimli o‘zbekcha so‘zingiz qaysi? Izohda yozing."
+  }
+ ],
+ "caption": "Besh yuz yil oldin bir shoir ona tilining boyligini isbotlash uchun butun bir kitob yozgan.\n\nNavoiy «Muhokamat ul-lug‘atayn»da turkiy tilning boyligini 100 ta nozik ma’noli fe’l bilan ko‘rsatgan.\n\n👇 Sevimli o‘zbekcha so‘zingiz qaysi? Izohda yozing.\n\n#bizningolimlar #tarix #ilm #oʻzbekiston #navoiy #ozbektili",
+ "id": "140-navoiy-muhokamat"
+}

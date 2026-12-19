@@ -1,0 +1,65 @@
+{
+ "series": "Bizning olimlar",
+ "title": [
+  "«QUTADG‘U BILIG»",
+  "NIMA DEGANI?"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "950 YILLIK",
+   "BAXT KALITI",
+   "KITOBI"
+  ],
+  "icons": [
+   "📜",
+   "🔑"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Taxminan to‘qqiz yuz ellik yil oldin bir olim “baxtga eltuvchi bilim” haqida kitob yozgan.",
+   "icons": [
+    "📜",
+    "🔑"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bu — Yusuf Xos Hojib. Uning asari “Qutadg‘u bilig”, ya’ni “Baxt keltiruvchi bilim” deb ataladi.",
+   "icons": [
+    "👳",
+    "📖"
+   ],
+   "label": "Yusuf Xos Hojib"
+  },
+  {
+   "type": "big",
+   "say": "Doston to‘rt timsol orqali adolat, davlat, aql va qanoat haqida suhbat qiladi.",
+   "text": "Adolat, davlat,\nbaxt, qanoat",
+   "act": {
+    "type": "split",
+    "icon": "🔑",
+    "n": 4
+   }
+  },
+  {
+   "type": "big",
+   "say": "Asosiy g‘oya oddiy va abadiy: baxtga bilim va odob orqali erishiladi.",
+   "text": "Bilim — baxtning\nkaliti"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📜"
+   ],
+   "text": "Siz uchun baxt\nnimadan iborat?",
+   "say": "Siz uchun baxt nimadan iborat? Izohda yozing."
+  }
+ ],
+ "caption": "Taxminan to‘qqiz yuz ellik yil oldin bir olim “baxtga eltuvchi bilim” haqida kitob yozgan.\n\nYusuf Xos Hojibning «Qutadg‘u bilig» dostoni — XI asrda yozilgan turkiy tildagi eng qadimiy yirik asarlardan biri.\n\n👇 Siz uchun baxt nimadan iborat? Izohda yozing.\n\n#bizningolimlar #tarix #ilm #oʻzbekiston #qutadgubilig",
+ "id": "159-qutadgu-bilig"
+}

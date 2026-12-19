@@ -1,0 +1,67 @@
+{
+ "series": "Bizning olimlar",
+ "title": [
+  "BERUNIY TOSHLARNI",
+  "QANDAY TORTGAN?"
+ ],
+ "theme": "lab",
+ "cover": {
+  "text": [
+   "OLTIN",
+   "SUVDAN NECHA BAROBAR",
+   "OG‘IR?"
+  ],
+  "icons": [
+   "💎",
+   "⚖️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Beruniy turli toshlar va metallarning zichligini shunchalik aniq o‘lchaganki, natijalari bugungiga juda yaqin.",
+   "icons": [
+    "💎",
+    "⚖️"
+   ]
+  },
+  {
+   "type": "steps",
+   "say": "Usuli oddiy edi: jismni tortadi, suvga botiradi va siqib chiqarilgan suv bilan solishtiradi.",
+   "items": [
+    "Toshni havoda tortadi",
+    "Suvga botirib, siqib chiqargan suvni o‘lchaydi",
+    "Ikkisini solishtiradi"
+   ]
+  },
+  {
+   "type": "number",
+   "say": "Masalan, oltin suvdan qariyb o‘n to‘qqiz barobar og‘ir. Beruniy natijalari bunga juda yaqin chiqqan.",
+   "value": 19,
+   "unit": "barobar",
+   "label": "Oltin suvdan qariyb 19 barobar og‘ir",
+   "icon": "🥇",
+   "prefix": "~"
+  },
+  {
+   "type": "big",
+   "say": "Bu ming yil oldin qilingan haqiqiy laboratoriya tajribasi edi.",
+   "text": "Ming yil oldingi\nlaboratoriya",
+   "icons": [
+    "⚗️"
+   ]
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "💎"
+   ],
+   "text": "Beruniy haqida yana\nnimani bilasiz?",
+   "say": "Beruniy haqida yana nimani bilasiz? Izohda yozing."
+  }
+ ],
+ "caption": "Beruniy turli toshlar va metallarning zichligini shunchalik aniq o‘lchaganki, natijalari bugungiga juda yaqin.\n\nBeruniy minerallar va metallarning solishtirma og‘irligini juda aniq o‘lchagan.\n\n👇 Beruniy haqida yana nimani bilasiz? Izohda yozing.\n\n#bizningolimlar #tarix #ilm #oʻzbekiston #beruniy #fizika",
+ "id": "074-beruniy-minerallar"
+}

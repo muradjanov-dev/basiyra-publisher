@@ -1,0 +1,64 @@
+{
+ "series": "Hayvonlar dunyosi",
+ "title": [
+  "BIR ASALARI",
+  "UMRIDA QANCHA ASAL YIG‘ADI?"
+ ],
+ "theme": "forest",
+ "cover": {
+  "text": [
+   "BUTUN UMRI —",
+   "CHOY QOSHIQNING",
+   "12 DAN 1 QISMI"
+  ],
+  "icons": [
+   "🐝",
+   "🍯"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Bir qoshiq asal uchun o‘nlab asalarilar butun umrini sarflaydi.",
+   "icons": [
+    "🐝",
+    "🍯"
+   ]
+  },
+  {
+   "type": "number",
+   "say": "Bitta asalari butun umri davomida choy qoshiqning taxminan o‘n ikkidan bir qismicha asal to‘playdi.",
+   "value": 12,
+   "unit": "dan 1 qism",
+   "label": "Bir asalarining butun umrlik asali — choy qoshiqning",
+   "icon": "🥄",
+   "prefix": "1/"
+  },
+  {
+   "type": "big",
+   "say": "Buning uchun u minglab gullarga qo‘nib, nektar yig‘adi.",
+   "text": "Minglab gullarga\nqo‘nadi",
+   "act": {
+    "type": "fly",
+    "icon": "🐝"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Demak, nonushtadagi bir qoshiq asal — butun bir jamoaning mehnati.",
+   "text": "Bir qoshiq asal —\nulkan jamoa\nmehnati"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🐝"
+   ],
+   "text": "Asalni yaxshi\nko‘rasizmi?",
+   "say": "Asalni yaxshi ko‘rasizmi? Izohda yozing."
+  }
+ ],
+ "caption": "Bir qoshiq asal uchun o‘nlab asalarilar butun umrini sarflaydi.\n\nBir asalari butun umrida choy qoshiqning ~1/12 qismicha asal yig‘adi.\n\n👇 Asalni yaxshi ko‘rasizmi? Izohda yozing.\n\n#hayvonlar #tabiat #bilasizmi #asalari",
+ "id": "034-asalari"
+}

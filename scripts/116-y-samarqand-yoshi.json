@@ -1,0 +1,63 @@
+{
+ "series": "Bilasizmi?",
+ "title": [
+  "SAMARQAND",
+  "NECHA YOSHDA?"
+ ],
+ "theme": "desert",
+ "cover": {
+  "text": [
+   "RIMDAN",
+   "ESKI",
+   "SHAHAR"
+  ],
+  "icons": [
+   "🏛️",
+   "📜"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Samarqand dunyodagi eng qadimiy shaharlardan biri — u Rim bilan tengdosh.",
+   "icons": [
+    "🏛️",
+    "📜"
+   ]
+  },
+  {
+   "type": "number",
+   "say": "Ikki ming yettinchi yilda Samarqandning ikki ming yetti yuz ellik yilligi nishonlandi.",
+   "value": 2750,
+   "unit": "yil",
+   "label": "Samarqand 2007-yilda nishonlagan yosh",
+   "icon": "🎉"
+  },
+  {
+   "type": "big",
+   "say": "Qadimiy shahar Afrosiyob tepaligida joylashgan edi.",
+   "text": "Afrosiyob —\nqadimiy\nSamarqand",
+   "act": {
+    "type": "build",
+    "icon": "🏛️"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Samarqand asrlar davomida Buyuk Ipak yo‘lining eng muhim chorrahalaridan biri bo‘lgan.",
+   "text": "Buyuk Ipak\nyo‘li\nchorrahasi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🏛️"
+   ],
+   "text": "Samarqandda\nbo‘lganmisiz?",
+   "say": "Samarqandda bo‘lganmisiz? Izohda yozing."
+  }
+ ],
+ "caption": "Samarqand dunyodagi eng qadimiy shaharlardan biri — u Rim bilan tengdosh.\n\n2007-yilda Samarqandning 2750 yilligi nishonlangan; qadimiy shahar Afrosiyob tepaligida bo‘lgan.\n\n👇 Samarqandda bo‘lganmisiz? Izohda yozing.\n\n#bilasizmi #qiziqarli #faktlar #samarqand",
+ "id": "116-y-samarqand-yoshi"
+}

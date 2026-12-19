@@ -1,0 +1,66 @@
+{
+ "series": "Bizning olimlar",
+ "title": [
+  "XORAZMIY",
+  "DUNYO XARITASINI CHIZGANMI?"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "MINGLAB SHAHAR",
+   "KOORDINATA",
+   "BILAN"
+  ],
+  "icons": [
+   "🗺️",
+   "📍"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Xorazmiy faqat algebrani emas, dunyoni ham raqamlar bilan tasvirlagan.",
+   "icons": [
+    "🗺️",
+    "📍"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Uning “Surat al-arz” kitobida shahar, tog‘ va daryolarning koordinatalari jadval qilib berilgan.",
+   "icons": [
+    "📜",
+    "🌍"
+   ],
+   "label": "«Surat al-arz» —\nYer surati"
+  },
+  {
+   "type": "big",
+   "say": "Har bir joy uchun kenglik va uzunlik ko‘rsatilgan. Bu — xaritani raqamlar bilan qayta chizish imkonini beradi.",
+   "text": "Har bir joyga\nkenglik va\nuzunlik",
+   "act": {
+    "type": "count",
+    "icon": "📍",
+    "n": 18,
+    "text": "minglab joy"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Joyni raqam bilan ifodalash g‘oyasi bugun telefoningizdagi xaritalarda ham yashaydi.",
+   "text": "Bugungi GPS'ning\nuzoq bobosi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🗺️"
+   ],
+   "text": "Telefoningizdagi xarita\nqanchalik aniq?",
+   "say": "Telefoningizdagi xarita qanchalik aniq? Izohda yozing."
+  }
+ ],
+ "caption": "Xorazmiy faqat algebrani emas, dunyoni ham raqamlar bilan tasvirlagan.\n\nXorazmiyning «Surat al-arz» asarida minglab joylarning koordinatalari jadval qilib berilgan.\n\n👇 Telefoningizdagi xarita qanchalik aniq? Izohda yozing.\n\n#bizningolimlar #tarix #ilm #oʻzbekiston #xorazmiy #geografiya",
+ "id": "085-xorazmiy-xarita"
+}

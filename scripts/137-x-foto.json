@@ -1,0 +1,66 @@
+{
+ "series": "Ixtirolar tarixi",
+ "title": [
+  "BIRINCHI FOTOSURAT",
+  "QANCHA VAQT OLGAN?"
+ ],
+ "theme": "dusk",
+ "cover": {
+  "text": [
+   "BIR SURAT —",
+   "SOATLAB",
+   "KUTISH"
+  ],
+  "icons": [
+   "📷",
+   "⏳"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Bugun suratga olish bir soniya. Ikki yuz yil oldin esa bitta surat uchun soatlab kutish kerak edi.",
+   "icons": [
+    "📷",
+    "⏳"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Fransuz ixtirochisi Nisefor Nyeps o‘n to‘qqizinchi asr boshida derazadan ko‘rinadigan manzarani suratga oldi.",
+   "icons": [
+    "👨‍🔬",
+    "🏚️"
+   ],
+   "label": "Nisefor Nyeps"
+  },
+  {
+   "type": "big",
+   "say": "Taxminlarga ko‘ra, bu surat uchun soatlab, balki bir necha kun yorug‘lik kerak bo‘lgan.",
+   "text": "Ekspozitsiya —\nsoatlab, balki\nkunlab",
+   "act": {
+    "type": "count",
+    "icon": "⏳",
+    "n": 12,
+    "text": "soatlab"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Bugun esa odamlar har kuni milliardlab surat oladi.",
+   "text": "Bugun bir kunda —\nmilliardlab surat"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📷"
+   ],
+   "text": "Telefoningizda nechta\nsurat bor?",
+   "say": "Telefoningizda nechta surat bor? Izohda yozing."
+  }
+ ],
+ "caption": "Bugun suratga olish bir soniya. Ikki yuz yil oldin esa bitta surat uchun soatlab kutish kerak edi.\n\nSaqlanib qolgan eng qadimiy fotosuratlardan birini Nyeps XIX asr boshida olgan — ekspozitsiya soatlab davom etgan.\n\n👇 Telefoningizda nechta surat bor? Izohda yozing.\n\n#ixtirolar #tarix #ilm #foto",
+ "id": "137-x-foto"
+}

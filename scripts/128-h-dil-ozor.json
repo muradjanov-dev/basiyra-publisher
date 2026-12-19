@@ -1,0 +1,60 @@
+{
+ "series": "Hikmat durdonalari",
+ "title": [
+  "KO‘NGIL",
+  "KA’BADAN AZIZ"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "KO‘NGILNI",
+   "OG‘RITMA",
+   "DEGAN HIKMAT"
+  ],
+  "icons": [
+   "❤️",
+   "🕊️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Sharq hikmatlarida inson ko‘ngli juda qadrli narsa sifatida ulug‘lanadi.",
+   "icons": [
+    "❤️",
+    "🕊️"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Ko‘plab shoirlar bir fikrni takrorlaydi: insonning ko‘nglini og‘ritmaslik eng katta odob.",
+   "text": "Ko‘ngilni\nog‘ritmaslik"
+  },
+  {
+   "type": "big",
+   "say": "Bir shirin so‘z bir ko‘ngilni ko‘taradi, bir qattiq so‘z esa uzoq yaralaydi.",
+   "text": "Bir shirin\nso‘z — bir\nko‘ngil",
+   "act": {
+    "type": "grow",
+    "icon": "❤️"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Bugun bir kishiga yaxshi so‘z ayting — bu eng arzon, lekin eng qimmat sovg‘a.",
+   "text": "Bugun kimnidir\nxursand\nqiling"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "❤️"
+   ],
+   "text": "Bugun kimga yaxshi so‘z\naytmoqchisiz?",
+   "say": "Bugun kimga yaxshi so‘z aytmoqchisiz? Izohda yozing."
+  }
+ ],
+ "caption": "Sharq hikmatlarida inson ko‘ngli juda qadrli narsa sifatida ulug‘lanadi.\n\nSharq hikmatlarida inson ko‘nglini og‘ritmaslik eng katta odob sifatida ulug‘lanadi.\n\n👇 Bugun kimga yaxshi so‘z aytmoqchisiz? Izohda yozing.\n\n#hikmat #tasavvuf #adabiyot #maʼnaviyat #hikmat",
+ "id": "128-h-dil-ozor"
+}

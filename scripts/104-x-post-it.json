@@ -1,0 +1,64 @@
+{
+ "series": "Ixtirolar tarixi",
+ "title": [
+  "MUVAFFAQIYATSIZ ELIM",
+  "MASHHUR IXTIROGA AYLANDI"
+ ],
+ "theme": "desk",
+ "cover": {
+  "text": [
+   "YOPISHMAYDIGAN",
+   "ELIM",
+   "DUNYONI ZABT ETDI"
+  ],
+  "icons": [
+   "🟨",
+   "📝"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Yaxshi yopishmaydigan elim — muvaffaqiyatsizlikmi? Yo‘q, u mashhur ixtiroga aylandi.",
+   "icons": [
+    "🟨",
+    "📝"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Kimyogar Spenser Silver kuchli elim yaratmoqchi edi, lekin osongina ko‘chadigan elim hosil bo‘ldi.",
+   "icons": [
+    "👨‍🔬",
+    "🧪"
+   ],
+   "label": "Spenser Silver,\n1968"
+  },
+  {
+   "type": "big",
+   "say": "Yillar o‘tib, uning hamkasbi Art Fray xorda qo‘shiq kitobidagi xatcho‘plar tushib ketaverganidan bu elimni eslab qoldi.",
+   "text": "Kitob\nxatcho‘pi —\nyechim",
+   "act": {
+    "type": "think",
+    "icon": "💡"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Shunday qilib, mashhur yopishqoq eslatma qog‘ozlar paydo bo‘ldi.",
+   "text": "Yopishqoq\neslatma\nqog‘ozlar"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🟨"
+   ],
+   "text": "Muvaffaqiyatsizligingizdan\nnima o‘rgandingiz?",
+   "say": "Muvaffaqiyatsizligingizdan nima o‘rgandingiz? Izohda yozing."
+  }
+ ],
+ "caption": "Yaxshi yopishmaydigan elim — muvaffaqiyatsizlikmi? Yo‘q, u mashhur ixtiroga aylandi.\n\nSpenser Silverning «zaif» elimi va Art Frayning g‘oyasi mashhur yopishqoq eslatma qog‘ozlarni yaratgan.\n\n👇 Muvaffaqiyatsizligingizdan nima o‘rgandingiz? Izohda yozing.\n\n#ixtirolar #tarix #ilm #ixtiro",
+ "id": "104-x-post-it"
+}

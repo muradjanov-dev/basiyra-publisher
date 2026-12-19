@@ -1,0 +1,65 @@
+{
+ "series": "Ixtirolar tarixi",
+ "title": [
+  "MIKROTO‘LQINLI PECH",
+  "SHOKOLADDAN BOSHLANGAN"
+ ],
+ "theme": "lab",
+ "cover": {
+  "text": [
+   "CHO‘NTAKDAGI",
+   "SHOKOLAD",
+   "ERIB KETDI"
+  ],
+  "icons": [
+   "🍫",
+   "📡"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Mikroto‘lqinli pech ixtirosi cho‘ntakda erib ketgan shokoladdan boshlangan.",
+   "icons": [
+    "🍫",
+    "📡"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Muhandis Persi Spenser radar qurilmasi yonida ishlayotganda cho‘ntagidagi shokolad erib ketganini payqadi.",
+   "icons": [
+    "👨‍🔬",
+    "📡"
+   ],
+   "label": "Persi Spenser"
+  },
+  {
+   "type": "big",
+   "say": "U makkajo‘xori donini qurilma yoniga qo‘ydi — va u popkornga aylandi.",
+   "text": "Popkorn bilan\nsinab ko‘rdi",
+   "act": {
+    "type": "explode",
+    "icon": "🌽",
+    "part": "🍿"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Shunday qilib, tasodifiy kuzatuv mikroto‘lqinli pech ixtirosiga olib keldi.",
+   "text": "Tasodif —\nixtiroga\naylandi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🍫"
+   ],
+   "text": "Sizda ham tasodifiy\nkashfiyot bo‘lganmi?",
+   "say": "Sizda ham tasodifiy kashfiyot bo‘lganmi? Izohda yozing."
+  }
+ ],
+ "caption": "Mikroto‘lqinli pech ixtirosi cho‘ntakda erib ketgan shokoladdan boshlangan.\n\nPersi Spenser radar yonida cho‘ntagidagi shokolad eriganini payqab, mikroto‘lqinli pechni ixtiro qilgan.\n\n👇 Sizda ham tasodifiy kashfiyot bo‘lganmi? Izohda yozing.\n\n#ixtirolar #tarix #ilm #ixtiro",
+ "id": "071-x-mikroto-lqin"
+}

@@ -1,0 +1,69 @@
+{
+ "series": "Tafakkur",
+ "title": [
+  "1 MILLIARD SONIYA",
+  "QANCHA VAQT?"
+ ],
+ "theme": "dusk",
+ "cover": {
+  "text": [
+   "1 MLN SONIYA = 11 KUN",
+   "1 MILLIARD =",
+   "31 YIL!"
+  ],
+  "icons": [
+   "⏱️",
+   "🤯"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Bir million soniya o‘n bir kunga teng. Unda bir milliard soniya qancha?",
+   "icons": [
+    "⏱️",
+    "🤯"
+   ]
+  },
+  {
+   "type": "number",
+   "say": "Bir million soniya taxminan o‘n bir yarim kun.",
+   "value": 11.6,
+   "unit": "kun",
+   "label": "1 million soniya",
+   "icon": "📅",
+   "decimals": 1
+  },
+  {
+   "type": "number",
+   "say": "Bir milliard soniya esa o‘ttiz bir yildan ko‘proq.",
+   "value": 31.7,
+   "unit": "yil",
+   "label": "1 milliard soniya",
+   "icon": "🧓",
+   "decimals": 1
+  },
+  {
+   "type": "big",
+   "say": "Biz “million” va “milliard” so‘zlarini yonma-yon ishlatamiz, lekin ular orasidagi farq — o‘n bir kun va o‘ttiz bir yil.",
+   "text": "Million va milliard\norasidagi farq —\nulkan"
+  },
+  {
+   "type": "big",
+   "say": "Har bir soniya qimmat: ulardan atigi bir necha milliard umr beriladi.",
+   "text": "Vaqtingiz —\nsoniyalarda"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "⏱️"
+   ],
+   "text": "Siz necha soniya\nyashadingiz?",
+   "say": "Siz necha soniya yashadingiz? Izohda yozing."
+  }
+ ],
+ "caption": "Bir million soniya o‘n bir kunga teng. Unda bir milliard soniya qancha?\n\n1 million soniya ≈ 11,6 kun, 1 milliard soniya ≈ 31,7 yil. Farq — ulkan.\n\n👇 Siz necha soniya yashadingiz? Izohda yozing.\n\n#tafakkur #hikmat #rivojlanish #vaqt",
+ "id": "054-milliard-soniya"
+}

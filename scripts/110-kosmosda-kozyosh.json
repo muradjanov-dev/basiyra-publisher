@@ -1,0 +1,60 @@
+{
+ "series": "Koinot sirlari",
+ "title": [
+  "KOSMOSDA",
+  "YIG‘LAB BO‘LMAYDI"
+ ],
+ "theme": "space",
+ "cover": {
+  "text": [
+   "KO‘Z YOSHI",
+   "PASTGA",
+   "TUSHMAYDI"
+  ],
+  "icons": [
+   "😢",
+   "🚀"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Kosmosda yig‘lasangiz, ko‘z yoshi yuzingizdan pastga oqmaydi.",
+   "icons": [
+    "😢",
+    "🚀"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Stansiyada hamma narsa vaznsizlikda suzadi, ko‘z yoshi ham.",
+   "text": "Og‘irlik kuchi\nsezilmaydi",
+   "act": {
+    "type": "fly",
+    "icon": "💧"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Ko‘z yoshi pastga tushmay, ko‘z atrofida suv sharchasiga aylanib yopishib qoladi.",
+   "text": "Ko‘z yoshi —\nko‘z ustida\nsharcha"
+  },
+  {
+   "type": "big",
+   "say": "Kosmonavtlar buni videoda ko‘rsatib bergan. Bu achishtiradi, shuning uchun uni sochiq bilan artishadi.",
+   "text": "Kosmonavtlar\nbuni o‘zlari\nko‘rsatgan"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "😢"
+   ],
+   "text": "Kosmosda nima qilishni\nistardingiz?",
+   "say": "Kosmosda nima qilishni istardingiz? Izohda yozing."
+  }
+ ],
+ "caption": "Kosmosda yig‘lasangiz, ko‘z yoshi yuzingizdan pastga oqmaydi.\n\nVaznsizlikda ko‘z yoshi pastga oqmaydi — ko‘z ustida suv sharchasi bo‘lib qoladi.\n\n👇 Kosmosda nima qilishni istardingiz? Izohda yozing.\n\n#koinot #astronomiya #ilm #bilasizmi #kosmonavt",
+ "id": "110-kosmosda-kozyosh"
+}

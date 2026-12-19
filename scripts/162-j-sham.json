@@ -1,0 +1,60 @@
+{
+ "series": "Jumboq",
+ "title": [
+  "SHAMLAR",
+  "JUMBOG‘I"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "10 SHAM YONDI",
+   "3 TASI O‘CHDI",
+   "NECHTASI QOLDI?"
+  ],
+  "icons": [
+   "🕯️",
+   "🧩"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Shamlar haqida bu jumboqda kutilmagan javob bor.",
+   "icons": [
+    "🕯️",
+    "🧩"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Xonada o‘nta sham yonib turibdi.",
+   "text": "Xonada 10 ta\nsham yonib\nturibdi"
+  },
+  {
+   "type": "big",
+   "say": "Shamol esib, uchtasini o‘chirib qo‘ydi. Boshqalari oxirigacha yondi.",
+   "text": "Shamol 3 tasini\no‘chirdi",
+   "act": {
+    "type": "fall",
+    "icon": "🕯️"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Savol: ertalab nechta sham qoladi?",
+   "text": "Ertalab\nnechta sham\nqoladi?"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🕯️"
+   ],
+   "text": "Javobingizni\nyozing",
+   "say": "Javobingizni yozing Izohda yozing."
+  }
+ ],
+ "caption": "Shamlar haqida bu jumboqda kutilmagan javob bor.\n\n10 ta sham yonardi, shamol 3 tasini o‘chirdi, qolganlari oxirigacha yondi. Ertalab nechta sham qoladi?\n\n👇 Javobingizni yozing Izohda yozing.\n\n.\n.\n.\n.\n.\nJavob: 3 ta — o‘chganlari. Qolgan 7 tasi oxirigacha yonib tugadi.\n\n#jumboq #mantiq #tafakkur #miya",
+ "id": "162-j-sham"
+}

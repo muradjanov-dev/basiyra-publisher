@@ -1,0 +1,65 @@
+{
+ "series": "Hikmat durdonalari",
+ "title": [
+  "SA’DIYNING",
+  "MASHHUR SATRLARI"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "ODAMLAR —",
+   "BIR TANANING",
+   "A’ZOLARI"
+  ],
+  "icons": [
+   "🤝",
+   "📜"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Sakkiz yuz yil oldin yozilgan satrlar bugun butun insoniyatga murojaat kabi yangraydi.",
+   "icons": [
+    "🤝",
+    "📜"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bu satrlar Sa’diy Sheroziyning “Guliston” asaridan.",
+   "icons": [
+    "👳",
+    "📖"
+   ],
+   "label": "Sa’diy Sheroziy,\n«Guliston»"
+  },
+  {
+   "type": "big",
+   "say": "Mazmuni: odam bolalari bir tananing a’zolaridir, chunki ular bir asldan yaratilgan.",
+   "text": "Odam bolalari —\nbir tananing\na’zolari",
+   "act": {
+    "type": "merge",
+    "icon": "🧑",
+    "icon2": "🤝"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Agar bir a’zo og‘risa, boshqa a’zolar ham tinch qolmaydi. Birovning dardini sezmagan odam inson nomiga loyiq emas.",
+   "text": "Bir a’zo og‘risa,\nboshqalari ham\ntinch qolmaydi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🤝"
+   ],
+   "text": "Bu satrlar sizga\nnimani eslatadi?",
+   "say": "Bu satrlar sizga nimani eslatadi? Izohda yozing."
+  }
+ ],
+ "caption": "Sakkiz yuz yil oldin yozilgan satrlar bugun butun insoniyatga murojaat kabi yangraydi.\n\nSa’diyning «Guliston» asaridagi mashhur satrlar: odam bolalari bir tananing a’zolaridir.\n\n👇 Bu satrlar sizga nimani eslatadi? Izohda yozing.\n\n#hikmat #tasavvuf #adabiyot #maʼnaviyat #sadiy #guliston",
+ "id": "051-h-sadiy-bani-odam"
+}

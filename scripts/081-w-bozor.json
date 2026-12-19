@@ -1,0 +1,66 @@
+{
+ "series": "So‘zlar tarixi",
+ "title": [
+  "«BOZOR» SO‘ZI",
+  "DUNYONI KEZGAN"
+ ],
+ "theme": "desert",
+ "cover": {
+  "text": [
+   "BOZOR →",
+   "BAZAAR",
+   "INGLIZCHAGA O‘TDI"
+  ],
+  "icons": [
+   "🏪",
+   "🗺️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Biz har kuni ishlatadigan “bozor” so‘zi ingliz tiliga ham o‘tgan.",
+   "icons": [
+    "🏪",
+    "🗺️"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bu so‘z fors tilidan kelib chiqqan va Sharqning savdo shaharlarida keng tarqalgan.",
+   "icons": [
+    "🧺",
+    "🐫"
+   ],
+   "label": "Forscha «bozor»"
+  },
+  {
+   "type": "big",
+   "say": "Savdogarlar va sayyohlar orqali u ingliz tiliga “bazaar” bo‘lib kirgan.",
+   "text": "Ingliz tilida —\n«bazaar»",
+   "act": {
+    "type": "travel",
+    "icon": "⛵",
+    "from": "Sharq",
+    "to": "Angliya"
+   }
+  },
+  {
+   "type": "big",
+   "say": "So‘zlar ham odamlar kabi sayohat qiladi va yangi uylarda yashaydi.",
+   "text": "So‘zlar ham\nsayohat\nqiladi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🏪"
+   ],
+   "text": "Yana qaysi o‘zbekcha so‘z\ndunyoga tarqalgan?",
+   "say": "Yana qaysi o‘zbekcha so‘z dunyoga tarqalgan? Izohda yozing."
+  }
+ ],
+ "caption": "Biz har kuni ishlatadigan “bozor” so‘zi ingliz tiliga ham o‘tgan.\n\n«Bozor» forscha so‘z; savdogarlar orqali ingliz tiliga «bazaar» bo‘lib kirgan.\n\n👇 Yana qaysi o‘zbekcha so‘z dunyoga tarqalgan? Izohda yozing.\n\n#sozlartarixi #til #bilasizmi #bozor",
+ "id": "081-w-bozor"
+}

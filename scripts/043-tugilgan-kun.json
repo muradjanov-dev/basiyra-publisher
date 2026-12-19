@@ -1,0 +1,70 @@
+{
+ "series": "Tafakkur",
+ "title": [
+  "23 KISHIDAN 2 TASINING",
+  "TUG‘ILGAN KUNI BIR XIL?"
+ ],
+ "theme": "lab",
+ "cover": {
+  "text": [
+   "23 KISHI",
+   "50% EHTIMOL",
+   "BIR XIL KUN"
+  ],
+  "icons": [
+   "🎂",
+   "👥"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Sinfda yigirma uch kishi bo‘lsa, ikkitasining tug‘ilgan kuni bir xil bo‘lish ehtimoli ellik foizdan oshadi.",
+   "icons": [
+    "🎂",
+    "👥"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Ko‘pchilik buni ishonib bo‘lmaydigan deb o‘ylaydi, chunki uch yuz oltmish besh kun juda ko‘p tuyuladi.",
+   "text": "Miyamiz\nbunga\nishonmaydi"
+  },
+  {
+   "type": "big",
+   "say": "Lekin gap juftliklarda: yigirma uch kishidan ikki yuz ellik uchta juftlik tuziladi.",
+   "text": "Sir — juftliklar\nsonida",
+   "act": {
+    "type": "count",
+    "icon": "🤝",
+    "n": 24,
+    "text": "253 juftlik"
+   }
+  },
+  {
+   "type": "number",
+   "say": "Yetmish kishi bo‘lsa, ehtimol to‘qson to‘qqiz foizdan oshadi.",
+   "value": 70,
+   "unit": "kishi",
+   "label": "Ehtimol 99% dan oshadi",
+   "icon": "🎉"
+  },
+  {
+   "type": "big",
+   "say": "Bu paradoks shuni o‘rgatadi: ehtimollar haqida sezgimiz ko‘pincha adashadi.",
+   "text": "Sezgi doim\nto‘g‘ri\nemas"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🎂"
+   ],
+   "text": "Sinfingizda tug‘ilgan kuni bir\nxil bo‘lganlar bormi?",
+   "say": "Sinfingizda tug‘ilgan kuni bir xil bo‘lganlar bormi? Izohda yozing."
+  }
+ ],
+ "caption": "Sinfda yigirma uch kishi bo‘lsa, ikkitasining tug‘ilgan kuni bir xil bo‘lish ehtimoli ellik foizdan oshadi.\n\n23 kishida 253 ta juftlik bor — shuning uchun bir xil tug‘ilgan kun ehtimoli 50% dan oshadi.\n\n👇 Sinfingizda tug‘ilgan kuni bir xil bo‘lganlar bormi? Izohda yozing.\n\n#tafakkur #hikmat #rivojlanish #ehtimollik",
+ "id": "043-tugilgan-kun"
+}

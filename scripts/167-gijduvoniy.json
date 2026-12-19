@@ -1,0 +1,64 @@
+{
+ "series": "Bizning olimlar",
+ "title": [
+  "G‘IJDUVONIYNING",
+  "8 QOIDASI"
+ ],
+ "theme": "desert",
+ "cover": {
+  "text": [
+   "HAR NAFASDA",
+   "HUSHYOR",
+   "BO‘L"
+  ],
+  "icons": [
+   "🌬️",
+   "👣"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Sakkiz yuz yil oldin Buxoro yaqinida yashagan bir ustoz hayot qoidalarini qisqa so‘zlarga jamlagan.",
+   "icons": [
+    "🌬️",
+    "👣"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bu — Abduxoliq G‘ijduvoniy. Uning qoidalari keyinchalik naqshbandiya yo‘lining asosiga aylangan.",
+   "icons": [
+    "👳",
+    "🕌"
+   ],
+   "label": "Abduxoliq\nG‘ijduvoniy"
+  },
+  {
+   "type": "steps",
+   "say": "Ulardan uchtasi: har nafasda hushyor bo‘l, qadamingga qara va o‘z ichingga safar qil.",
+   "items": [
+    "Hush dar dam — har nafasda hushyor bo‘l",
+    "Nazar bar qadam — qadamingga qara",
+    "Safar dar vatan — o‘z ichingga safar qil"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Bugungi tilda aytganda: shoshilmay, har lahzani anglab yashash.",
+   "text": "Shoshilma —\nanglab yasha"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🌬️"
+   ],
+   "text": "Qaysi qoida sizga\nko‘proq kerak?",
+   "say": "Qaysi qoida sizga ko‘proq kerak? Izohda yozing."
+  }
+ ],
+ "caption": "Sakkiz yuz yil oldin Buxoro yaqinida yashagan bir ustoz hayot qoidalarini qisqa so‘zlarga jamlagan.\n\nAbduxoliq G‘ijduvoniyning qoidalari: hush dar dam, nazar bar qadam, safar dar vatan...\n\n👇 Qaysi qoida sizga ko‘proq kerak? Izohda yozing.\n\n#bizningolimlar #tarix #ilm #oʻzbekiston #gijduvoniy #buxoro",
+ "id": "167-gijduvoniy"
+}

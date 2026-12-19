@@ -1,0 +1,64 @@
+{
+ "series": "Hayvonlar dunyosi",
+ "title": [
+  "QARG‘ALAR",
+  "YUZINGNI ESLAB QOLADI"
+ ],
+ "theme": "forest",
+ "cover": {
+  "text": [
+   "QARG‘A",
+   "SENI",
+   "TANIYDI"
+  ],
+  "icons": [
+   "🐦‍⬛",
+   "🧠"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Qarg‘aga yomonlik qilsang, u yuzingni yillar davomida eslab qolishi mumkin.",
+   "icons": [
+    "🐦‍⬛",
+    "🧠"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Olimlar niqob kiyib, bir nechta qarg‘ani tutib, keyin qo‘yib yuborishgan.",
+   "icons": [
+    "🎭",
+    "🔬"
+   ],
+   "label": "Niqobli tajriba"
+  },
+  {
+   "type": "big",
+   "say": "Keyinchalik o‘sha niqobni ko‘rgan qarg‘alar qichqira boshlagan — hatto ilgari tutilmaganlari ham.",
+   "text": "Niqobni ko‘rib\nqichqirishdi",
+   "act": {
+    "type": "fly",
+    "icon": "🐦‍⬛"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Demak, qarg‘alar nafaqat eslaydi, balki xavf haqidagi bilimni boshqalarga ham o‘rgatadi.",
+   "text": "Bilimni bir-biriga\no‘rgatadi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🐦‍⬛"
+   ],
+   "text": "Qarg‘alar haqida qiziq\nvoqea bilasizmi?",
+   "say": "Qarg‘alar haqida qiziq voqea bilasizmi? Izohda yozing."
+  }
+ ],
+ "caption": "Qarg‘aga yomonlik qilsang, u yuzingni yillar davomida eslab qolishi mumkin.\n\nTajribalarga ko‘ra, qarg‘alar xavfli yuzni eslab qoladi va bu bilimni boshqalarga o‘rgatadi.\n\n👇 Qarg‘alar haqida qiziq voqea bilasizmi? Izohda yozing.\n\n#hayvonlar #tabiat #bilasizmi #qarga",
+ "id": "122-qarga-aqli"
+}

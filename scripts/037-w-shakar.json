@@ -1,0 +1,66 @@
+{
+ "series": "So‘zlar tarixi",
+ "title": [
+  "«SHAKAR» SO‘ZI",
+  "QAYERDAN KELGAN?"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "SHAKAR",
+   "SANSKRITDAN",
+   "KELGAN"
+  ],
+  "icons": [
+   "🍬",
+   "🗺️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Choyga solinadigan shakarning nomi minglab kilometr yo‘l bosib kelgan.",
+   "icons": [
+    "🍬",
+    "🗺️"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Uning ildizi qadimiy hind tili — sanskritdagi “sharkara” so‘zi. U shag‘al, qum donasi degani.",
+   "icons": [
+    "🇮🇳",
+    "📜"
+   ],
+   "label": "Sanskrit:\n«sharkara»"
+  },
+  {
+   "type": "big",
+   "say": "So‘z fors va arab tillari orqali tarqaldi.",
+   "text": "Fors va arab\ntillaridan o‘tdi",
+   "act": {
+    "type": "travel",
+    "icon": "🐫",
+    "from": "Hindiston",
+    "to": "Yevropa"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Inglizcha “sugar” va ruscha “сахар” ham aynan shu ildizdan.",
+   "text": "Inglizcha\n«sugar» ham\nundan"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🍬"
+   ],
+   "text": "Yana qaysi so‘zning\ntarixini bilmoqchisiz?",
+   "say": "Yana qaysi so‘zning tarixini bilmoqchisiz? Izohda yozing."
+  }
+ ],
+ "caption": "Choyga solinadigan shakarning nomi minglab kilometr yo‘l bosib kelgan.\n\n«Shakar» sanskritdagi «sharkara»dan; fors va arab tillari orqali dunyoga tarqalgan («sugar» ham).\n\n👇 Yana qaysi so‘zning tarixini bilmoqchisiz? Izohda yozing.\n\n#sozlartarixi #til #bilasizmi #shakar",
+ "id": "037-w-shakar"
+}

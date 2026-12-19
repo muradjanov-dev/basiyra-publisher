@@ -1,0 +1,64 @@
+{
+ "series": "Ixtirolar tarixi",
+ "title": [
+  "BIRINCHI TELEFON",
+  "SUHBATI NIMA EDI?"
+ ],
+ "theme": "desk",
+ "cover": {
+  "text": [
+   "«VOTSON,",
+   "BU YERGA",
+   "KELING»"
+  ],
+  "icons": [
+   "📞",
+   "🗣️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Tarixdagi birinchi telefon suhbati kutilmagan iltimos bilan boshlangan.",
+   "icons": [
+    "📞",
+    "🗣️"
+   ]
+  },
+  {
+   "type": "number",
+   "say": "Bir ming sakkiz yuz yetmish oltinchi yilda Aleksandr Grem Bell telefon uchun patent oldi.",
+   "value": 1876,
+   "unit": "yil",
+   "label": "Aleksandr Grem Bell telefon patentini oldi",
+   "icon": "📜"
+  },
+  {
+   "type": "big",
+   "say": "Rivoyatga ko‘ra, uning birinchi so‘zlari yordamchisiga aytilgan: “Votson, bu yerga keling, siz kerak bo‘lyapsiz”.",
+   "text": "«Votson,\nbu yerga\nkeling»",
+   "act": {
+    "type": "beam",
+    "icon": "🗣️",
+    "target": "👂"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Bugun esa telefon cho‘ntagimizdagi kompyuterga aylandi.",
+   "text": "Bugun —\ncho‘ntakdagi\nkompyuter"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📞"
+   ],
+   "text": "Telefonsiz bir kun\nyashay olasizmi?",
+   "say": "Telefonsiz bir kun yashay olasizmi? Izohda yozing."
+  }
+ ],
+ "caption": "Tarixdagi birinchi telefon suhbati kutilmagan iltimos bilan boshlangan.\n\n1876-yilda Bell telefon patentini olgan; birinchi so‘zlari: «Votson, bu yerga keling».\n\n👇 Telefonsiz bir kun yashay olasizmi? Izohda yozing.\n\n#ixtirolar #tarix #ilm #telefon",
+ "id": "126-x-telefon"
+}

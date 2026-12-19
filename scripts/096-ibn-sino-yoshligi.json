@@ -1,0 +1,68 @@
+{
+ "series": "Bizning olimlar",
+ "title": [
+  "IBN SINO",
+  "NECHA YOSHDA TABIB BO‘LGAN?"
+ ],
+ "theme": "desk",
+ "cover": {
+  "text": [
+   "18 YOSHDA",
+   "PODSHOHNI",
+   "DAVOLAGAN"
+  ],
+  "icons": [
+   "📚",
+   "🧒"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Buxorolik bir yigit o‘n sakkiz yoshida podshohni davolab, uning kutubxonasiga kirish huquqini oldi.",
+   "icons": [
+    "📚",
+    "🧒"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Ibn Sino o‘zi yozishicha, bolaligidan juda ko‘p o‘qigan va tibbiyotni ham yoshligida o‘zlashtirgan.",
+   "icons": [
+    "🧒",
+    "📖"
+   ],
+   "label": "Yosh Ibn Sino"
+  },
+  {
+   "type": "big",
+   "say": "U Somoniy amirini davolagach, mukofot sifatida oltin emas, saroy kutubxonasidan foydalanishni so‘radi.",
+   "text": "Mukofot —\nsaroy kutubxonasi",
+   "icons": [
+    "🏛️",
+    "📚"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Shu kutubxonada o‘qigan kitoblari keyinchalik uning buyuk asarlariga poydevor bo‘ldi.",
+   "text": "Bilim —\neng katta boylik",
+   "act": {
+    "type": "grow",
+    "icon": "📚"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📚"
+   ],
+   "text": "Siz bo‘lganingizda\nnimani so‘ragan bo‘lardingiz?",
+   "say": "Siz bo‘lganingizda nimani so‘ragan bo‘lardingiz? Izohda yozing."
+  }
+ ],
+ "caption": "Buxorolik bir yigit o‘n sakkiz yoshida podshohni davolab, uning kutubxonasiga kirish huquqini oldi.\n\nIbn Sino amirni davolagach, mukofotga saroy kutubxonasidan foydalanishni so‘ragan.\n\n👇 Siz bo‘lganingizda nimani so‘ragan bo‘lardingiz? Izohda yozing.\n\n#bizningolimlar #tarix #ilm #oʻzbekiston #ibnsino",
+ "id": "096-ibn-sino-yoshligi"
+}

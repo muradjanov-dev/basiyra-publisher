@@ -1,0 +1,62 @@
+{
+ "series": "Tafakkur",
+ "title": [
+  "MIYANG QANCHA",
+  "ENERGIYA YEYDI?"
+ ],
+ "theme": "lab",
+ "cover": {
+  "text": [
+   "VAZNING 2%",
+   "ENERGIYANG",
+   "20%"
+  ],
+  "icons": [
+   "🧠",
+   "⚡"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Miya tanangdagi eng ochko‘z a’zo. Vazni kichik, lekin energiyani ko‘p talab qiladi.",
+   "icons": [
+    "🧠",
+    "⚡"
+   ]
+  },
+  {
+   "type": "number",
+   "say": "Miya tana vaznining atigi ikki foizini tashkil etadi.",
+   "value": 2,
+   "unit": "%",
+   "label": "Miyaning tana vaznidagi ulushi",
+   "icon": "⚖️"
+  },
+  {
+   "type": "number",
+   "say": "Lekin tinch holatdagi energiyaning taxminan yigirma foizini sarflaydi.",
+   "value": 20,
+   "unit": "%",
+   "label": "Tinch holatdagi energiyaning taxminiy ulushi",
+   "icon": "⚡"
+  },
+  {
+   "type": "big",
+   "say": "Demak, o‘ylash ham — haqiqiy mehnat. Chuqur o‘ylagandan keyin charchash bejiz emas.",
+   "text": "Fikrlash —\nhaqiqiy ish"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🧠"
+   ],
+   "text": "Bugun nima haqida\nko‘p o‘yladingiz?",
+   "say": "Bugun nima haqida ko‘p o‘yladingiz? Izohda yozing."
+  }
+ ],
+ "caption": "Miya tanangdagi eng ochko‘z a’zo. Vazni kichik, lekin energiyani ko‘p talab qiladi.\n\nMiya tana vaznining ~2% ini tashkil qiladi, lekin tinch holatdagi energiyaning ~20% ini sarflaydi.\n\n👇 Bugun nima haqida ko‘p o‘yladingiz? Izohda yozing.\n\n#tafakkur #hikmat #rivojlanish #miya",
+ "id": "076-miya-energiya"
+}

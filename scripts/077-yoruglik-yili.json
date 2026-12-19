@@ -1,0 +1,69 @@
+{
+ "series": "Koinot sirlari",
+ "title": [
+  "YORUG‘LIK YILI",
+  "VAQTMI YO MASOFA?"
+ ],
+ "theme": "space",
+ "cover": {
+  "text": [
+   "YORUG‘LIK YILI —",
+   "VAQT EMAS",
+   "MASOFA"
+  ],
+  "icons": [
+   "✨",
+   "📏"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "“Yorug‘lik yili” vaqtni emas, masofani bildiradi. Lekin qancha masofani?",
+   "icons": [
+    "✨",
+    "📏"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Bu — yorug‘lik bir yilda bosib o‘tadigan masofa.",
+   "text": "Nur bir yilda\nbosadigan yo‘l",
+   "act": {
+    "type": "beam",
+    "icon": "✨",
+    "target": "🌌"
+   }
+  },
+  {
+   "type": "number",
+   "say": "Bu taxminan to‘qqiz yarim trillion kilometr.",
+   "value": 9.46,
+   "unit": "trillion km",
+   "label": "1 yorug‘lik yili",
+   "icon": "📏",
+   "decimals": 2
+  },
+  {
+   "type": "number",
+   "say": "Quyoshdan keyingi eng yaqin yulduzgacha esa qariyb to‘rt yorug‘lik yili bor.",
+   "value": 4.2,
+   "unit": "yorug‘lik yili",
+   "label": "Bizga eng yaqin yulduz — Proksima Sentavr",
+   "icon": "⭐",
+   "decimals": 1
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "✨"
+   ],
+   "text": "Yulduzlarga sayohat\nqilmoqchimisiz?",
+   "say": "Yulduzlarga sayohat qilmoqchimisiz? Izohda yozing."
+  }
+ ],
+ "caption": "“Yorug‘lik yili” vaqtni emas, masofani bildiradi. Lekin qancha masofani?\n\n1 yorug‘lik yili ≈ 9,46 trillion km. Eng yaqin yulduz Proksima Sentavr ~4,2 yorug‘lik yili uzoqda.\n\n👇 Yulduzlarga sayohat qilmoqchimisiz? Izohda yozing.\n\n#koinot #astronomiya #ilm #bilasizmi #yulduzlar",
+ "id": "077-yoruglik-yili"
+}

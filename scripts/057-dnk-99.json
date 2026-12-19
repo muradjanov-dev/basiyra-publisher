@@ -1,0 +1,65 @@
+{
+ "series": "Inson tanasi",
+ "title": [
+  "BARCHA ODAMLAR",
+  "99,9% BIR XIL"
+ ],
+ "theme": "lab",
+ "cover": {
+  "text": [
+   "BIZ",
+   "99,9%",
+   "BIR XILMIZ"
+  ],
+  "icons": [
+   "🧬",
+   "👥"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Dunyodagi har qanday ikki odamning DNKsi deyarli bir xil.",
+   "icons": [
+    "🧬",
+    "👥"
+   ]
+  },
+  {
+   "type": "number",
+   "say": "Ikki odamning DNKsi taxminan to‘qson to‘qqiz butun o‘ndan to‘qqiz foiz bir xil.",
+   "value": 99.9,
+   "unit": "%",
+   "label": "Ikki odam DNKsining taxminiy o‘xshashligi",
+   "icon": "🧬",
+   "decimals": 1
+  },
+  {
+   "type": "big",
+   "say": "Bo‘y, ko‘z rangi va boshqa farqlarning hammasi qolgan juda kichik qismga to‘g‘ri keladi.",
+   "text": "Farq — atigi\n0,1 foiz",
+   "act": {
+    "type": "merge",
+    "icon": "🧑",
+    "icon2": "🤝"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Demak, biz bir-birimizga o‘ylagandan ancha yaqinmiz.",
+   "text": "Biz o‘ylagandan\nko‘ra yaqinmiz"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🧬"
+   ],
+   "text": "Bu fakt sizga qanday\ntuyuldi?",
+   "say": "Bu fakt sizga qanday tuyuldi? Izohda yozing."
+  }
+ ],
+ "caption": "Dunyodagi har qanday ikki odamning DNKsi deyarli bir xil.\n\nHar qanday ikki odamning DNKsi taxminan 99,9% bir xil.\n\n👇 Bu fakt sizga qanday tuyuldi? Izohda yozing.\n\n#insontanasi #ilm #bilasizmi",
+ "id": "057-dnk-99"
+}

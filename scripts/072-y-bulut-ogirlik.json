@@ -1,0 +1,66 @@
+{
+ "series": "Bilasizmi?",
+ "title": [
+  "BITTA BULUT",
+  "QANCHA OG‘IR?"
+ ],
+ "theme": "day",
+ "cover": {
+  "text": [
+   "BULUT",
+   "YUZLAB",
+   "TONNA"
+  ],
+  "icons": [
+   "☁️",
+   "⚖️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Osmonda yengil suzib yurgan oq bulut yuzlab tonna og‘irlikka ega bo‘lishi mumkin.",
+   "icons": [
+    "☁️",
+    "⚖️"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Bulut juda mayda suv tomchilaridan iborat. Ular shunchalik kichikki, havoda suzib yuradi.",
+   "text": "Mayda tomchilar\nmilliardlab",
+   "act": {
+    "type": "count",
+    "icon": "💧",
+    "n": 24,
+    "text": "milliardlab"
+   }
+  },
+  {
+   "type": "number",
+   "say": "Hisob-kitoblarga ko‘ra, o‘rtacha bulutdagi suv besh yuz tonna atrofida bo‘lishi mumkin.",
+   "value": 500,
+   "unit": "tonna",
+   "label": "O‘rtacha to‘pli bulut suvining taxminiy og‘irligi",
+   "icon": "☁️",
+   "prefix": "~"
+  },
+  {
+   "type": "big",
+   "say": "Uni ko‘tarilayotgan iliq havo ushlab turadi.",
+   "text": "Iliq havo uni\nko‘tarib\nturadi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "☁️"
+   ],
+   "text": "Bulutlarga qarashni\nyoqtirasizmi?",
+   "say": "Bulutlarga qarashni yoqtirasizmi? Izohda yozing."
+  }
+ ],
+ "caption": "Osmonda yengil suzib yurgan oq bulut yuzlab tonna og‘irlikka ega bo‘lishi mumkin.\n\nO‘rtacha to‘pli bulutdagi suv ~500 tonna bo‘lishi mumkin — tomchilar juda mayda bo‘lgani uchun suzadi.\n\n👇 Bulutlarga qarashni yoqtirasizmi? Izohda yozing.\n\n#bilasizmi #qiziqarli #faktlar #bulut",
+ "id": "072-y-bulut-ogirlik"
+}

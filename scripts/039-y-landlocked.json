@@ -1,0 +1,65 @@
+{
+ "series": "Bilasizmi?",
+ "title": [
+  "O‘ZBEKISTON —",
+  "NOYOB DAVLAT"
+ ],
+ "theme": "desert",
+ "cover": {
+  "text": [
+   "DUNYODA",
+   "FAQAT 2 TA",
+   "SHUNDAY DAVLAT"
+  ],
+  "icons": [
+   "🇺🇿",
+   "🗺️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "O‘zbekiston dunyodagi juda kam uchraydigan davlatlardan biri. Faqat ikkita davlat shunday.",
+   "icons": [
+    "🇺🇿",
+    "🗺️"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "O‘zbekistonning dengizga chiqishi yo‘q.",
+   "text": "Dengizga\nchiqishi\nyo‘q"
+  },
+  {
+   "type": "big",
+   "say": "Uning barcha qo‘shnilari ham dengizga chiqa olmaydi. Okeanga borish uchun kamida ikki davlat chegarasini kesib o‘tish kerak.",
+   "text": "Qo‘shnilarining\nham chiqishi\nyo‘q",
+   "act": {
+    "type": "travel",
+    "icon": "🚂",
+    "from": "Toshkent",
+    "to": "okean"
+   }
+  },
+  {
+   "type": "number",
+   "say": "Dunyoda bunday davlat faqat ikkita: O‘zbekiston va Yevropadagi Lixtenshteyn.",
+   "value": 2,
+   "unit": "davlat",
+   "label": "Ikki karra dengizga chiqishi yo‘q davlatlar",
+   "icon": "🌍"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🇺🇿"
+   ],
+   "text": "Bu faktni bilarmidingiz?",
+   "say": "Bu faktni bilarmidingiz? Izohda yozing."
+  }
+ ],
+ "caption": "O‘zbekiston dunyodagi juda kam uchraydigan davlatlardan biri. Faqat ikkita davlat shunday.\n\nO‘zbekiston va Lixtenshteyn — dunyodagi «ikki karra dengizga chiqishi yo‘q» yagona ikki davlat.\n\n👇 Bu faktni bilarmidingiz? Izohda yozing.\n\n#bilasizmi #qiziqarli #faktlar #ozbekiston",
+ "id": "039-y-landlocked"
+}

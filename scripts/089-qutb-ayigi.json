@@ -1,0 +1,61 @@
+{
+ "series": "Hayvonlar dunyosi",
+ "title": [
+  "OQ AYIQ",
+  "ASLIDA OQ EMAS"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "TERISI",
+   "QORA,",
+   "JUNI SHAFFOF"
+  ],
+  "icons": [
+   "🐻‍❄️",
+   "❄️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Oq ayiq oq ko‘rinadi, lekin uning terisi aslida qora.",
+   "icons": [
+    "🐻‍❄️",
+    "❄️"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Qora teri quyosh issiqligini yaxshi yutadi.",
+   "text": "Terisi —\nqora"
+  },
+  {
+   "type": "big",
+   "say": "Uning junlari esa rangsiz va ichi bo‘sh naycha kabi. Ular yorug‘likni sochib, oq bo‘lib ko‘rinadi.",
+   "text": "Junlari —\nshaffof",
+   "act": {
+    "type": "beam",
+    "icon": "☀️",
+    "target": "🐻‍❄️"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Natijada ayiq qorda bilinmaydi va sovuqda isinadi.",
+   "text": "Qorda\nko‘rinmas\novchi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🐻‍❄️"
+   ],
+   "text": "Oq ayiqni hayvonot bog‘ida\nko‘rganmisiz?",
+   "say": "Oq ayiqni hayvonot bog‘ida ko‘rganmisiz? Izohda yozing."
+  }
+ ],
+ "caption": "Oq ayiq oq ko‘rinadi, lekin uning terisi aslida qora.\n\nOq ayiqning terisi qora, junlari esa shaffof — ular yorug‘likni sochib oq ko‘rinadi.\n\n👇 Oq ayiqni hayvonot bog‘ida ko‘rganmisiz? Izohda yozing.\n\n#hayvonlar #tabiat #bilasizmi #oqayiq",
+ "id": "089-qutb-ayigi"
+}

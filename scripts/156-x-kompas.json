@@ -1,0 +1,62 @@
+{
+ "series": "Ixtirolar tarixi",
+ "title": [
+  "KOMPAS QAYERDA",
+  "IXTIRO QILINGAN?"
+ ],
+ "theme": "sea",
+ "cover": {
+  "text": [
+   "XITOYDAN",
+   "BUTUN",
+   "DUNYOGA"
+  ],
+  "icons": [
+   "🧭",
+   "🌏"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Dengizchilarni okeanlarda adashishdan qutqargan kompas qadimgi Xitoyda paydo bo‘lgan.",
+   "icons": [
+    "🧭",
+    "🌏"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Dastlab magnitli asboblar yo‘l topish uchun emas, boshqa maqsadlarda ishlatilgan.",
+   "text": "Avval —\nfol ochish\nasbobi"
+  },
+  {
+   "type": "big",
+   "say": "Keyinchalik u dengizda yo‘l topish asbobiga aylandi.",
+   "text": "Keyin —\ndengizchilar\ndo‘sti",
+   "act": {
+    "type": "travel",
+    "icon": "⛵",
+    "from": "Xitoy",
+    "to": "Yevropa"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Kompas tufayli kemalar ochiq okeanga chiqib, yangi yerlarni kashf eta boshladi.",
+   "text": "Buyuk geografik\nkashfiyotlar\nkaliti"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🧭"
+   ],
+   "text": "Yo‘lni qanday topasiz:\nxaritami yoki odamlardan?",
+   "say": "Yo‘lni qanday topasiz: xaritami yoki odamlardan? Izohda yozing."
+  }
+ ],
+ "caption": "Dengizchilarni okeanlarda adashishdan qutqargan kompas qadimgi Xitoyda paydo bo‘lgan.\n\nMagnit kompas qadimgi Xitoyda paydo bo‘lgan va keyinchalik dengizda yo‘l topish asbobiga aylangan.\n\n👇 Yo‘lni qanday topasiz: xaritami yoki odamlardan? Izohda yozing.\n\n#ixtirolar #tarix #ilm #kompas",
+ "id": "156-x-kompas"
+}

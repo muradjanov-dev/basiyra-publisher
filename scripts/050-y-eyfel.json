@@ -1,0 +1,64 @@
+{
+ "series": "Bilasizmi?",
+ "title": [
+  "EYFEL MINORASI",
+  "YOZDA O‘SADI"
+ ],
+ "theme": "day",
+ "cover": {
+  "text": [
+   "YOZDA",
+   "15 SM",
+   "BALANDROQ"
+  ],
+  "icons": [
+   "🗼",
+   "☀️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Eyfel minorasi yozda qishdagidan biroz balandroq bo‘ladi.",
+   "icons": [
+    "🗼",
+    "☀️"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Issiqda temir kengayadi, sovuqda esa qisqaradi.",
+   "text": "Issiqda metall\nkengayadi",
+   "act": {
+    "type": "grow",
+    "icon": "🗼"
+   }
+  },
+  {
+   "type": "number",
+   "say": "Shuning uchun issiq kunlarda minora o‘n besh santimetrgacha baland bo‘lishi mumkin.",
+   "value": 15,
+   "unit": "sm",
+   "label": "Yozda minora balandligi o‘zgarishi (taxminan)",
+   "icon": "📏",
+   "prefix": "~"
+  },
+  {
+   "type": "big",
+   "say": "Shu sababli ko‘prik va relslarda maxsus kichik bo‘shliqlar qoldiriladi.",
+   "text": "Ko‘priklarda\nham bo‘shliq\nqoldiriladi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🗼"
+   ],
+   "text": "Issiqda yana nimalar\nkengayadi?",
+   "say": "Issiqda yana nimalar kengayadi? Izohda yozing."
+  }
+ ],
+ "caption": "Eyfel minorasi yozda qishdagidan biroz balandroq bo‘ladi.\n\nIssiqda temir kengayadi — Eyfel minorasi yozda ~15 sm gacha baland bo‘lishi mumkin.\n\n👇 Issiqda yana nimalar kengayadi? Izohda yozing.\n\n#bilasizmi #qiziqarli #faktlar #fizika",
+ "id": "050-y-eyfel"
+}

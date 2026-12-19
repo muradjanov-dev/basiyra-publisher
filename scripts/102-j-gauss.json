@@ -1,0 +1,65 @@
+{
+ "series": "Jumboq",
+ "title": [
+  "1 DAN 100 GACHA",
+  "TEZ QO‘SHING"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "10 YOSHLI BOLA",
+   "BIR NECHA SONIYADA",
+   "HISOBLAGAN"
+  ],
+  "icons": [
+   "🔢",
+   "🧒"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Rivoyatga ko‘ra, o‘qituvchi bolalarni band qilish uchun birdan yuzgacha sonlarni qo‘shishni topshirgan.",
+   "icons": [
+    "🔢",
+    "🧒"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Lekin yosh Karl Gauss javobni bir necha daqiqada aytib bergan.",
+   "icons": [
+    "🧒",
+    "📝"
+   ],
+   "label": "Yosh Gauss"
+  },
+  {
+   "type": "big",
+   "say": "U sonlarni juftlab qo‘shgan: bir va yuz, ikki va to‘qson to‘qqiz... Har juftlik bir yuz bir.",
+   "text": "1+100, 2+99,\n3+98...",
+   "act": {
+    "type": "merge",
+    "icon": "🔢",
+    "icon2": "💡"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Savol: bunday juftlik nechta va yig‘indi nechaga teng?",
+   "text": "Nechta juftlik?\nNatija?"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🔢"
+   ],
+   "text": "Javobingizni\nyozing",
+   "say": "Javobingizni yozing Izohda yozing."
+  }
+ ],
+ "caption": "Rivoyatga ko‘ra, o‘qituvchi bolalarni band qilish uchun birdan yuzgacha sonlarni qo‘shishni topshirgan.\n\nGauss usuli: 1+100, 2+99, ... Har juftlik 101. Yig‘indi nechaga teng?\n\n👇 Javobingizni yozing Izohda yozing.\n\n.\n.\n.\n.\n.\nJavob: 5050. 50 ta juftlik × 101 = 5050.\n\n#jumboq #mantiq #tafakkur #miya",
+ "id": "102-j-gauss"
+}

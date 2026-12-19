@@ -1,0 +1,63 @@
+{
+ "series": "Koinot sirlari",
+ "title": [
+  "PLUTON NEGA",
+  "SAYYORA EMAS?"
+ ],
+ "theme": "space",
+ "cover": {
+  "text": [
+   "2006-YIL",
+   "SAYYORALAR",
+   "8 TA QOLDI"
+  ],
+  "icons": [
+   "🪐",
+   "❌"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Bolaligimizda o‘qigan to‘qqizta sayyoradan biri bir kuni ro‘yxatdan chiqarildi.",
+   "icons": [
+    "🪐",
+    "❌"
+   ]
+  },
+  {
+   "type": "number",
+   "say": "Ikki ming oltinchi yilda astronomlar sayyora nima ekaniga yangi ta’rif berishdi.",
+   "value": 2006,
+   "unit": "yil",
+   "label": "Xalqaro astronomlar ittifoqi qarori",
+   "icon": "📜"
+  },
+  {
+   "type": "steps",
+   "say": "Sayyora uchta shartga javob berishi kerak. Pluton uchinchisini bajarmadi: uning yo‘lida boshqa jismlar ko‘p.",
+   "items": [
+    "Quyosh atrofida aylanishi",
+    "Dumaloq shaklda bo‘lishi",
+    "O‘z orbitasini tozalagan bo‘lishi"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Shundan beri Pluton “mitti sayyora” deb ataladi. Lekin u hali ham o‘sha sirli olam.",
+   "text": "Endi u —\nmitti sayyora"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🪐"
+   ],
+   "text": "Pluton sayyora bo‘lishi\nkerakmi?",
+   "say": "Pluton sayyora bo‘lishi kerakmi? Izohda yozing."
+  }
+ ],
+ "caption": "Bolaligimizda o‘qigan to‘qqizta sayyoradan biri bir kuni ro‘yxatdan chiqarildi.\n\n2006-yilda Pluton «mitti sayyora» deb qayta tasniflangan — u o‘z orbitasini tozalamagan.\n\n👇 Pluton sayyora bo‘lishi kerakmi? Izohda yozing.\n\n#koinot #astronomiya #ilm #bilasizmi #pluton",
+ "id": "121-pluton"
+}

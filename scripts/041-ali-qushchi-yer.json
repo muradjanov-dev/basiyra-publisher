@@ -1,0 +1,69 @@
+{
+ "series": "Bizning olimlar",
+ "title": [
+  "ALI QUSHCHI",
+  "NIMANI ISBOTLAMOQCHI EDI?"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "YER",
+   "AYLANISHI",
+   "MUMKIN!"
+  ],
+  "icons": [
+   "🌍",
+   "🔭"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Yevropada Kopernik tug‘ilishidan oldin bir samarqandlik olim muhim savolni o‘rtaga tashlagan.",
+   "icons": [
+    "🌍",
+    "🔭"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bu — Ali Qushchi, Ulug‘bekning shogirdi. U o‘z asarlarida Yerning harakatlanishi mumkinligini ochiq muhokama qilgan.",
+   "icons": [
+    "👳",
+    "📜"
+   ],
+   "label": "Ali Qushchi"
+  },
+  {
+   "type": "big",
+   "say": "U shunday yozgan: kuzatishlar Yerning harakatsiz ekanini isbotlamaydi, uning aylanishi ham mumkin.",
+   "text": "Tabiat qonunlari\nbunga qarshi\nemas",
+   "act": {
+    "type": "orbit",
+    "center": "☀️",
+    "icon": "🌍"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Keyinchalik Ali Qushchi Istanbulga borib, u yerda matematika va astronomiyadan dars bergan.",
+   "text": "Istanbulda\nilm maktabi",
+   "icons": [
+    "🕌",
+    "📚"
+   ]
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🌍"
+   ],
+   "text": "Ali Qushchi haqida\noldin eshitganmisiz?",
+   "say": "Ali Qushchi haqida oldin eshitganmisiz? Izohda yozing."
+  }
+ ],
+ "caption": "Yevropada Kopernik tug‘ilishidan oldin bir samarqandlik olim muhim savolni o‘rtaga tashlagan.\n\nAli Qushchi (1403–1474) Yerning harakatlanishi mumkinligini ilmiy asosda muhokama qilgan.\n\n👇 Ali Qushchi haqida oldin eshitganmisiz? Izohda yozing.\n\n#bizningolimlar #tarix #ilm #oʻzbekiston #aliqushchi #astronomiya",
+ "id": "041-ali-qushchi-yer"
+}

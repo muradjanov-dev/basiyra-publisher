@@ -1,0 +1,68 @@
+{
+ "series": "Inson tanasi",
+ "title": [
+  "TANANGDAGI ENG",
+  "KICHIK SUYAK"
+ ],
+ "theme": "lab",
+ "cover": {
+  "text": [
+   "GURUCH",
+   "DONASIDEK",
+   "SUYAK"
+  ],
+  "icons": [
+   "🦴",
+   "👂"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Tanangizdagi eng kichik suyak guruch donasidan biroz kattaroq va u qulog‘ingizda joylashgan.",
+   "icons": [
+    "🦴",
+    "👂"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bu — uzangi suyagi. U o‘rta quloqda joylashgan.",
+   "icons": [
+    "👂"
+   ],
+   "label": "Uzangi suyagi"
+  },
+  {
+   "type": "number",
+   "say": "Uning uzunligi bor-yo‘g‘i uch millimetr atrofida.",
+   "value": 3,
+   "unit": "mm",
+   "label": "Uzangi suyagining taxminiy uzunligi",
+   "icon": "🦴",
+   "prefix": "~"
+  },
+  {
+   "type": "big",
+   "say": "U boshqa ikkita mayda suyak bilan birga tovush tebranishini ichki quloqqa uzatadi.",
+   "text": "Tovushni\nkuchaytiradi",
+   "act": {
+    "type": "beam",
+    "icon": "🔊",
+    "target": "👂"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🦴"
+   ],
+   "text": "Taxmin qiling: eng katta\nsuyak qaysi?",
+   "say": "Taxmin qiling: eng katta suyak qaysi? Izohda yozing."
+  }
+ ],
+ "caption": "Tanangizdagi eng kichik suyak guruch donasidan biroz kattaroq va u qulog‘ingizda joylashgan.\n\nEng kichik suyak — o‘rta quloqdagi uzangi (~3 mm). U tovush tebranishini ichki quloqqa uzatadi.\n\n👇 Taxmin qiling: eng katta suyak qaysi? Izohda yozing.\n\n#insontanasi #ilm #bilasizmi",
+ "id": "068-eng-kichik-suyak"
+}

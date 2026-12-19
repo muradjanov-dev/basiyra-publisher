@@ -1,0 +1,60 @@
+{
+ "series": "Hikmat durdonalari",
+ "title": [
+  "NAQSHBANDNING",
+  "SODDALIGI"
+ ],
+ "theme": "desk",
+ "cover": {
+  "text": [
+   "O‘Z MEHNATI",
+   "BILAN",
+   "YASHAGAN"
+  ],
+  "icons": [
+   "🧵",
+   "🤲"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Buyuk ustoz bo‘lishiga qaramay, Bahouddin Naqshband sodda hayot kechirgan.",
+   "icons": [
+    "🧵",
+    "🤲"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Rivoyatlarga ko‘ra, u o‘z qo‘l mehnati bilan kun ko‘rgan va hadyalarni qabul qilmagan.",
+   "text": "O‘z mehnati\nbilan"
+  },
+  {
+   "type": "big",
+   "say": "U hashamatdan qochib, oddiy kiyinishni afzal ko‘rgan.",
+   "text": "Kiyimi —\noddiy",
+   "act": {
+    "type": "think",
+    "icon": "🧵"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Uning hayoti shuni o‘rgatadi: haqiqiy ulug‘lik kamtarlikda.",
+   "text": "Ulug‘lik —\nkamtarlikda"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🧵"
+   ],
+   "text": "Kamtarlik haqida qaysi\nhikmatni bilasiz?",
+   "say": "Kamtarlik haqida qaysi hikmatni bilasiz? Izohda yozing."
+  }
+ ],
+ "caption": "Buyuk ustoz bo‘lishiga qaramay, Bahouddin Naqshband sodda hayot kechirgan.\n\nRivoyatlarga ko‘ra, Bahouddin Naqshband sodda hayot kechirgan va o‘z mehnati bilan yashagan.\n\n👇 Kamtarlik haqida qaysi hikmatni bilasiz? Izohda yozing.\n\n#hikmat #tasavvuf #adabiyot #maʼnaviyat #naqshband",
+ "id": "158-h-naqshband-sodda"
+}

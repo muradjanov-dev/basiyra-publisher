@@ -1,0 +1,66 @@
+{
+ "series": "Hayvonlar dunyosi",
+ "title": [
+  "YALTIROQ QURTLAR",
+  "QANDAY YONADI?"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "ISSIQ BO‘LMAGAN",
+   "YORUG‘LIK",
+   "SIRI"
+  ],
+  "icons": [
+   "✨",
+   "🪲"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Yoz kechalarida uchib yuruvchi kichik chiroqlar — yaltiroq qurtlar. Ular qanday nur sochadi?",
+   "icons": [
+    "✨",
+    "🪲"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Ularning qornida maxsus moddalar kislorod bilan reaksiyaga kirib, nur chiqaradi.",
+   "text": "Kimyoviy\nreaksiya",
+   "act": {
+    "type": "grow",
+    "icon": "✨"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Bu nur deyarli issiq emas. Shuning uchun uni “sovuq yorug‘lik” deyishadi.",
+   "text": "Deyarli\nissiqlik\nchiqarmaydi"
+  },
+  {
+   "type": "big",
+   "say": "Ular yorug‘lik signallari orqali bir-biri bilan “gaplashadi”: har bir turning o‘z yonish ritmi bor.",
+   "text": "Nur —\nxabar",
+   "act": {
+    "type": "count",
+    "icon": "✨",
+    "n": 12,
+    "text": "signal"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "✨"
+   ],
+   "text": "Yaltiroq qurtni\nko‘rganmisiz?",
+   "say": "Yaltiroq qurtni ko‘rganmisiz? Izohda yozing."
+  }
+ ],
+ "caption": "Yoz kechalarida uchib yuruvchi kichik chiroqlar — yaltiroq qurtlar. Ular qanday nur sochadi?\n\nYaltiroq qurtlar kimyoviy reaksiya bilan deyarli issiqliksiz «sovuq yorug‘lik» chiqaradi.\n\n👇 Yaltiroq qurtni ko‘rganmisiz? Izohda yozing.\n\n#hayvonlar #tabiat #bilasizmi #tabiat",
+ "id": "133-yaltiroq-qurt"
+}

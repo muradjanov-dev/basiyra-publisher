@@ -1,0 +1,60 @@
+{
+ "series": "Hikmat durdonalari",
+ "title": [
+  "IBN SINONING",
+  "SHE’RIY HIKMATI"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "HAMMASINI",
+   "BILDIM DEGANDA —",
+   "HECH NARSA BILMADIM"
+  ],
+  "icons": [
+   "📜",
+   "🌌"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Buyuk tabib va faylasuf Ibn Sinoga nisbat beriladigan bir ruboiyda kamtarlik haqida chuqur fikr bor.",
+   "icons": [
+    "📜",
+    "🌌"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Mazmuni: Yerdan to Zuhal yulduzigacha ko‘p sirlarni yechdim, ko‘p tugunlarni ochdim.",
+   "text": "Ko‘p sirlarni\nyechdim...",
+   "act": {
+    "type": "climb",
+    "icon": "🔭"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Lekin bitta tugunni yecha olmadim — u ham bo‘lsa ajal sirri.",
+   "text": "...lekin o‘lim\nsiri — yechilmadi"
+  },
+  {
+   "type": "big",
+   "say": "Saboq: inson qancha ko‘p bilsa, bilmaganlari shuncha ko‘p ekanini anglaydi.",
+   "text": "Ko‘p bilgan —\nkamtar bo‘ladi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📜"
+   ],
+   "text": "Siz nimani hali\nbilmaysiz?",
+   "say": "Siz nimani hali bilmaysiz? Izohda yozing."
+  }
+ ],
+ "caption": "Buyuk tabib va faylasuf Ibn Sinoga nisbat beriladigan bir ruboiyda kamtarlik haqida chuqur fikr bor.\n\nIbn Sinoga nisbat beriladigan ruboiy: ko‘p sirlarni yechdim, lekin ajal sirrini yecha olmadim.\n\n👇 Siz nimani hali bilmaysiz? Izohda yozing.\n\n#hikmat #tasavvuf #adabiyot #maʼnaviyat #ibnsino #ruboiy",
+ "id": "168-h-ibn-sino-ruboiy"
+}

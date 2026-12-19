@@ -1,0 +1,68 @@
+{
+ "series": "Tafakkur",
+ "title": [
+  "KAYZEN —",
+  "KICHIK QADAM KUCHI"
+ ],
+ "theme": "dusk",
+ "cover": {
+  "text": [
+   "HAR KUNI",
+   "1 DAQIQA",
+   "YETARLI"
+  ],
+  "icons": [
+   "👣",
+   "🏔️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Katta o‘zgarish ko‘pincha bitta kichik, kulgili darajada oson qadamdan boshlanadi.",
+   "icons": [
+    "👣",
+    "🏔️"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Yaponcha “kayzen” so‘zi “yaxshi tomonga o‘zgarish” degani. U doimiy kichik yaxshilanish g‘oyasini bildiradi.",
+   "icons": [
+    "🇯🇵",
+    "🔧"
+   ],
+   "label": "«Kayzen» —\nyaxshi tomonga\no‘zgarish"
+  },
+  {
+   "type": "steps",
+   "say": "Masalan: kuniga bitta yangi so‘z, bir bet kitob yoki bir daqiqa sukutda o‘ylash.",
+   "items": [
+    "Kuniga 1 ta yangi so‘z",
+    "1 bet kitob",
+    "1 daqiqa o‘ylash"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Qadam shunchalik kichikki, miya unga qarshilik qilmaydi. Davom etish esa odatga aylanadi.",
+   "text": "Kichik qadam —\nqo‘rquvni\nyengadi",
+   "act": {
+    "type": "climb",
+    "icon": "🚶"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "👣"
+   ],
+   "text": "Ertaga qanday kichik\nqadam tashlaysiz?",
+   "say": "Ertaga qanday kichik qadam tashlaysiz? Izohda yozing."
+  }
+ ],
+ "caption": "Katta o‘zgarish ko‘pincha bitta kichik, kulgili darajada oson qadamdan boshlanadi.\n\nKayzen — doimiy kichik yaxshilanish. Qadam qanchalik kichik bo‘lsa, davom ettirish shunchalik oson.\n\n👇 Ertaga qanday kichik qadam tashlaysiz? Izohda yozing.\n\n#tafakkur #hikmat #rivojlanish #kaizen #odat",
+ "id": "098-kaizen"
+}

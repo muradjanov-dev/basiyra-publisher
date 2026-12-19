@@ -1,0 +1,62 @@
+{
+ "series": "So‘zlar tarixi",
+ "title": [
+  "«CHOY» VA «TEA»",
+  "NEGA FARQ QILADI?"
+ ],
+ "theme": "desk",
+ "cover": {
+  "text": [
+   "QURUQLIKDAN — CHOY",
+   "DENGIZDAN —",
+   "TEA"
+  ],
+  "icons": [
+   "🍵",
+   "🗺️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Dunyoda choy asosan ikki xil nom bilan ataladi: “choy” va “ti”. Bu tasodif emas.",
+   "icons": [
+    "🍵",
+    "🗺️"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Xitoyning turli shevalarida u “cha” va “te” deb aytiladi.",
+   "text": "Xitoyda ikki\nxil talaffuz"
+  },
+  {
+   "type": "big",
+   "say": "Ipak yo‘li orqali quruqlikdan kelgan xalqlarda u “choy” bo‘ldi: o‘zbek, rus, fors, turk.",
+   "text": "Quruqlik yo‘li —\n«choy»",
+   "act": {
+    "type": "travel",
+    "icon": "🐫",
+    "from": "Xitoy",
+    "to": "Samarqand"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Dengiz orqali savdo qilgan gollandlar esa “te” so‘zini olib ketdi — inglizcha “tea” shundan.",
+   "text": "Dengiz yo‘li —\n«tea»"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🍵"
+   ],
+   "text": "Siz qaysi choyni\nyaxshi ko‘rasiz?",
+   "say": "Siz qaysi choyni yaxshi ko‘rasiz? Izohda yozing."
+  }
+ ],
+ "caption": "Dunyoda choy asosan ikki xil nom bilan ataladi: “choy” va “ti”. Bu tasodif emas.\n\nQuruqlik yo‘li orqali kelgan tillarda «choy», dengiz orqali kelganlarda «tea» — ikkisi ham xitoycha.\n\n👇 Siz qaysi choyni yaxshi ko‘rasiz? Izohda yozing.\n\n#sozlartarixi #til #bilasizmi #choy",
+ "id": "070-w-choy"
+}

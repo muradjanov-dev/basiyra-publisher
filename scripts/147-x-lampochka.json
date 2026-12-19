@@ -1,0 +1,62 @@
+{
+ "series": "Ixtirolar tarixi",
+ "title": [
+  "EDISON LAMPOCHKANI",
+  "IXTIRO QILGANMI?"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "U BIRINCHI EMAS —",
+   "LEKIN",
+   "ENG AMALIYSI"
+  ],
+  "icons": [
+   "💡",
+   "🤔"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Ko‘pchilik lampochkani Edison ixtiro qilgan deydi. Aslida hammasi biroz murakkabroq.",
+   "icons": [
+    "💡",
+    "🤔"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Undan oldin ham ko‘plab olimlar elektr chiroq yasashga urinishgan, lekin ular tez kuyib ketardi.",
+   "text": "Undan oldin\nham ko‘plar\nurinishgan"
+  },
+  {
+   "type": "big",
+   "say": "Edison va jamoasi uzoq yonadigan tolani topish uchun juda ko‘p materialni sinab ko‘rdi.",
+   "text": "Minglab\ntajriba",
+   "act": {
+    "type": "count",
+    "icon": "🧪",
+    "n": 24,
+    "text": "sinovlar"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Ularning yutug‘i — uzoq yonadigan va keng foydalanish mumkin bo‘lgan lampochka.",
+   "text": "Uzoq yonadigan\nva arzon"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "💡"
+   ],
+   "text": "Muvaffaqiyat uchun necha\nmarta urinish kerak?",
+   "say": "Muvaffaqiyat uchun necha marta urinish kerak? Izohda yozing."
+  }
+ ],
+ "caption": "Ko‘pchilik lampochkani Edison ixtiro qilgan deydi. Aslida hammasi biroz murakkabroq.\n\nElektr chiroqni ko‘pchilik yaratishga uringan; Edison jamoasi uzoq yonadigan amaliy lampochkani yaratgan.\n\n👇 Muvaffaqiyat uchun necha marta urinish kerak? Izohda yozing.\n\n#ixtirolar #tarix #ilm #edison",
+ "id": "147-x-lampochka"
+}

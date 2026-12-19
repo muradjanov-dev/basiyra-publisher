@@ -1,0 +1,64 @@
+{
+ "series": "Hikmat durdonalari",
+ "title": [
+  "TIL HAQIDA",
+  "950 YILLIK NASIHAT"
+ ],
+ "theme": "desk",
+ "cover": {
+  "text": [
+   "TILINGNI",
+   "TIY — BOSHING",
+   "OMON BO‘LADI"
+  ],
+  "icons": [
+   "👅",
+   "📜"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Qariyb ming yil oldin yozilgan kitobda til haqida bugun ham dolzarb nasihat bor.",
+   "icons": [
+    "👅",
+    "📜"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bu — Yusuf Xos Hojibning “Qutadg‘u bilig” asari.",
+   "icons": [
+    "👳",
+    "📖"
+   ],
+   "label": "Yusuf Xos Hojib,\n«Qutadg‘u bilig»"
+  },
+  {
+   "type": "big",
+   "say": "U yozadi: so‘z odamni ulug‘laydi ham, uni pastga ham uradi. Shuning uchun so‘zni o‘ylab gapir.",
+   "text": "So‘z — insonni\nulug‘laydi ham,\nxor ham qiladi"
+  },
+  {
+   "type": "big",
+   "say": "Ya’ni: kam gapir, ko‘p o‘yla. Aytilgan so‘zni qaytarib bo‘lmaydi.",
+   "text": "Kam gapir,\nko‘p o‘yla",
+   "act": {
+    "type": "think",
+    "icon": "🤔"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "👅"
+   ],
+   "text": "Siz qachon so‘zingizdan\npushaymon bo‘lgansiz?",
+   "say": "Siz qachon so‘zingizdan pushaymon bo‘lgansiz? Izohda yozing."
+  }
+ ],
+ "caption": "Qariyb ming yil oldin yozilgan kitobda til haqida bugun ham dolzarb nasihat bor.\n\n«Qutadg‘u bilig»da so‘zning qudrati haqida: so‘z odamni ulug‘laydi ham, xor ham qiladi.\n\n👇 Siz qachon so‘zingizdan pushaymon bo‘lgansiz? Izohda yozing.\n\n#hikmat #tasavvuf #adabiyot #maʼnaviyat #qutadgubilig",
+ "id": "062-h-qutadgu-til"
+}

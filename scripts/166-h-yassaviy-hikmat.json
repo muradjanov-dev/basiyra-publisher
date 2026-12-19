@@ -1,0 +1,62 @@
+{
+ "series": "Hikmat durdonalari",
+ "title": [
+  "YASSAVIY",
+  "HIKMATLARI KIMGA EDI?"
+ ],
+ "theme": "desert",
+ "cover": {
+  "text": [
+   "XALQ TILIDA",
+   "XALQ",
+   "UCHUN"
+  ],
+  "icons": [
+   "📜",
+   "🗣️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Yassaviy hikmatlarini saroy uchun emas, oddiy xalq uchun aytgan.",
+   "icons": [
+    "📜",
+    "🗣️"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "U o‘z davrining murakkab tillari o‘rniga, xalq tushunadigan turkiy tilda gapirgan.",
+   "text": "Tushunarli\ntil"
+  },
+  {
+   "type": "big",
+   "say": "Hikmatlari qo‘shiqdek yodlanib, avloddan avlodga og‘zaki o‘tgan.",
+   "text": "Qo‘shiqdek\nyodlanadi",
+   "act": {
+    "type": "travel",
+    "icon": "📜",
+    "from": "Turkiston",
+    "to": "Anadolu"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Saboq: eng chuqur fikrni ham sodda so‘zlar bilan aytish mumkin.",
+   "text": "Eng kuchli so‘z —\neng sodda\nso‘z"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📜"
+   ],
+   "text": "Siz murakkab fikrni sodda\naytib bera olasizmi?",
+   "say": "Siz murakkab fikrni sodda aytib bera olasizmi? Izohda yozing."
+  }
+ ],
+ "caption": "Yassaviy hikmatlarini saroy uchun emas, oddiy xalq uchun aytgan.\n\nYassaviy hikmatlarini xalq tushunadigan turkiy tilda aytgan; ular og‘zaki avloddan avlodga o‘tgan.\n\n👇 Siz murakkab fikrni sodda aytib bera olasizmi? Izohda yozing.\n\n#hikmat #tasavvuf #adabiyot #maʼnaviyat #yassaviy",
+ "id": "166-h-yassaviy-hikmat"
+}

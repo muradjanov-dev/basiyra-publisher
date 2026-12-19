@@ -1,0 +1,66 @@
+{
+ "series": "So‘zlar tarixi",
+ "title": [
+  "LOLA VA SALLA",
+  "QANDAY BOG‘LIQ?"
+ ],
+ "theme": "forest",
+ "cover": {
+  "text": [
+   "TULIP SO‘ZI",
+   "SALLADAN",
+   "KELGAN"
+  ],
+  "icons": [
+   "🌷",
+   "👳"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Lolaning inglizcha nomi “tulip” salla so‘zidan kelib chiqqan.",
+   "icons": [
+    "🌷",
+    "👳"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Yevropaliklar lola gulining shaklini sallaga o‘xshatishgan.",
+   "text": "Lola gulining\nshakli —\nsallaga o‘xshaydi",
+   "icons": [
+    "🌷",
+    "👳"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Turkcha “tülbent”, ya’ni salla matosi so‘zidan “tulipan”, keyin “tulip” paydo bo‘ldi.",
+   "text": "«Tülbent» →\ntulipan → tulip",
+   "act": {
+    "type": "travel",
+    "icon": "🌷",
+    "from": "Istanbul",
+    "to": "Gollandiya"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Qizig‘i, yovvoyi lolalarning vatani O‘rta Osiyo tog‘lari hisoblanadi.",
+   "text": "Lola vatani —\nO‘rta Osiyo"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🌷"
+   ],
+   "text": "Bahorda lola terganmisiz?",
+   "say": "Bahorda lola terganmisiz? Izohda yozing."
+  }
+ ],
+ "caption": "Lolaning inglizcha nomi “tulip” salla so‘zidan kelib chiqqan.\n\nInglizcha «tulip» turkcha «tülbent» (salla) so‘zidan; yovvoyi lolalar vatani — O‘rta Osiyo tog‘lari.\n\n👇 Bahorda lola terganmisiz? Izohda yozing.\n\n#sozlartarixi #til #bilasizmi #lola",
+ "id": "092-w-lola"
+}

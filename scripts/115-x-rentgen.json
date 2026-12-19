@@ -1,0 +1,65 @@
+{
+ "series": "Ixtirolar tarixi",
+ "title": [
+  "RENTGEN NURLARI",
+  "QANDAY TOPILGAN?"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "NOMA’LUM",
+   "NUR —",
+   "«X»"
+  ],
+  "icons": [
+   "☢️",
+   "🖐️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Bir olim qorong‘i laboratoriyada kutilmagan nurni payqadi va unga “X” deb nom berdi.",
+   "icons": [
+    "☢️",
+    "🖐️"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bir ming sakkiz yuz to‘qson beshinchi yilda Vilgelm Rentgen nurlanish bilan tajriba o‘tkazayotgan edi.",
+   "icons": [
+    "👨‍🔬",
+    "⚡"
+   ],
+   "label": "Vilgelm Rentgen,\n1895"
+  },
+  {
+   "type": "big",
+   "say": "U ko‘rinmas nur qalin qog‘ozdan o‘tib, ekranni yoritayotganini ko‘rdi.",
+   "text": "Qog‘ozdan\no‘tib ketadigan\nnur",
+   "act": {
+    "type": "beam",
+    "icon": "⚡",
+    "target": "🖐️"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Uning ilk mashhur rentgen suratlaridan birida xotinining qo‘l suyaklari va uzugi ko‘rinadi.",
+   "text": "Birinchi\nsurat — xotinining\nqo‘li"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "☢️"
+   ],
+   "text": "Bu tarixni\nbilarmidingiz?",
+   "say": "Bu tarixni bilarmidingiz? Izohda yozing."
+  }
+ ],
+ "caption": "Bir olim qorong‘i laboratoriyada kutilmagan nurni payqadi va unga “X” deb nom berdi.\n\n1895-yilda Rentgen noma’lum «X» nurlarini kashf etgan; ilk mashhur suratlardan biri — xotinining qo‘li.\n\n👇 Bu tarixni bilarmidingiz? Izohda yozing.\n\n#ixtirolar #tarix #ilm #rentgen",
+ "id": "115-x-rentgen"
+}

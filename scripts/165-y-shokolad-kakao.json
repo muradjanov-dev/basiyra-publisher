@@ -1,0 +1,70 @@
+{
+ "series": "Bilasizmi?",
+ "title": [
+  "SHOKOLAD",
+  "QAYERDAN KELADI?"
+ ],
+ "theme": "forest",
+ "cover": {
+  "text": [
+   "KAKAO",
+   "DARAXT",
+   "MEVASIDAN"
+  ],
+  "icons": [
+   "🍫",
+   "🌳"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Shokolad daraxtda o‘sadigan mevadan tayyorlanadi.",
+   "icons": [
+    "🍫",
+    "🌳"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Kakao daraxtining katta mevalari ichida kakao loviyalari bo‘ladi.",
+   "icons": [
+    "🌳",
+    "🫘"
+   ],
+   "label": "Kakao daraxti"
+  },
+  {
+   "type": "steps",
+   "say": "Loviyalar achitiladi, quritiladi, qovuriladi va maydalanadi.",
+   "items": [
+    "Loviyalar achitiladi",
+    "Quritiladi",
+    "Qovuriladi va maydalanadi"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Qadimgi Amerika xalqlarida kakao loviyasi hatto pul o‘rnida ham ishlatilgan.",
+   "text": "Qadimda —\npul o‘rnida",
+   "act": {
+    "type": "count",
+    "icon": "🫘",
+    "n": 12,
+    "text": "pul"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🍫"
+   ],
+   "text": "Sizga qaysi shokolad\nyoqadi?",
+   "say": "Sizga qaysi shokolad yoqadi? Izohda yozing."
+  }
+ ],
+ "caption": "Shokolad daraxtda o‘sadigan mevadan tayyorlanadi.\n\nShokolad kakao daraxti mevasidagi loviyalardan tayyorlanadi; qadimda kakao loviyasi pul o‘rnida ishlatilgan.\n\n👇 Sizga qaysi shokolad yoqadi? Izohda yozing.\n\n#bilasizmi #qiziqarli #faktlar #shokolad",
+ "id": "165-y-shokolad-kakao"
+}

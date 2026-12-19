@@ -1,0 +1,65 @@
+{
+ "series": "Jumboq",
+ "title": [
+  "QO‘YLARNI",
+  "SANAB KO‘RING"
+ ],
+ "theme": "forest",
+ "cover": {
+  "text": [
+   "17 TA QO‘Y",
+   "9 TASIDAN",
+   "BOSHQASI QOCHDI"
+  ],
+  "icons": [
+   "🐑",
+   "🧩"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Diqqat bilan tinglang: bu jumboqda tuzoq bor.",
+   "icons": [
+    "🐑",
+    "🧩"
+   ]
+  },
+  {
+   "type": "number",
+   "say": "Cho‘ponning o‘n yettita qo‘yi bor edi.",
+   "value": 17,
+   "unit": "ta qo‘y",
+   "label": "Cho‘ponning qo‘ylari",
+   "icon": "🐑"
+  },
+  {
+   "type": "big",
+   "say": "To‘qqiztasidan boshqa hammasi qochib ketdi.",
+   "text": "9 tasidan\nboshqasi\nqochib ketdi",
+   "act": {
+    "type": "travel",
+    "icon": "🐑",
+    "from": "",
+    "to": ""
+   }
+  },
+  {
+   "type": "big",
+   "say": "Savol: cho‘ponda nechta qo‘y qoldi?",
+   "text": "Nechta qo‘y\nqoldi?"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🐑"
+   ],
+   "text": "Javobingizni\nyozing",
+   "say": "Javobingizni yozing Izohda yozing."
+  }
+ ],
+ "caption": "Diqqat bilan tinglang: bu jumboqda tuzoq bor.\n\n17 ta qo‘ydan 9 tasidan boshqasi qochib ketdi. Nechta qoldi?\n\n👇 Javobingizni yozing Izohda yozing.\n\n.\n.\n.\n.\n.\nJavob: 9 ta. «9 tasidan boshqasi qochdi» — demak 9 tasi qoldi. Ko‘pchilik 8 deydi.\n\n#jumboq #mantiq #tafakkur #miya",
+ "id": "047-j-qoylar"
+}

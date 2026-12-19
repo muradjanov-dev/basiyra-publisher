@@ -1,0 +1,73 @@
+{
+ "series": "Tafakkur",
+ "title": [
+  "QOG‘OZNI 42 MARTA",
+  "BUKLASANG..."
+ ],
+ "theme": "space",
+ "cover": {
+  "text": [
+   "BIR VARAQ",
+   "OYGACHA",
+   "YETADI?!"
+  ],
+  "icons": [
+   "📄",
+   "🌙"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Bir varaq qog‘ozni qirq ikki marta ikkiga buklasang, uning qalinligi Oygacha yetadi.",
+   "icons": [
+    "📄",
+    "🌙"
+   ]
+  },
+  {
+   "type": "number",
+   "say": "Oddiy qog‘oz qalinligi taxminan millimetrning o‘ndan biri.",
+   "value": 0.1,
+   "unit": "mm",
+   "label": "Oddiy qog‘oz qalinligi",
+   "icon": "📄",
+   "decimals": 1
+  },
+  {
+   "type": "big",
+   "say": "Har safar buklaganda qalinlik ikki barobar oshadi. O‘n marta buklasang — qariyb o‘n santimetr.",
+   "text": "Har buklash —\nikki barobar",
+   "act": {
+    "type": "grow",
+    "icon": "📄"
+   }
+  },
+  {
+   "type": "number",
+   "say": "Qirq ikki marta buklasang, qalinlik qariyb to‘rt yuz qirq ming kilometrga yetadi. Oy esa taxminan uch yuz sakson to‘rt ming kilometr uzoqda.",
+   "value": 440000,
+   "unit": "km",
+   "label": "42 marta buklangandagi qalinlik",
+   "icon": "🌙",
+   "prefix": "~"
+  },
+  {
+   "type": "big",
+   "say": "Ikki barobar o‘sishning kuchini odam miyasi sezmaydi. Odatlar, bilim va jamg‘arma ham shunday o‘sadi.",
+   "text": "Ikki barobar\no‘sish — eng\nkuchli kuch"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📄"
+   ],
+   "text": "Sizning hayotingizda nima\nikki barobar o‘syapti?",
+   "say": "Sizning hayotingizda nima ikki barobar o‘syapti? Izohda yozing."
+  }
+ ],
+ "caption": "Bir varaq qog‘ozni qirq ikki marta ikkiga buklasang, uning qalinligi Oygacha yetadi.\n\nHar buklash qalinlikni 2 barobar oshiradi: 42 marta buklangan qog‘oz ~440 000 km — Oydan ham uzoq (amalda bunchalik buklab bo‘lmaydi).\n\n👇 Sizning hayotingizda nima ikki barobar o‘syapti? Izohda yozing.\n\n#tafakkur #hikmat #rivojlanish",
+ "id": "032-qogoz-oyga"
+}

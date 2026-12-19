@@ -1,0 +1,57 @@
+{
+ "series": "Jumboq",
+ "title": [
+  "NECHTA OYDA",
+  "28 KUN BOR?"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "12 OYDAN",
+   "NECHTASIDA",
+   "28 KUN?"
+  ],
+  "icons": [
+   "📅",
+   "🧩"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Oddiy savol, lekin ko‘pchilik “bitta” deb javob beradi.",
+   "icons": [
+    "📅",
+    "🧩"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Bir yilda o‘n ikki oy bor.",
+   "text": "Bir yilda\n12 oy",
+   "act": {
+    "type": "count",
+    "icon": "📅",
+    "n": 12,
+    "text": "12"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Savol: ulardan nechtasida yigirma sakkiz kun bor?",
+   "text": "Nechta oyda\n28 kun bor?"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📅"
+   ],
+   "text": "Javobingizni\nyozing",
+   "say": "Javobingizni yozing Izohda yozing."
+  }
+ ],
+ "caption": "Oddiy savol, lekin ko‘pchilik “bitta” deb javob beradi.\n\nBir yilda 12 oy bor. Nechta oyda 28 kun bor?\n\n👇 Javobingizni yozing Izohda yozing.\n\n.\n.\n.\n.\n.\nJavob: Hammasida — 12 ta! Har bir oyda kamida 28 kun bor.\n\n#jumboq #mantiq #tafakkur #miya",
+ "id": "080-j-28-kun"
+}

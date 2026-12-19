@@ -1,0 +1,64 @@
+{
+ "series": "Bolaga tushuntirgandek",
+ "title": [
+  "QOR PARCHASI",
+  "NEGA 6 BURCHAKLI?"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "IKKITA BIR XIL",
+   "QOR PARCHASI",
+   "YO‘Q"
+  ],
+  "icons": [
+   "❄️",
+   "🔍"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Qor parchasini kattalashtirib qarasang, u doim olti burchakli bo‘ladi. Nega?",
+   "icons": [
+    "❄️",
+    "🔍"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Suv muzlaganda zarralari olti burchakli tartibda birlashadi.",
+   "text": "Suv zarrasi\nolti burchak\nhosil qiladi",
+   "act": {
+    "type": "build",
+    "icon": "❄️"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Har bir qor parchasi bulutdan yergacha turli harorat va namlikdan o‘tadi.",
+   "text": "Har bir parcha\no‘z yo‘lini\nbosadi",
+   "act": {
+    "type": "fall",
+    "icon": "❄️"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Shuning uchun ikkita mutlaqo bir xil qor parchasini topish deyarli imkonsiz.",
+   "text": "Shuning uchun\nikkitasi bir xil\nemas"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "❄️"
+   ],
+   "text": "Qorni yaxshi\nko‘rasizmi?",
+   "say": "Qorni yaxshi ko‘rasizmi? Izohda yozing."
+  }
+ ],
+ "caption": "Qor parchasini kattalashtirib qarasang, u doim olti burchakli bo‘ladi. Nega?\n\nSuv zarralari olti burchakli tartibda muzlaydi, har bir qor parchasi esa o‘z yo‘lini bosadi.\n\n👇 Qorni yaxshi ko‘rasizmi? Izohda yozing.\n\n#soddatilda #ilm #fan #bolalar",
+ "id": "130-qor-parchasi"
+}

@@ -1,0 +1,63 @@
+{
+ "series": "Bilasizmi?",
+ "title": [
+  "AVSTRALIYA",
+  "OYDAN KENGROQ"
+ ],
+ "theme": "space",
+ "cover": {
+  "text": [
+   "AVSTRALIYA",
+   "OYDAN",
+   "KENGROQ!"
+  ],
+  "icons": [
+   "🇦🇺",
+   "🌙"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Avstraliyaning kengligi Oyning diametridan kattaroq.",
+   "icons": [
+    "🇦🇺",
+    "🌙"
+   ]
+  },
+  {
+   "type": "number",
+   "say": "Oyning diametri qariyb uch ming to‘rt yuz yetmish to‘rt kilometr.",
+   "value": 3474,
+   "unit": "km",
+   "label": "Oyning diametri",
+   "icon": "🌙"
+  },
+  {
+   "type": "number",
+   "say": "Avstraliya esa g‘arbdan sharqqa qariyb to‘rt ming kilometrga cho‘zilgan.",
+   "value": 4000,
+   "unit": "km",
+   "label": "Avstraliyaning g‘arbdan sharqqa kengligi",
+   "icon": "🇦🇺",
+   "prefix": "~"
+  },
+  {
+   "type": "big",
+   "say": "Albatta, Oy — shar, shuning uchun uning yuzasi Avstraliyadan ancha katta.",
+   "text": "Lekin Oy —\nshar"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🇦🇺"
+   ],
+   "text": "Bu faktni bilarmidingiz?",
+   "say": "Bu faktni bilarmidingiz? Izohda yozing."
+  }
+ ],
+ "caption": "Avstraliyaning kengligi Oyning diametridan kattaroq.\n\nOy diametri ~3474 km, Avstraliya kengligi ~4000 km (lekin Oy yuzasi kattaroq).\n\n👇 Bu faktni bilarmidingiz? Izohda yozing.\n\n#bilasizmi #qiziqarli #faktlar #geografiya",
+ "id": "061-y-avstraliya-oy"
+}

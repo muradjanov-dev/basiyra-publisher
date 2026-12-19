@@ -1,0 +1,67 @@
+{
+ "series": "So‘zlar tarixi",
+ "title": [
+  "OKTABR NEGA",
+  "10-OY?"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "«OKTO» = 8",
+   "LEKIN OKTABR",
+   "10-OY"
+  ],
+  "icons": [
+   "📅",
+   "🤔"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Lotinchada “okto” — sakkiz degani. Unda nega oktabr o‘ninchi oy?",
+   "icons": [
+    "📅",
+    "🤔"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Qadimgi Rim kalendari dastlab martdan boshlangan. U yerda oktabr haqiqatan sakkizinchi oy edi.",
+   "text": "Qadimgi Rim\nyili martdan\nboshlangan"
+  },
+  {
+   "type": "big",
+   "say": "Keyinchalik yil boshiga yanvar va fevral qo‘shilib, oylar ikki pog‘ona surildi.",
+   "text": "Keyin yanvar va\nfevral qo‘shildi",
+   "act": {
+    "type": "count",
+    "icon": "📅",
+    "n": 12,
+    "text": "12 oy"
+   }
+  },
+  {
+   "type": "steps",
+   "say": "Sentabr, oktabr, noyabr va dekabr nomlari hali ham eski tartibni eslatadi.",
+   "items": [
+    "Sentabr — 7 (septem)",
+    "Oktabr — 8 (okto)",
+    "Noyabr — 9 (novem)",
+    "Dekabr — 10 (dekem)"
+   ]
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📅"
+   ],
+   "text": "Bu sirni bilarmidingiz?",
+   "say": "Bu sirni bilarmidingiz? Izohda yozing."
+  }
+ ],
+ "caption": "Lotinchada “okto” — sakkiz degani. Unda nega oktabr o‘ninchi oy?\n\nQadimgi Rim yili martdan boshlangan — shuning uchun «okto» (8) degan oktabr hozir 10-oy.\n\n👇 Bu sirni bilarmidingiz? Izohda yozing.\n\n#sozlartarixi #til #bilasizmi #kalendar",
+ "id": "163-w-oktabr"
+}

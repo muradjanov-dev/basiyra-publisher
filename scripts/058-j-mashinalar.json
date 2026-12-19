@@ -1,0 +1,63 @@
+{
+ "series": "Jumboq",
+ "title": [
+  "5 MASHINA,",
+  "5 DAQIQA, 5 DETAL"
+ ],
+ "theme": "lab",
+ "cover": {
+  "text": [
+   "100 MASHINA",
+   "100 DETAL",
+   "NECHA DAQIQA?"
+  ],
+  "icons": [
+   "🏭",
+   "🧩"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Bu jumboq mashhur aql testida bor va ko‘pchilik unga xato javob beradi.",
+   "icons": [
+    "🏭",
+    "🧩"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Beshta mashina besh daqiqada beshta detal yasaydi.",
+   "text": "5 mashina\n5 daqiqada\n5 detal yasaydi",
+   "icons": [
+    "⚙️"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Yuzta mashina yuzta detalni necha daqiqada yasaydi?",
+   "text": "100 mashina\n100 detalni\nnecha daqiqada?"
+  },
+  {
+   "type": "big",
+   "say": "Birinchi xayolingizga kelgan javobni tekshirib ko‘ring.",
+   "text": "Shoshilmang!",
+   "act": {
+    "type": "think",
+    "icon": "🧠"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🏭"
+   ],
+   "text": "Javobingizni\nyozing",
+   "say": "Javobingizni yozing Izohda yozing."
+  }
+ ],
+ "caption": "Bu jumboq mashhur aql testida bor va ko‘pchilik unga xato javob beradi.\n\n5 mashina 5 daqiqada 5 detal yasaydi. 100 mashina 100 detalni necha daqiqada yasaydi?\n\n👇 Javobingizni yozing Izohda yozing.\n\n.\n.\n.\n.\n.\nJavob: 5 daqiqa. Har bir mashina bitta detalni 5 daqiqada yasaydi. Ko‘pchilik 100 deydi.\n\n#jumboq #mantiq #tafakkur #miya",
+ "id": "058-j-mashinalar"
+}

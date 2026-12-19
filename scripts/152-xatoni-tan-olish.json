@@ -1,0 +1,64 @@
+{
+ "series": "Tafakkur",
+ "title": [
+  "ENG KUCHLI",
+  "3 SO‘Z"
+ ],
+ "theme": "dusk",
+ "cover": {
+  "text": [
+   "«MEN",
+   "XATO",
+   "QILDIM»"
+  ],
+  "icons": [
+   "🗣️",
+   "💪"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Eng kuchli odamlar ham aytishga qiynaladigan uchta so‘z bor: “Men xato qildim”.",
+   "icons": [
+    "🗣️",
+    "💪"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Miyamiz o‘zimizni yaxshi ko‘rsatishga intiladi, shuning uchun xatoni tan olish og‘ir tuyuladi.",
+   "text": "Miya o‘zini\nhimoya\nqiladi",
+   "act": {
+    "type": "think",
+    "icon": "🧠"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Lekin xatoni tan olmagan odam undan saboq ham ola olmaydi.",
+   "text": "Tan olish —\no‘sish\nboshlanishi"
+  },
+  {
+   "type": "big",
+   "say": "Xatosini ochiq tan olgan odamga boshqalar ko‘proq ishonadi.",
+   "text": "Ishonch\nshunday\nquriladi",
+   "act": {
+    "type": "build",
+    "icon": "🤝"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🗣️"
+   ],
+   "text": "Oxirgi marta qachon\n“xato qildim” degansiz?",
+   "say": "Oxirgi marta qachon “xato qildim” degansiz? Izohda yozing."
+  }
+ ],
+ "caption": "Eng kuchli odamlar ham aytishga qiynaladigan uchta so‘z bor: “Men xato qildim”.\n\n«Men xato qildim» — o‘sish shu so‘zlardan boshlanadi.\n\n👇 Oxirgi marta qachon “xato qildim” degansiz? Izohda yozing.\n\n#tafakkur #hikmat #rivojlanish #shaxsiyrivojlanish",
+ "id": "152-xatoni-tan-olish"
+}

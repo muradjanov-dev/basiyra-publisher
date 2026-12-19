@@ -1,0 +1,75 @@
+{
+ "series": "Koinot sirlari",
+ "title": [
+  "VENERADA BIR KUN",
+  "BIR YILDAN UZUN"
+ ],
+ "theme": "space",
+ "cover": {
+  "text": [
+   "KUN",
+   "YILDAN",
+   "UZUNROQ!"
+  ],
+  "icons": [
+   "🪐",
+   "⏳"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Shunday sayyora borki, unda bir kun bir yildan uzunroq davom etadi.",
+   "icons": [
+    "🪐",
+    "⏳"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bu — Venera. U o‘z o‘qi atrofida juda sekin aylanadi.",
+   "icons": [
+    "🟠"
+   ],
+   "label": "Venera"
+  },
+  {
+   "type": "number",
+   "say": "O‘z o‘qi atrofida bir marta aylanishi uchun ikki yuz qirq uch Yer kuni kerak.",
+   "value": 243,
+   "unit": "Yer kuni",
+   "label": "Veneraning o‘z o‘qi atrofida bir marta aylanishi",
+   "icon": "🔄"
+  },
+  {
+   "type": "number",
+   "say": "Quyosh atrofini esa ikki yuz yigirma besh kunda aylanib chiqadi.",
+   "value": 225,
+   "unit": "Yer kuni",
+   "label": "Venera yili — Quyosh atrofida bir aylanish",
+   "icon": "☀️"
+  },
+  {
+   "type": "big",
+   "say": "Yana bir g‘aroyib tomoni: Venera teskari aylanadi, shuning uchun u yerda quyosh g‘arbdan chiqadi.",
+   "text": "Quyosh g‘arbdan\nchiqadi",
+   "act": {
+    "type": "orbit",
+    "center": "☀️",
+    "icon": "🟠"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🪐"
+   ],
+   "text": "Qaysi sayyora sizga\neng qiziq?",
+   "say": "Qaysi sayyora sizga eng qiziq? Izohda yozing."
+  }
+ ],
+ "caption": "Shunday sayyora borki, unda bir kun bir yildan uzunroq davom etadi.\n\nVenera o‘z o‘qi atrofida 243 kunda, Quyosh atrofida 225 kunda aylanadi — kuni yilidan uzun.\n\n👇 Qaysi sayyora sizga eng qiziq? Izohda yozing.\n\n#koinot #astronomiya #ilm #bilasizmi #venera",
+ "id": "033-venera-kun"
+}

@@ -1,0 +1,67 @@
+{
+ "series": "Ixtirolar tarixi",
+ "title": [
+  "KO‘ZOYNAKNI",
+  "KIM O‘YLAB TOPGAN?"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "700 YIL",
+   "AVVAL",
+   "PAYDO BO‘LGAN"
+  ],
+  "icons": [
+   "👓",
+   "📜"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Ko‘zoynak yetti yuz yildan ko‘proq vaqtdan beri insonlarga xizmat qilmoqda.",
+   "icons": [
+    "👓",
+    "📜"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Undan ancha oldin, o‘n birinchi asrda Ibn al-Haysam yorug‘lik va linzalar qanday ishlashini o‘rgangan.",
+   "icons": [
+    "🔍",
+    "📖"
+   ],
+   "label": "Linza g‘oyasi"
+  },
+  {
+   "type": "number",
+   "say": "Ilk ko‘zoynaklar taxminan bir ming ikki yuz to‘qsoninchi yillarda Italiyada paydo bo‘lgan.",
+   "value": 1290,
+   "unit": "yil atrofida",
+   "label": "Ilk ko‘zoynaklar Italiyada paydo bo‘lgan",
+   "icon": "👓"
+  },
+  {
+   "type": "big",
+   "say": "Ko‘zoynak tufayli ko‘zi zaiflashgan olimlar va hunarmandlar yana o‘n yillab ishlay oldi.",
+   "text": "Olimlar umrini\nuzaytirgan\nixtiro",
+   "act": {
+    "type": "grow",
+    "icon": "📚"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "👓"
+   ],
+   "text": "Siz ko‘zoynak\ntaqasizmi?",
+   "say": "Siz ko‘zoynak taqasizmi? Izohda yozing."
+  }
+ ],
+ "caption": "Ko‘zoynak yetti yuz yildan ko‘proq vaqtdan beri insonlarga xizmat qilmoqda.\n\nIlk ko‘zoynaklar XIII asr oxirida Italiyada paydo bo‘lgan; linzalar nazariyasini Ibn al-Haysam o‘rgangan.\n\n👇 Siz ko‘zoynak taqasizmi? Izohda yozing.\n\n#ixtirolar #tarix #ilm #kozoynak",
+ "id": "038-x-kozoynak"
+}

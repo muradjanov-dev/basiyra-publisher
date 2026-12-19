@@ -1,0 +1,65 @@
+{
+ "series": "Inson tanasi",
+ "title": [
+  "QO‘LINGDA NECHTA",
+  "SUYAK BOR?"
+ ],
+ "theme": "desk",
+ "cover": {
+  "text": [
+   "BIR QO‘LDA",
+   "27 TA",
+   "SUYAK"
+  ],
+  "icons": [
+   "✋",
+   "🦴"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Bitta qo‘lingizda yigirma yettita suyak bor.",
+   "icons": [
+    "✋",
+    "🦴"
+   ]
+  },
+  {
+   "type": "number",
+   "say": "Kafti va barmoqlari bilan birga bir qo‘lda yigirma yettita suyak bor.",
+   "value": 27,
+   "unit": "suyak",
+   "label": "Qo‘l panjasi va bilakuzukdagi suyaklar",
+   "icon": "✋"
+  },
+  {
+   "type": "big",
+   "say": "Ikkala qo‘lda jami ellik to‘rtta — bu tanadagi suyaklarning qariyb to‘rtdan biri.",
+   "text": "Ikki qo‘l —\ntana suyaklarining\nchorak qismi",
+   "act": {
+    "type": "count",
+    "icon": "🦴",
+    "n": 27,
+    "text": "27"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Shuncha ko‘p bo‘g‘in tufayli qo‘llarimiz yozish, chizish va nozik ishlarni bajara oladi.",
+   "text": "Shuning uchun\nqo‘l — juda\nepchil"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "✋"
+   ],
+   "text": "Qo‘lingiz bilan eng yaxshi\nnima qilasiz?",
+   "say": "Qo‘lingiz bilan eng yaxshi nima qilasiz? Izohda yozing."
+  }
+ ],
+ "caption": "Bitta qo‘lingizda yigirma yettita suyak bor.\n\nBir qo‘lda 27 ta suyak bor; ikkalasida 54 ta — tana suyaklarining qariyb chorak qismi.\n\n👇 Qo‘lingiz bilan eng yaxshi nima qilasiz? Izohda yozing.\n\n#insontanasi #ilm #bilasizmi",
+ "id": "090-qol-suyaklari"
+}

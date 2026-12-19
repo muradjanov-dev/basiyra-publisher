@@ -1,0 +1,65 @@
+{
+ "series": "So‘zlar tarixi",
+ "title": [
+  "«KIMYO» SO‘ZI",
+  "QAYERDAN?"
+ ],
+ "theme": "lab",
+ "cover": {
+  "text": [
+   "ALKIMYO →",
+   "KIMYO →",
+   "CHEMISTRY"
+  ],
+  "icons": [
+   "⚗️",
+   "📜"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Butun bir fanning nomi arabcha so‘zdan kelib chiqqan.",
+   "icons": [
+    "⚗️",
+    "📜"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Arabcha “al-kimiyo” so‘zi moddalarni o‘zgartirish san’atini bildirgan.",
+   "icons": [
+    "⚗️"
+   ],
+   "label": "«Al-kimiyo»"
+  },
+  {
+   "type": "big",
+   "say": "Yevropada u “alchemy”, ya’ni alkimyo bo‘lib qoldi.",
+   "text": "Yevropada —\nalchemy",
+   "act": {
+    "type": "travel",
+    "icon": "⚗️",
+    "from": "Bag‘dod",
+    "to": "Yevropa"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Keyinchalik undan “chemistry” va “ximiya” so‘zlari paydo bo‘ldi.",
+   "text": "Keyin esa —\nchemistry,\nximiya"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "⚗️"
+   ],
+   "text": "Maktabda kimyoni\nyaxshi ko‘rganmisiz?",
+   "say": "Maktabda kimyoni yaxshi ko‘rganmisiz? Izohda yozing."
+  }
+ ],
+ "caption": "Butun bir fanning nomi arabcha so‘zdan kelib chiqqan.\n\n«Kimyo» arabcha «al-kimiyo»dan; Yevropada «alchemy», keyin «chemistry» bo‘lgan.\n\n👇 Maktabda kimyoni yaxshi ko‘rganmisiz? Izohda yozing.\n\n#sozlartarixi #til #bilasizmi #kimyo",
+ "id": "059-w-kimyo"
+}

@@ -1,0 +1,64 @@
+{
+ "series": "Tafakkur",
+ "title": [
+  "NEGA ODAMLAR",
+  "OXIRGI DAQIQADA ISHLAYDI?"
+ ],
+ "theme": "lab",
+ "cover": {
+  "text": [
+   "ISH",
+   "BERILGAN VAQTNI",
+   "TO‘LDIRADI"
+  ],
+  "icons": [
+   "⏰",
+   "📋"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Bir haftalik ishga bir oy bersang ham, u ko‘pincha oxirgi kunlarga qoladi. Nega?",
+   "icons": [
+    "⏰",
+    "📋"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Britaniyalik tarixchi Sirill Parkinson buni hazil aralash qonun deb atagan: ish berilgan vaqtni to‘ldiradi.",
+   "icons": [
+    "🧐",
+    "📜"
+   ],
+   "label": "Parkinson qonuni"
+  },
+  {
+   "type": "big",
+   "say": "Muddat uzoq bo‘lsa, ish kengayib, keraksiz tafsilotlar bilan to‘ladi.",
+   "text": "Muddat qisqa —\ne’tibor\nkuchli",
+   "act": {
+    "type": "grow",
+    "icon": "📋"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Yechim: o‘zingizga haqiqatdagidan qisqaroq muddat qo‘ying.",
+   "text": "O‘zingga\nqisqa muddat\nbelgila"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "⏰"
+   ],
+   "text": "Siz ishni oxirgi kunga\nqoldirasizmi?",
+   "say": "Siz ishni oxirgi kunga qoldirasizmi? Izohda yozing."
+  }
+ ],
+ "caption": "Bir haftalik ishga bir oy bersang ham, u ko‘pincha oxirgi kunlarga qoladi. Nega?\n\nParkinson qonuni: ish berilgan vaqtni to‘ldiradi. Yechim — o‘zingizga qisqaroq muddat belgilash.\n\n👇 Siz ishni oxirgi kunga qoldirasizmi? Izohda yozing.\n\n#tafakkur #hikmat #rivojlanish #samaradorlik",
+ "id": "142-korsatkich-tuzoq"
+}

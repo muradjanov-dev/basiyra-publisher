@@ -1,0 +1,64 @@
+{
+ "series": "So‘zlar tarixi",
+ "title": [
+  "«ROBOT» SO‘ZI",
+  "QACHON PAYDO BO‘LGAN?"
+ ],
+ "theme": "lab",
+ "cover": {
+  "text": [
+   "ROBOT —",
+   "MAJBURIY",
+   "MEHNAT"
+  ],
+  "icons": [
+   "🤖",
+   "📜"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "“Robot” so‘zi texnikadan emas, bir teatr spektaklidan chiqqan.",
+   "icons": [
+    "🤖",
+    "📜"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Chex yozuvchisi Karel Chapek o‘zining pyesasida sun’iy ishchilarni “robot” deb atagan.",
+   "icons": [
+    "🎭",
+    "✍️"
+   ],
+   "label": "Karel Chapek,\n1920"
+  },
+  {
+   "type": "big",
+   "say": "Chex tilida “robota” — majburiy, og‘ir mehnat degani.",
+   "text": "Chexcha «robota» —\nog‘ir mehnat",
+   "act": {
+    "type": "build",
+    "icon": "🤖"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Bu so‘z keyinchalik dunyoning deyarli barcha tillariga kirdi.",
+   "text": "Keyin —\nbutun dunyoga"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🤖"
+   ],
+   "text": "Kelajakda robotlar\nnimalar qiladi?",
+   "say": "Kelajakda robotlar nimalar qiladi? Izohda yozing."
+  }
+ ],
+ "caption": "“Robot” so‘zi texnikadan emas, bir teatr spektaklidan chiqqan.\n\n«Robot» so‘zini 1920-yilda Karel Chapek pyesasida ishlatgan; chexcha «robota» — og‘ir mehnat.\n\n👇 Kelajakda robotlar nimalar qiladi? Izohda yozing.\n\n#sozlartarixi #til #bilasizmi #robot",
+ "id": "125-w-robot"
+}

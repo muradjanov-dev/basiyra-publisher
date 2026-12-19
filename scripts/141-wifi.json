@@ -1,0 +1,61 @@
+{
+ "series": "Bolaga tushuntirgandek",
+ "title": [
+  "WI-FI QANDAY",
+  "ISHLAYDI?"
+ ],
+ "theme": "lab",
+ "cover": {
+  "text": [
+   "SIMSIZ INTERNET",
+   "ASLIDA",
+   "RADIO"
+  ],
+  "icons": [
+   "📶",
+   "📱"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Wi-Fi'da sim yo‘q, lekin internet telefoningga yetib keladi. Qanday qilib?",
+   "icons": [
+    "📶",
+    "📱"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Wi-Fi aslida radio kabi ishlaydi: router ma’lumotni ko‘rinmas radio to‘lqinlar bilan yuboradi.",
+   "text": "Wi-Fi —\nradio to‘lqin",
+   "act": {
+    "type": "beam",
+    "icon": "📶",
+    "target": "📱"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Videolar, rasmlar va xabarlar nol va birlardan iborat signallarga aylantiriladi.",
+   "text": "Ma’lumot —\n0 va 1 lar"
+  },
+  {
+   "type": "big",
+   "say": "Shuning uchun routerdan uzoqlashsang yoki devor ko‘p bo‘lsa, internet sekinlashadi.",
+   "text": "Devorlar\nsignalni\nsusaytiradi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📶"
+   ],
+   "text": "Uyingizda Wi-Fi qayerda\nyaxshi ishlaydi?",
+   "say": "Uyingizda Wi-Fi qayerda yaxshi ishlaydi? Izohda yozing."
+  }
+ ],
+ "caption": "Wi-Fi'da sim yo‘q, lekin internet telefoningga yetib keladi. Qanday qilib?\n\nWi-Fi ma’lumotni radio to‘lqinlar orqali yuboradi — devorlar va masofa uni susaytiradi.\n\n👇 Uyingizda Wi-Fi qayerda yaxshi ishlaydi? Izohda yozing.\n\n#soddatilda #ilm #fan #bolalar",
+ "id": "141-wifi"
+}

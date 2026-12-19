@@ -1,0 +1,65 @@
+{
+ "series": "Inson tanasi",
+ "title": [
+  "QON TOMIRLARING",
+  "QANCHA UZUN?"
+ ],
+ "theme": "dusk",
+ "cover": {
+  "text": [
+   "YERNI",
+   "IKKI MARTA",
+   "AYLANADI"
+  ],
+  "icons": [
+   "🩸",
+   "🌍"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Bir kattaning barcha qon tomirlarini bir qatorga tizsa, Yerni ikki martadan ko‘proq aylanib chiqadi.",
+   "icons": [
+    "🩸",
+    "🌍"
+   ]
+  },
+  {
+   "type": "number",
+   "say": "Taxminlarga ko‘ra, kattalardagi barcha qon tomirlarining uzunligi yuz ming kilometr atrofida.",
+   "value": 100000,
+   "unit": "km",
+   "label": "Kattalardagi qon tomirlarining taxminiy uzunligi",
+   "icon": "🩸",
+   "prefix": "~"
+  },
+  {
+   "type": "big",
+   "say": "Bu uzunlikning katta qismi sochdan ham ingichka kapillyarlarga to‘g‘ri keladi.",
+   "text": "Ko‘pi — mayda\nkapillyarlar",
+   "act": {
+    "type": "split",
+    "icon": "🩸",
+    "n": 8
+   }
+  },
+  {
+   "type": "big",
+   "say": "Ular tanadagi deyarli har bir hujayraga kislorod va oziq yetkazadi.",
+   "text": "Har bir hujayraga\nyetib boradi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🩸"
+   ],
+   "text": "Tanangizdagi qaysi sir\nsizni hayratlantiradi?",
+   "say": "Tanangizdagi qaysi sir sizni hayratlantiradi? Izohda yozing."
+  }
+ ],
+ "caption": "Bir kattaning barcha qon tomirlarini bir qatorga tizsa, Yerni ikki martadan ko‘proq aylanib chiqadi.\n\nKattalardagi qon tomirlarining taxminiy umumiy uzunligi ~100 000 km — Yer aylanasidan ikki barobardan ko‘p.\n\n👇 Tanangizdagi qaysi sir sizni hayratlantiradi? Izohda yozing.\n\n#insontanasi #ilm #bilasizmi",
+ "id": "035-qon-tomirlari"
+}

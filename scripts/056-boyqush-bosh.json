@@ -1,0 +1,64 @@
+{
+ "series": "Hayvonlar dunyosi",
+ "title": [
+  "BOYQUSH BOSHINI",
+  "QANCHA BURA OLADI?"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "BOSHINI",
+   "270°",
+   "BURADI"
+  ],
+  "icons": [
+   "🦉",
+   "🔄"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Boyqush boshini deyarli orqasiga burib qaray oladi.",
+   "icons": [
+    "🦉",
+    "🔄"
+   ]
+  },
+  {
+   "type": "number",
+   "say": "U boshini taxminan ikki yuz yetmish gradusga bura oladi.",
+   "value": 270,
+   "unit": "°",
+   "label": "Boyqush boshini shuncha burchakka bura oladi",
+   "icon": "🦉"
+  },
+  {
+   "type": "big",
+   "say": "Sababi: boyqushning ko‘zlari ko‘z kosasida qotib turadi, u ularni aylantira olmaydi.",
+   "text": "Ko‘zlari\nqimirlamaydi",
+   "act": {
+    "type": "orbit",
+    "center": "🦉",
+    "icon": "👁️"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Buning o‘rniga uning bo‘yni juda egiluvchan: o‘n to‘rtta umurtqasi bor, odamda esa yettita.",
+   "text": "Bo‘ynida\n14 ta umurtqa"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🦉"
+   ],
+   "text": "Boyqushni yaqindan\nko‘rganmisiz?",
+   "say": "Boyqushni yaqindan ko‘rganmisiz? Izohda yozing."
+  }
+ ],
+ "caption": "Boyqush boshini deyarli orqasiga burib qaray oladi.\n\nBoyqush boshini ~270° bura oladi — ko‘zlari qimirlamaydi, lekin bo‘ynida 14 ta umurtqa bor.\n\n👇 Boyqushni yaqindan ko‘rganmisiz? Izohda yozing.\n\n#hayvonlar #tabiat #bilasizmi #boyqush",
+ "id": "056-boyqush-bosh"
+}

@@ -1,0 +1,66 @@
+{
+ "series": "Bilasizmi?",
+ "title": [
+  "OROL DENGIZI",
+  "QAYERGA KETDI?"
+ ],
+ "theme": "desert",
+ "cover": {
+  "text": [
+   "DUNYODAGI",
+   "4-KATTA KO‘L",
+   "EDI"
+  ],
+  "icons": [
+   "🌊",
+   "🏜️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Bir paytlar Orol dengizi dunyodagi eng katta ko‘llardan biri edi.",
+   "icons": [
+    "🌊",
+    "🏜️"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "XX asrda Amudaryo va Sirdaryo suvining katta qismi dalalarni sug‘orishga yo‘naltirildi.",
+   "text": "Daryolar suvi\nsug‘orishga\nketdi",
+   "act": {
+    "type": "travel",
+    "icon": "💧",
+    "from": "daryo",
+    "to": "dala"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Dengizga suv kam yetib keldi va u tez qurib bordi.",
+   "text": "Dengiz\nqurib\nbordi",
+   "act": {
+    "type": "fall",
+    "icon": "🌊"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Bu voqea bizga tabiat resurslaridan ehtiyotkorlik bilan foydalanish kerakligini eslatadi.",
+   "text": "Tabiatga\nehtiyot\nbo‘lish saboqi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🌊"
+   ],
+   "text": "Tabiatni asrash uchun\nnima qila olamiz?",
+   "say": "Tabiatni asrash uchun nima qila olamiz? Izohda yozing."
+  }
+ ],
+ "caption": "Bir paytlar Orol dengizi dunyodagi eng katta ko‘llardan biri edi.\n\nOrol dengizi bir paytlar dunyodagi eng katta ko‘llardan biri bo‘lgan; daryolar suvi sug‘orishga ketgach u qurib bordi.\n\n👇 Tabiatni asrash uchun nima qila olamiz? Izohda yozing.\n\n#bilasizmi #qiziqarli #faktlar #orol #tabiat",
+ "id": "157-y-orol"
+}

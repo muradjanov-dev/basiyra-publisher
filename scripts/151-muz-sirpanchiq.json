@@ -1,0 +1,60 @@
+{
+ "series": "Bolaga tushuntirgandek",
+ "title": [
+  "NEGA MUZ",
+  "SIRPANCHIQ?"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "MUZ USTIDA",
+   "YUPQA SUV",
+   "QATLAMI BOR"
+  ],
+  "icons": [
+   "⛸️",
+   "🧊"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Muz ustida yurish qiyin, konkida uchish esa oson. Nega muz bunchalik sirpanchiq?",
+   "icons": [
+    "⛸️",
+    "🧊"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Olimlarning fikricha, muz yuzasida juda yupqa suyuq qatlam bo‘ladi.",
+   "text": "Ustida juda\nyupqa suv\nqatlami"
+  },
+  {
+   "type": "big",
+   "say": "Bu qatlam xuddi moy kabi oyog‘ingni sirpantiradi.",
+   "text": "U xuddi\nmoy kabi\nishlaydi",
+   "act": {
+    "type": "fly",
+    "icon": "⛸️"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Qizig‘i, bu savolni olimlar hali ham to‘liq yechib bo‘lmagan — muz hali ham sir saqlaydi.",
+   "text": "Olimlar hali ham\nbahslashadi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "⛸️"
+   ],
+   "text": "Konkida uchganmisiz?",
+   "say": "Konkida uchganmisiz? Izohda yozing."
+  }
+ ],
+ "caption": "Muz ustida yurish qiyin, konkida uchish esa oson. Nega muz bunchalik sirpanchiq?\n\nMuz yuzasidagi juda yupqa suyuq qatlam uni sirpanchiq qiladi — olimlar hali ham bu mavzuda bahslashadi.\n\n👇 Konkida uchganmisiz? Izohda yozing.\n\n#soddatilda #ilm #fan #bolalar",
+ "id": "151-muz-sirpanchiq"
+}

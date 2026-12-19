@@ -1,0 +1,68 @@
+{
+ "series": "So‘zlar tarixi",
+ "title": [
+  "«KITOB» VA",
+  "«MAKTAB» QARINDOSHMI?"
+ ],
+ "theme": "desk",
+ "cover": {
+  "text": [
+   "K-T-B",
+   "ILDIZI —",
+   "YOZISH"
+  ],
+  "icons": [
+   "📚",
+   "✍️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "“Kitob”, “maktab” va “kotib” so‘zlari bir oilaning farzandlari.",
+   "icons": [
+    "📚",
+    "✍️"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Arab tilida “k-t-b” ildizi yozish bilan bog‘liq.",
+   "icons": [
+    "✍️"
+   ],
+   "label": "Arabcha ildiz:\nk-t-b"
+  },
+  {
+   "type": "steps",
+   "say": "Kitob — yozilgan narsa, maktab — yoziladigan joy, kotib — yozadigan odam.",
+   "items": [
+    "Kitob — yozilgan narsa",
+    "Maktab — yoziladigan joy",
+    "Kotib — yozuvchi"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Arab tilidagi ko‘p so‘zlar shunday uch harfli ildizlardan yasaladi.",
+   "text": "Bitta ildiz —\nbutun oila",
+   "act": {
+    "type": "split",
+    "icon": "✍️",
+    "n": 3
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📚"
+   ],
+   "text": "Bu ildizdan yana qaysi\nso‘zni bilasiz?",
+   "say": "Bu ildizdan yana qaysi so‘zni bilasiz? Izohda yozing."
+  }
+ ],
+ "caption": "“Kitob”, “maktab” va “kotib” so‘zlari bir oilaning farzandlari.\n\n«Kitob», «maktab», «kotib» — arabcha «k-t-b» (yozish) ildizidan.\n\n👇 Bu ildizdan yana qaysi so‘zni bilasiz? Izohda yozing.\n\n#sozlartarixi #til #bilasizmi #kitob",
+ "id": "155-w-kitob"
+}

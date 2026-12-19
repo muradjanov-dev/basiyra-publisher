@@ -1,0 +1,59 @@
+{
+ "series": "Jumboq",
+ "title": [
+  "KO‘P OLSANG",
+  "KATTALASHADI"
+ ],
+ "theme": "desert",
+ "cover": {
+  "text": [
+   "OLGAN SARI",
+   "KATTALASHADI",
+   "BU NIMA?"
+  ],
+  "icons": [
+   "🕳️",
+   "🧩"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Qadimiy topishmoq: undan qancha ko‘p olsangiz, u shuncha kattalashadi.",
+   "icons": [
+    "🕳️",
+    "🧩"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Undan qanchalik ko‘p olsangiz, shunchalik kattalashadi.",
+   "text": "Olgan sari —\nkattalashadi",
+   "act": {
+    "type": "grow",
+    "icon": "❓"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Bu nima?",
+   "text": "Bu nima?",
+   "act": {
+    "type": "think",
+    "icon": "🤔"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🕳️"
+   ],
+   "text": "Javobingizni\nyozing",
+   "say": "Javobingizni yozing Izohda yozing."
+  }
+ ],
+ "caption": "Qadimiy topishmoq: undan qancha ko‘p olsangiz, u shuncha kattalashadi.\n\nUndan qancha ko‘p olsangiz, u shuncha kattalashadi. Bu nima?\n\n👇 Javobingizni yozing Izohda yozing.\n\n.\n.\n.\n.\n.\nJavob: Chuqur 🕳️\n\n#jumboq #mantiq #tafakkur #miya",
+ "id": "145-j-chuqur"
+}

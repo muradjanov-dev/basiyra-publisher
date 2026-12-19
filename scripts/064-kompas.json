@@ -1,0 +1,67 @@
+{
+ "series": "Bolaga tushuntirgandek",
+ "title": [
+  "KOMPAS NEGA DOIM",
+  "SHIMOLNI KO‘RSATADI?"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "YER —",
+   "ULKAN",
+   "MAGNIT"
+  ],
+  "icons": [
+   "🧭",
+   "🌍"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Kompas mili qayerga burmang, doim shimolga qaraydi. Nega?",
+   "icons": [
+    "🧭",
+    "🌍"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Chunki Yerning o‘zi ulkan magnitga o‘xshaydi. Uning ichidagi suyuq temir oqimi magnit maydonini hosil qiladi.",
+   "text": "Yer — ulkan\nmagnit"
+  },
+  {
+   "type": "icons",
+   "say": "Kompas mili ham kichkina magnit. U Yerning magnit maydoniga qarab buriladi.",
+   "icons": [
+    "🧭"
+   ],
+   "label": "Mil — kichik\nmagnit",
+   "act": {
+    "type": "orbit",
+    "center": "🧭",
+    "icon": "🧲"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Olimlarning fikricha, ba’zi qushlar uzoq parvozlarda Yerning magnit maydonini sezib yo‘l topadi.",
+   "text": "Qushlar ham\nmagnitni\nsezadi",
+   "icons": [
+    "🐦"
+   ]
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🧭"
+   ],
+   "text": "Kompasdan foydalanganmisiz?",
+   "say": "Kompasdan foydalanganmisiz? Izohda yozing."
+  }
+ ],
+ "caption": "Kompas mili qayerga burmang, doim shimolga qaraydi. Nega?\n\nYer ulkan magnitga o‘xshaydi, kompas mili esa kichik magnit — shuning uchun u shimolga qaraydi.\n\n👇 Kompasdan foydalanganmisiz? Izohda yozing.\n\n#soddatilda #ilm #fan #bolalar",
+ "id": "064-kompas"
+}

@@ -1,0 +1,61 @@
+{
+ "series": "Inson tanasi",
+ "title": [
+  "AKSIRGANDA",
+  "KO‘Z NEGA YUMILADI?"
+ ],
+ "theme": "day",
+ "cover": {
+  "text": [
+   "AKSIRISH —",
+   "REFLEKS",
+   "BOSHQARIB BO‘LMAYDI"
+  ],
+  "icons": [
+   "🤧",
+   "👀"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Aksirganda ko‘zlarimiz deyarli doim yumiladi. Bu tasodif emas.",
+   "icons": [
+    "🤧",
+    "👀"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Aksirish — refleks, ya’ni tana uni bizning irodamizsiz bajaradi.",
+   "text": "Bu — refleks"
+  },
+  {
+   "type": "big",
+   "say": "Bu jarayonda yuz mushaklari ham qisqaradi, shuning uchun ko‘z o‘z-o‘zidan yumiladi.",
+   "text": "Bir nechta\nmushak birga\nishlaydi",
+   "act": {
+    "type": "merge",
+    "icon": "💪",
+    "icon2": "🤧"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Aksirishning asosiy vazifasi — burundagi chang va zarralarni tashqariga chiqarish.",
+   "text": "Burunni\ntozalash —\nasosiy vazifa"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🤧"
+   ],
+   "text": "Ko‘zingizni ochib aksira\nolasizmi?",
+   "say": "Ko‘zingizni ochib aksira olasizmi? Izohda yozing."
+  }
+ ],
+ "caption": "Aksirganda ko‘zlarimiz deyarli doim yumiladi. Bu tasodif emas.\n\nAksirish refleks bo‘lib, unda yuz mushaklari ham qisqaradi — shuning uchun ko‘z yumiladi.\n\n👇 Ko‘zingizni ochib aksira olasizmi? Izohda yozing.\n\n#insontanasi #ilm #bilasizmi",
+ "id": "144-aksirish-koz"
+}

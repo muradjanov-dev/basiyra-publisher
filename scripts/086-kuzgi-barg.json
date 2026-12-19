@@ -1,0 +1,64 @@
+{
+ "series": "Bolaga tushuntirgandek",
+ "title": [
+  "KUZDA BARGLAR",
+  "NEGA SARG‘AYADI?"
+ ],
+ "theme": "forest",
+ "cover": {
+  "text": [
+   "SARIQ RANG",
+   "YOZ BO‘YI",
+   "YASHIRINGAN EDI"
+  ],
+  "icons": [
+   "🍂",
+   "🍁"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Kuzda barglar sarg‘ayadi. Lekin sariq rang aslida yoz bo‘yi bargning ichida yashiringan edi.",
+   "icons": [
+    "🍂",
+    "🍁"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Yozda bargni yashil qiladigan modda — xlorofill. U quyosh nuridan oziq tayyorlaydi.",
+   "icons": [
+    "🍃",
+    "☀️"
+   ],
+   "label": "Yashil — xlorofill"
+  },
+  {
+   "type": "big",
+   "say": "Kunlar qisqarib, havo sovuganda daraxt xlorofill ishlab chiqarishni to‘xtatadi.",
+   "text": "Kuzda xlorofill\nparchalanadi",
+   "act": {
+    "type": "fall",
+    "icon": "🍂"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Yashil rang ketgach, ichida yashiringan sariq va to‘q sariq ranglar ochilib qoladi.",
+   "text": "Yashirin sariq\nranglar ko‘rinadi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🍂"
+   ],
+   "text": "Sizga kuz yoqadimi?",
+   "say": "Sizga kuz yoqadimi? Izohda yozing."
+  }
+ ],
+ "caption": "Kuzda barglar sarg‘ayadi. Lekin sariq rang aslida yoz bo‘yi bargning ichida yashiringan edi.\n\nKuzda xlorofill parchalanadi va bargdagi yashirin sariq ranglar ko‘rinib qoladi.\n\n👇 Sizga kuz yoqadimi? Izohda yozing.\n\n#soddatilda #ilm #fan #bolalar",
+ "id": "086-kuzgi-barg"
+}

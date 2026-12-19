@@ -1,0 +1,65 @@
+{
+ "series": "Hikmat durdonalari",
+ "title": [
+  "NAVOIY VA JOMIY",
+  "DO‘STLIGI"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "USTOZ VA",
+   "SHOGIRD",
+   "DO‘ST BO‘LDI"
+  ],
+  "icons": [
+   "🤝",
+   "📜"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Ikki buyuk shoir — biri forsiyda, biri turkiyda yozgan — bir-birini chin dildan qadrlagan.",
+   "icons": [
+    "🤝",
+    "📜"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bu — Abdurahmon Jomiy va Alisher Navoiy. Jomiy yoshi kattaroq edi, Navoiy uni ustoz deb bilgan.",
+   "icons": [
+    "👳",
+    "👳"
+   ],
+   "label": "Abdurahmon Jomiy\nva Alisher Navoiy"
+  },
+  {
+   "type": "big",
+   "say": "Ular bir-biriga she’rlar bag‘ishlagan va asarlarini birinchi bo‘lib bir-biriga ko‘rsatgan.",
+   "text": "Bir-birini\nilhomlantirgan",
+   "act": {
+    "type": "merge",
+    "icon": "📜",
+    "icon2": "🤝"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Jomiy vafotidan so‘ng Navoiy unga bag‘ishlab “Xamsat ul-mutahayyirin” asarini yozdi.",
+   "text": "Jomiy vafotidan\nso‘ng — kitob"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🤝"
+   ],
+   "text": "Sizning ustozingiz\nkim?",
+   "say": "Sizning ustozingiz kim? Izohda yozing."
+  }
+ ],
+ "caption": "Ikki buyuk shoir — biri forsiyda, biri turkiyda yozgan — bir-birini chin dildan qadrlagan.\n\nNavoiy Jomiyni ustoz deb bilgan; uning vafotidan so‘ng «Xamsat ul-mutahayyirin»ni bag‘ishlab yozgan.\n\n👇 Sizning ustozingiz kim? Izohda yozing.\n\n#hikmat #tasavvuf #adabiyot #maʼnaviyat #navoiy #jomiy",
+ "id": "095-h-navoiy-jomiy"
+}

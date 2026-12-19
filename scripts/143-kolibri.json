@@ -1,0 +1,67 @@
+{
+ "series": "Hayvonlar dunyosi",
+ "title": [
+  "KOLIBRI QANOTI",
+  "SONIYASIGA NECHA MARTA?"
+ ],
+ "theme": "forest",
+ "cover": {
+  "text": [
+   "HAVODA",
+   "QOTIB TURA",
+   "OLADI"
+  ],
+  "icons": [
+   "🐦",
+   "🌺"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Shunday qush borki, u havoda bir joyda qotib tura oladi va hatto orqaga ham ucha oladi.",
+   "icons": [
+    "🐦",
+    "🌺"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bu — kolibri, dunyodagi eng kichik qushlardan biri.",
+   "icons": [
+    "🐦"
+   ],
+   "label": "Kolibri"
+  },
+  {
+   "type": "number",
+   "say": "Ko‘p kolibrilar qanotini soniyasiga ellik martagacha qoqadi.",
+   "value": 50,
+   "unit": "marta / soniya",
+   "label": "Ko‘p kolibrilar qanot qoqishi (taxminan)",
+   "icon": "🪽",
+   "prefix": "~"
+  },
+  {
+   "type": "big",
+   "say": "Qanotlari havoda sakkiz raqamiga o‘xshash yo‘l chizadi — shuning uchun u bir joyda tura oladi.",
+   "text": "Qanoti sakkiz\nraqami chizadi",
+   "act": {
+    "type": "fly",
+    "icon": "🐦"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🐦"
+   ],
+   "text": "Kolibrini jonli\nko‘rganmisiz?",
+   "say": "Kolibrini jonli ko‘rganmisiz? Izohda yozing."
+  }
+ ],
+ "caption": "Shunday qush borki, u havoda bir joyda qotib tura oladi va hatto orqaga ham ucha oladi.\n\nKo‘p kolibrilar qanotini soniyasiga ~50 marta qoqadi va havoda qotib tura oladi.\n\n👇 Kolibrini jonli ko‘rganmisiz? Izohda yozing.\n\n#hayvonlar #tabiat #bilasizmi #kolibri",
+ "id": "143-kolibri"
+}

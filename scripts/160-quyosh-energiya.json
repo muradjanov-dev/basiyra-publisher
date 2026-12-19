@@ -1,0 +1,70 @@
+{
+ "series": "Bolaga tushuntirgandek",
+ "title": [
+  "QUYOSH NIMA",
+  "BILAN YONADI?"
+ ],
+ "theme": "day",
+ "cover": {
+  "text": [
+   "QUYOSHDA",
+   "OLOV",
+   "YO‘Q!"
+  ],
+  "icons": [
+   "☀️",
+   "🔥"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Quyosh milliardlab yildan beri yonyapti. Lekin unda olov ham, o‘tin ham yo‘q.",
+   "icons": [
+    "☀️",
+    "🔥"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Quyosh ichida vodorod atomlari ulkan bosim ostida bir-biri bilan qo‘shilib, geliyga aylanadi.",
+   "text": "Atomlar\nbirlashadi",
+   "act": {
+    "type": "merge",
+    "icon": "⚛️",
+    "icon2": "✨"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Bu birlashish ulkan energiya chiqaradi. Shu energiya bizga yorug‘lik va issiqlik bo‘lib keladi.",
+   "text": "Bu jarayon —\nulkan energiya",
+   "act": {
+    "type": "beam",
+    "icon": "☀️",
+    "target": "🌍"
+   }
+  },
+  {
+   "type": "number",
+   "say": "Quyosh taxminan to‘rt yarim milliard yildan beri shunday nur sochmoqda.",
+   "value": 4.6,
+   "unit": "milliard yil",
+   "label": "Quyoshning taxminiy yoshi",
+   "icon": "☀️",
+   "decimals": 1
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "☀️"
+   ],
+   "text": "Quyosh haqida yana nimani\nbilmoqchisiz?",
+   "say": "Quyosh haqida yana nimani bilmoqchisiz? Izohda yozing."
+  }
+ ],
+ "caption": "Quyosh milliardlab yildan beri yonyapti. Lekin unda olov ham, o‘tin ham yo‘q.\n\nQuyosh ichida vodorod atomlari birlashib geliyga aylanadi — bu ulkan energiya chiqaradi.\n\n👇 Quyosh haqida yana nimani bilmoqchisiz? Izohda yozing.\n\n#soddatilda #ilm #fan #bolalar",
+ "id": "160-quyosh-energiya"
+}

@@ -1,0 +1,65 @@
+{
+ "series": "Koinot sirlari",
+ "title": [
+  "KOSMONAVTLAR KUNIGA",
+  "16 MARTA TONG KO‘RADI"
+ ],
+ "theme": "space",
+ "cover": {
+  "text": [
+   "BIR KUNDA",
+   "16 TA",
+   "TONG"
+  ],
+  "icons": [
+   "🛰️",
+   "🌅"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Xalqaro kosmik stansiyadagi kosmonavtlar bir kunda o‘n olti marta quyosh chiqishini ko‘radi.",
+   "icons": [
+    "🛰️",
+    "🌅"
+   ]
+  },
+  {
+   "type": "number",
+   "say": "Stansiya soatiga qariyb yigirma sakkiz ming kilometr tezlikda uchadi.",
+   "value": 28000,
+   "unit": "km / soat",
+   "label": "Stansiyaning taxminiy tezligi",
+   "icon": "🚀",
+   "prefix": "~"
+  },
+  {
+   "type": "big",
+   "say": "Shu tezlikda u Yerni taxminan to‘qson daqiqada bir marta aylanib chiqadi.",
+   "text": "Yerni 90 daqiqada\naylanib chiqadi",
+   "act": {
+    "type": "orbit",
+    "center": "🌍",
+    "icon": "🛰️"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Shuning uchun kosmonavtlar quyoshga emas, soatga qarab uxlaydi va uyg‘onadi.",
+   "text": "Uyqu — soat\nbo‘yicha"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🛰️"
+   ],
+   "text": "Kosmosdan Yerga qarashni\nistarmidingiz?",
+   "say": "Kosmosdan Yerga qarashni istarmidingiz? Izohda yozing."
+  }
+ ],
+ "caption": "Xalqaro kosmik stansiyadagi kosmonavtlar bir kunda o‘n olti marta quyosh chiqishini ko‘radi.\n\nXKS Yerni ~90 daqiqada aylanadi — kosmonavtlar kuniga ~16 marta tong ko‘radi.\n\n👇 Kosmosdan Yerga qarashni istarmidingiz? Izohda yozing.\n\n#koinot #astronomiya #ilm #bilasizmi #kosmos",
+ "id": "099-xks-16-tong"
+}

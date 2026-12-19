@@ -1,0 +1,65 @@
+{
+ "series": "So‘zlar tarixi",
+ "title": [
+  "«TELEFON» SO‘ZI",
+  "NIMA DEGANI?"
+ ],
+ "theme": "lab",
+ "cover": {
+  "text": [
+   "TELE + FON =",
+   "UZOQDAGI",
+   "OVOZ"
+  ],
+  "icons": [
+   "📞",
+   "📜"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Har kuni ishlatadigan “telefon” so‘zi ikki qadimiy yunoncha so‘zdan yasalgan.",
+   "icons": [
+    "📞",
+    "📜"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Yunoncha “tele” — uzoq degani.",
+   "text": "«Tele» —\nuzoq",
+   "act": {
+    "type": "beam",
+    "icon": "📞",
+    "target": "📱"
+   }
+  },
+  {
+   "type": "big",
+   "say": "“Fon” — ovoz. Birgalikda — uzoqdagi ovoz.",
+   "text": "«Fon» —\novoz"
+  },
+  {
+   "type": "steps",
+   "say": "Televizor, teleskop, telegraf ham shu “tele” bilan boshlanadi.",
+   "items": [
+    "Televizor — uzoqdan ko‘rish",
+    "Teleskop — uzoqni kuzatish",
+    "Telegraf — uzoqqa yozish"
+   ]
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📞"
+   ],
+   "text": "Yana qaysi «tele»\nso‘zini bilasiz?",
+   "say": "Yana qaysi «tele» so‘zini bilasiz? Izohda yozing."
+  }
+ ],
+ "caption": "Har kuni ishlatadigan “telefon” so‘zi ikki qadimiy yunoncha so‘zdan yasalgan.\n\n«Telefon» — yunoncha «tele» (uzoq) + «fon» (ovoz).\n\n👇 Yana qaysi «tele» so‘zini bilasiz? Izohda yozing.\n\n#sozlartarixi #til #bilasizmi #telefon",
+ "id": "146-w-telefon"
+}

@@ -1,0 +1,61 @@
+{
+ "series": "Bolaga tushuntirgandek",
+ "title": [
+  "TELEFON EKRANI",
+  "BARMOQNI QANDAY SEZADI?"
+ ],
+ "theme": "lab",
+ "cover": {
+  "text": [
+   "QO‘LQOP BILAN",
+   "NEGA",
+   "ISHLAMAYDI?"
+  ],
+  "icons": [
+   "📱",
+   "👆"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Qo‘lqop kiyib telefonni bossang, ekran sezmaydi. Barmoqda nima bor ekan?",
+   "icons": [
+    "📱",
+    "👆"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Ekran ustida ko‘zga ko‘rinmas yupqa elektr to‘ri bor.",
+   "text": "Ekranda ko‘rinmas\nelektr to‘ri"
+  },
+  {
+   "type": "big",
+   "say": "Tanamiz elektrni ozgina o‘tkazadi. Barmoq tekkan joyda to‘rdagi elektr maydoni o‘zgaradi.",
+   "text": "Barmoq elektrni\no‘tkazadi",
+   "act": {
+    "type": "beam",
+    "icon": "👆",
+    "target": "📱"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Oddiy qo‘lqop elektrni o‘tkazmaydi, shuning uchun telefon barmog‘ingni sezmaydi.",
+   "text": "Qo‘lqop —\nto‘siq"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📱"
+   ],
+   "text": "Sizda maxsus qo‘lqop\nbormi?",
+   "say": "Sizda maxsus qo‘lqop bormi? Izohda yozing."
+  }
+ ],
+ "caption": "Qo‘lqop kiyib telefonni bossang, ekran sezmaydi. Barmoqda nima bor ekan?\n\nSensor ekran barmoq tekkan joydagi elektr maydoni o‘zgarishini sezadi. Oddiy qo‘lqop buni to‘sadi.\n\n👇 Sizda maxsus qo‘lqop bormi? Izohda yozing.\n\n#soddatilda #ilm #fan #bolalar",
+ "id": "108-sensor-ekran"
+}

@@ -1,0 +1,66 @@
+{
+ "series": "Inson tanasi",
+ "title": [
+  "BIR UMRDA",
+  "QANCHA YURAMIZ?"
+ ],
+ "theme": "forest",
+ "cover": {
+  "text": [
+   "YERNI",
+   "BIR NECHA MARTA",
+   "AYLANISH MUMKIN"
+  ],
+  "icons": [
+   "👣",
+   "🌍"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Kuniga oddiy yurgan odam umri davomida Yerni bir necha marta aylanib chiqqanchalik masofa bosadi.",
+   "icons": [
+    "👣",
+    "🌍"
+   ]
+  },
+  {
+   "type": "number",
+   "say": "Faraz qilaylik, odam kuniga yetti ming qadam yuradi.",
+   "value": 7000,
+   "unit": "qadam / kun",
+   "label": "Taxminiy o‘rtacha kunlik qadam",
+   "icon": "👣",
+   "prefix": "~"
+  },
+  {
+   "type": "big",
+   "say": "Bu yillar davomida yuz minglab kilometrga aylanadi.",
+   "text": "Bir umrda —\nyuz minglab\nkilometr",
+   "act": {
+    "type": "travel",
+    "icon": "🚶",
+    "from": "",
+    "to": ""
+   }
+  },
+  {
+   "type": "big",
+   "say": "Kichik qadamlar qo‘shilib ulkan yo‘lga aylanadi — xuddi odatlar kabi.",
+   "text": "Har bir qadam\nmuhim"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "👣"
+   ],
+   "text": "Siz kuniga necha qadam\nyurasiz?",
+   "say": "Siz kuniga necha qadam yurasiz? Izohda yozing."
+  }
+ ],
+ "caption": "Kuniga oddiy yurgan odam umri davomida Yerni bir necha marta aylanib chiqqanchalik masofa bosadi.\n\nKuniga ~7000 qadam umr davomida yuz minglab kilometrga aylanadi (hisob taxminiy).\n\n👇 Siz kuniga necha qadam yurasiz? Izohda yozing.\n\n#insontanasi #ilm #bilasizmi",
+ "id": "153-yurish-qadam"
+}

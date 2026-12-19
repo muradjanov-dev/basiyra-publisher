@@ -1,0 +1,59 @@
+{
+ "series": "Jumboq",
+ "title": [
+  "QORONG‘I XONADA",
+  "BIRINCHI NIMANI YOQASIZ?"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "SHAM, CHIROQ,",
+   "PECH...",
+   "BIRINCHISI?"
+  ],
+  "icons": [
+   "🕯️",
+   "🧩"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Qorong‘i, sovuq xonaga kirdingiz. Qo‘lingizda bitta gugurt donasi bor.",
+   "icons": [
+    "🕯️",
+    "🧩"
+   ]
+  },
+  {
+   "type": "steps",
+   "say": "Xonada sham, moy chiroq va o‘tin pechi bor.",
+   "items": [
+    "Sham",
+    "Moy chiroq",
+    "O‘tin pechi"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Savol: birinchi navbatda nimani yoqasiz?",
+   "text": "Birinchi\nnimani\nyoqasiz?",
+   "act": {
+    "type": "think",
+    "icon": "🤔"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🕯️"
+   ],
+   "text": "Javobingizni\nyozing",
+   "say": "Javobingizni yozing Izohda yozing."
+  }
+ ],
+ "caption": "Qorong‘i, sovuq xonaga kirdingiz. Qo‘lingizda bitta gugurt donasi bor.\n\nQorong‘i xonada sham, chiroq va pech bor, qo‘lingizda bitta gugurt. Birinchi nimani yoqasiz?\n\n👇 Javobingizni yozing Izohda yozing.\n\n.\n.\n.\n.\n.\nJavob: Gugurtni 🙂 Usiz hech narsani yoqib bo‘lmaydi.\n\n#jumboq #mantiq #tafakkur #miya",
+ "id": "069-j-gugurt"
+}

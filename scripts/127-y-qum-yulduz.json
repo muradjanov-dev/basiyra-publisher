@@ -1,0 +1,62 @@
+{
+ "series": "Bilasizmi?",
+ "title": [
+  "YULDUZLAR",
+  "QUMDAN KO‘PMI?"
+ ],
+ "theme": "space",
+ "cover": {
+  "text": [
+   "KOINOTDA",
+   "YULDUZLAR",
+   "BEHISOB"
+  ],
+  "icons": [
+   "⭐",
+   "🏖️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Ba’zi hisob-kitoblarga ko‘ra, koinotdagi yulduzlar soni Yerdagi barcha qum donalaridan ham ko‘p bo‘lishi mumkin.",
+   "icons": [
+    "⭐",
+    "🏖️"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Faqat bizning Somon yo‘li galaktikasida yuz milliardlab yulduz bor.",
+   "text": "Faqat bizning\ngalaktikada —\nyuz milliardlab",
+   "act": {
+    "type": "count",
+    "icon": "⭐",
+    "n": 24,
+    "text": "milliardlab"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Koinotda esa galaktikalarning o‘zi ham milliardlab.",
+   "text": "Galaktikalar\nesa —\nmilliardlab"
+  },
+  {
+   "type": "big",
+   "say": "Bu aniq hisob emas, taxmin. Lekin koinot qanchalik ulkan ekanini his qilish uchun yetarli.",
+   "text": "Bu — taxmin,\nlekin hayratli"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "⭐"
+   ],
+   "text": "Bu fikr sizni\nnima his qildirdi?",
+   "say": "Bu fikr sizni nima his qildirdi? Izohda yozing."
+  }
+ ],
+ "caption": "Ba’zi hisob-kitoblarga ko‘ra, koinotdagi yulduzlar soni Yerdagi barcha qum donalaridan ham ko‘p bo‘lishi mumkin.\n\nTaxminlarga ko‘ra, koinotdagi yulduzlar soni Yerdagi qum donalaridan ham ko‘p bo‘lishi mumkin.\n\n👇 Bu fikr sizni nima his qildirdi? Izohda yozing.\n\n#bilasizmi #qiziqarli #faktlar #koinot",
+ "id": "127-y-qum-yulduz"
+}

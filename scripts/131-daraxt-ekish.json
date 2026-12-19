@@ -1,0 +1,60 @@
+{
+ "series": "Tafakkur",
+ "title": [
+  "DARAXT EKISHNING",
+  "ENG YAXSHI VAQTI"
+ ],
+ "theme": "forest",
+ "cover": {
+  "text": [
+   "20 YIL OLDIN",
+   "IKKINCHI",
+   "ENG YAXSHISI — BUGUN"
+  ],
+  "icons": [
+   "🌳",
+   "⏳"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Daraxt ekishning eng yaxshi vaqti yigirma yil oldin edi. Ikkinchi eng yaxshi vaqti — bugun.",
+   "icons": [
+    "🌳",
+    "⏳"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Bu maqol bizga kechikib qoldim degan fikrdan qutulishni o‘rgatadi.",
+   "text": "Kech emas —\nhali\nboshlanmagan"
+  },
+  {
+   "type": "big",
+   "say": "Bugun boshlangan til, kasb yoki odat yillar o‘tib siz uchun soya beradigan daraxtga aylanadi.",
+   "text": "Bugun ekkan\nurug‘ — ertangi\nsoya",
+   "act": {
+    "type": "grow",
+    "icon": "🌳"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Eng qiyini — birinchi urug‘ni yerga qo‘yish.",
+   "text": "Eng qiyini —\nbirinchi\nqadam"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🌳"
+   ],
+   "text": "Siz qanday “daraxt”\nekmoqchisiz?",
+   "say": "Siz qanday “daraxt” ekmoqchisiz? Izohda yozing."
+  }
+ ],
+ "caption": "Daraxt ekishning eng yaxshi vaqti yigirma yil oldin edi. Ikkinchi eng yaxshi vaqti — bugun.\n\nDaraxt ekishning eng yaxshi vaqti 20 yil oldin edi. Ikkinchi eng yaxshi vaqti — bugun (xalq maqoli).\n\n👇 Siz qanday “daraxt” ekmoqchisiz? Izohda yozing.\n\n#tafakkur #hikmat #rivojlanish #motivatsiya",
+ "id": "131-daraxt-ekish"
+}

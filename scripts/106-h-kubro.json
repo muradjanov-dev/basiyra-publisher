@@ -1,0 +1,66 @@
+{
+ "series": "Hikmat durdonalari",
+ "title": [
+  "NAJMIDDIN KUBRO",
+  "KIM EDI?"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "SHAHRINI",
+   "TASHLAB",
+   "KETMADI"
+  ],
+  "icons": [
+   "🕌",
+   "⚔️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Bosqinchilar Xorazmga yaqinlashganda, bir keksa ustoz shogirdlarini qutqarib, o‘zi shaharda qoldi.",
+   "icons": [
+    "🕌",
+    "⚔️"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bu — Najmiddin Kubro, Xorazmdagi mashhur ustoz va kubraviya tariqatining asoschisi.",
+   "icons": [
+    "👳",
+    "📜"
+   ],
+   "label": "Najmiddin Kubro"
+  },
+  {
+   "type": "big",
+   "say": "Rivoyatlarga ko‘ra, u shogirdlariga shaharni tark etishni buyurgan.",
+   "text": "Shogirdlarini\nketishga\nundadi",
+   "act": {
+    "type": "travel",
+    "icon": "🚶",
+    "from": "Xorazm",
+    "to": ""
+   }
+  },
+  {
+   "type": "big",
+   "say": "O‘zi esa xalqi bilan qolib, bir ming ikki yuz yigirma birinchi yilda Urganch himoyasida halok bo‘ldi.",
+   "text": "O‘zi esa —\nxalqi bilan\nqoldi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🕌"
+   ],
+   "text": "Sadoqat haqida qanday\nhikoya bilasiz?",
+   "say": "Sadoqat haqida qanday hikoya bilasiz? Izohda yozing."
+  }
+ ],
+ "caption": "Bosqinchilar Xorazmga yaqinlashganda, bir keksa ustoz shogirdlarini qutqarib, o‘zi shaharda qoldi.\n\nRivoyatga ko‘ra, Najmiddin Kubro shogirdlarini qutqarib, o‘zi 1221-yilda Urganch himoyasida qolgan.\n\n👇 Sadoqat haqida qanday hikoya bilasiz? Izohda yozing.\n\n#hikmat #tasavvuf #adabiyot #maʼnaviyat #kubro #xorazm",
+ "id": "106-h-kubro"
+}

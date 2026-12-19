@@ -1,0 +1,64 @@
+{
+ "series": "Bilasizmi?",
+ "title": [
+  "ORZU QILGAN",
+  "TUZ KONI SHAHARI"
+ ],
+ "theme": "desert",
+ "cover": {
+  "text": [
+   "ER OSTIDA",
+   "TUZDAN",
+   "CHERKOV"
+  ],
+  "icons": [
+   "🧂",
+   "⛏️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Polshada yer ostida tuzdan o‘yilgan butun bir bino bor: zallar, haykallar, hatto qandillar ham tuzdan.",
+   "icons": [
+    "🧂",
+    "⛏️"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bu — Velichka tuz koni. U yerda tuz yuzlab yillar davomida qazib olingan.",
+   "icons": [
+    "⛏️",
+    "🏛️"
+   ],
+   "label": "Velichka\ntuz koni"
+  },
+  {
+   "type": "big",
+   "say": "Konchilar ish orasida tuzdan haykallar va bezaklar o‘yishgan.",
+   "text": "Konchilar\no‘zlari\no‘yishgan",
+   "act": {
+    "type": "build",
+    "icon": "🧂"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Bugun bu kon YUNESKO Butunjahon merosi ro‘yxatida.",
+   "text": "Bugun —\nYUNESKO\nmerosi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🧂"
+   ],
+   "text": "Shunday joyga borishni\nistarmidingiz?",
+   "say": "Shunday joyga borishni istarmidingiz? Izohda yozing."
+  }
+ ],
+ "caption": "Polshada yer ostida tuzdan o‘yilgan butun bir bino bor: zallar, haykallar, hatto qandillar ham tuzdan.\n\nPolshadagi Velichka tuz konida tuzdan o‘yilgan zallar va haykallar bor; u YUNESKO merosi.\n\n👇 Shunday joyga borishni istarmidingiz? Izohda yozing.\n\n#bilasizmi #qiziqarli #faktlar #sayohat",
+ "id": "148-y-tuz-kon"
+}

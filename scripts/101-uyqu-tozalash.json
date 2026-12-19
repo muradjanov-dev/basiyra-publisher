@@ -1,0 +1,60 @@
+{
+ "series": "Inson tanasi",
+ "title": [
+  "UYQUDA MIYA",
+  "NIMA QILADI?"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "UYQUDA",
+   "MIYA",
+   "TOZALANADI"
+  ],
+  "icons": [
+   "😴",
+   "🧠"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Siz uxlayotganingizda miyangiz dam olmaydi — u tozalanish bilan band.",
+   "icons": [
+    "😴",
+    "🧠"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Kun davomida miya hujayralari ishlaganda keraksiz moddalar to‘planadi.",
+   "text": "Kunduzgi\n“chiqindilar”"
+  },
+  {
+   "type": "big",
+   "say": "Hayvonlarda o‘tkazilgan tadqiqotlarga ko‘ra, uyquda miya suyuqligi bu moddalarni faolroq yuvib chiqaradi.",
+   "text": "Uyquda\nyuviladi",
+   "act": {
+    "type": "fall",
+    "icon": "💧"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Shuningdek, uyquda kun davomida o‘rganilganlar xotirada mustahkamlanadi.",
+   "text": "Xotira ham\nmustahkamlanadi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "😴"
+   ],
+   "text": "Siz kuniga necha soat\nuxlaysiz?",
+   "say": "Siz kuniga necha soat uxlaysiz? Izohda yozing."
+  }
+ ],
+ "caption": "Siz uxlayotganingizda miyangiz dam olmaydi — u tozalanish bilan band.\n\nTadqiqotlarga ko‘ra, uyquda miya keraksiz moddalardan faolroq tozalanadi va xotira mustahkamlanadi.\n\n👇 Siz kuniga necha soat uxlaysiz? Izohda yozing.\n\n#insontanasi #ilm #bilasizmi",
+ "id": "101-uyqu-tozalash"
+}

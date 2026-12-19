@@ -1,0 +1,61 @@
+{
+ "series": "Inson tanasi",
+ "title": [
+  "EGIZAKLARNING",
+  "BARMOQ IZI BIR XILMI?"
+ ],
+ "theme": "lab",
+ "cover": {
+  "text": [
+   "EGIZAKLARDA",
+   "HAM",
+   "BOSHQACHA"
+  ],
+  "icons": [
+   "👆",
+   "👯"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Bir xil ko‘rinadigan egizaklarning ham barmoq izlari har xil bo‘ladi.",
+   "icons": [
+    "👆",
+    "👯"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Barmoq izlari ona qornida shakllanadi.",
+   "text": "Izlar ona qornida\nshakllanadi"
+  },
+  {
+   "type": "big",
+   "say": "Ularga homilaning joylashuvi, harakati va atrofdagi bosim kabi tasodifiy omillar ta’sir qiladi.",
+   "text": "Bosim, harakat,\no‘rin — hammasi\nta’sir qiladi",
+   "act": {
+    "type": "split",
+    "icon": "👆",
+    "n": 6
+   }
+  },
+  {
+   "type": "big",
+   "say": "Shuning uchun genlari bir xil egizaklarda ham izlar farq qiladi.",
+   "text": "Shuning uchun\nhar bir iz —\nnoyob"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "👆"
+   ],
+   "text": "Sizning tanishingizda\negizaklar bormi?",
+   "say": "Sizning tanishingizda egizaklar bormi? Izohda yozing."
+  }
+ ],
+ "caption": "Bir xil ko‘rinadigan egizaklarning ham barmoq izlari har xil bo‘ladi.\n\nBarmoq izlari ona qornida tasodifiy omillar ta’sirida shakllanadi — egizaklarda ham farq qiladi.\n\n👇 Sizning tanishingizda egizaklar bormi? Izohda yozing.\n\n#insontanasi #ilm #bilasizmi",
+ "id": "046-barmoq-izi"
+}

@@ -1,0 +1,65 @@
+{
+ "series": "So‘zlar tarixi",
+ "title": [
+  "«MAGAZIN» —",
+  "ARABCHA SO‘Z"
+ ],
+ "theme": "desk",
+ "cover": {
+  "text": [
+   "MAXZAN —",
+   "OMBOR",
+   "DEGANI"
+  ],
+  "icons": [
+   "🏬",
+   "📜"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Ruscha “magazin”, ya’ni do‘kon so‘zining ildizi arab tilida.",
+   "icons": [
+    "🏬",
+    "📜"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Arabcha “maxzan” — ombor, saqlash joyi degani. Ko‘pligi — “maxozin”.",
+   "icons": [
+    "📦"
+   ],
+   "label": "«Maxzan» —\nombor"
+  },
+  {
+   "type": "big",
+   "say": "U italyan va fransuz tillariga o‘tib, ombor va do‘konni anglata boshladi.",
+   "text": "Fransuzcha —\n«magasin»",
+   "act": {
+    "type": "travel",
+    "icon": "📦",
+    "from": "Arabiston",
+    "to": "Fransiya"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Inglizcha “magazine”, ya’ni jurnal ham shu so‘zdan: maqolalar “ombori”.",
+   "text": "Jurnal ham\n«magazine»"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🏬"
+   ],
+   "text": "Jurnal o‘qishni\nyoqtirasizmi?",
+   "say": "Jurnal o‘qishni yoqtirasizmi? Izohda yozing."
+  }
+ ],
+ "caption": "Ruscha “magazin”, ya’ni do‘kon so‘zining ildizi arab tilida.\n\n«Magazin» arabcha «maxzan» (ombor)dan; inglizcha «magazine» (jurnal) ham shu ildizdan.\n\n👇 Jurnal o‘qishni yoqtirasizmi? Izohda yozing.\n\n#sozlartarixi #til #bilasizmi #magazin",
+ "id": "114-w-magazin"
+}

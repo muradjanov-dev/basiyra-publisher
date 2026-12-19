@@ -1,0 +1,61 @@
+{
+ "series": "Koinot sirlari",
+ "title": [
+  "SATURN HALQALARI",
+  "NIMADAN IBORAT?"
+ ],
+ "theme": "space",
+ "cover": {
+  "text": [
+   "HALQALAR",
+   "MUZ VA TOSH",
+   "BO‘LAKLARI"
+  ],
+  "icons": [
+   "🪐",
+   "💍"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Saturn halqalari uzoqdan qattiq disk bo‘lib ko‘rinadi. Aslida esa ular millionlab bo‘lakchalardan iborat.",
+   "icons": [
+    "🪐",
+    "💍"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Halqalar asosan muz bo‘laklaridan tashkil topgan: qum donasidan uy kattaligigacha.",
+   "text": "Muz va tosh\nbo‘lakchalari",
+   "act": {
+    "type": "orbit",
+    "center": "🪐",
+    "icon": "🧊"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Ular yuz minglab kilometr kenglikka yoyilgan, lekin qalinligi ko‘p joyda bir kilometrdan ham kam.",
+   "text": "Kengligi — ulkan,\nqalinligi —\njuda yupqa"
+  },
+  {
+   "type": "big",
+   "say": "Olimlarning hisobicha, halqalar asta-sekin Saturnga to‘kilib bormoqda. Uzoq kelajakda ular yo‘qolishi mumkin.",
+   "text": "Halqalar abadiy\nemas"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🪐"
+   ],
+   "text": "Saturnni teleskopda\nko‘rganmisiz?",
+   "say": "Saturnni teleskopda ko‘rganmisiz? Izohda yozing."
+  }
+ ],
+ "caption": "Saturn halqalari uzoqdan qattiq disk bo‘lib ko‘rinadi. Aslida esa ular millionlab bo‘lakchalardan iborat.\n\nSaturn halqalari muz va tosh bo‘laklaridan iborat; ular juda keng, lekin juda yupqa.\n\n👇 Saturnni teleskopda ko‘rganmisiz? Izohda yozing.\n\n#koinot #astronomiya #ilm #bilasizmi #saturn",
+ "id": "132-saturn-halqa"
+}

@@ -1,0 +1,63 @@
+{
+ "series": "Jumboq",
+ "title": [
+  "SALYANGOZ",
+  "QUDUQDAN CHIQADIMI?"
+ ],
+ "theme": "forest",
+ "cover": {
+  "text": [
+   "KUNDUZ +3 M",
+   "KECHASI −2 M",
+   "NECHA KUNDA?"
+  ],
+  "icons": [
+   "🐌",
+   "🧩"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Bu jumboqda ko‘pchilik bitta kunni hisobga olmay qo‘yadi.",
+   "icons": [
+    "🐌",
+    "🧩"
+   ]
+  },
+  {
+   "type": "number",
+   "say": "Salyangoz o‘n metrli quduq tubida turibdi.",
+   "value": 10,
+   "unit": "metr",
+   "label": "Quduq chuqurligi",
+   "icon": "🕳️"
+  },
+  {
+   "type": "big",
+   "say": "Kunduzi u uch metr yuqoriga chiqadi, kechasi esa ikki metr pastga sirpanib tushadi.",
+   "text": "Kunduzi 3 m\nko‘tariladi,\nkechasi 2 m tushadi",
+   "act": {
+    "type": "climb",
+    "icon": "🐌"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Savol: salyangoz quduqdan necha kunda chiqib oladi?",
+   "text": "Necha kunda\nchiqib oladi?"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🐌"
+   ],
+   "text": "Javobingizni\nyozing",
+   "say": "Javobingizni yozing Izohda yozing."
+  }
+ ],
+ "caption": "Bu jumboqda ko‘pchilik bitta kunni hisobga olmay qo‘yadi.\n\nSalyangoz 10 m quduqda: kunduzi +3 m, kechasi −2 m. Necha kunda chiqadi?\n\n👇 Javobingizni yozing Izohda yozing.\n\n.\n.\n.\n.\n.\nJavob: 8 kunda. 7 kunda 7 m ga yetadi, 8-kuni +3 m bilan chiqib ketadi. Ko‘pchilik 10 deydi.\n\n#jumboq #mantiq #tafakkur #miya",
+ "id": "113-j-salyangoz"
+}

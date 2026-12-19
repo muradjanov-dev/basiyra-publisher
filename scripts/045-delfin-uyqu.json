@@ -1,0 +1,61 @@
+{
+ "series": "Hayvonlar dunyosi",
+ "title": [
+  "DELFINLAR",
+  "QANDAY UXLAYDI?"
+ ],
+ "theme": "sea",
+ "cover": {
+  "text": [
+   "MIYASINING",
+   "YARMI",
+   "UXLAYDI"
+  ],
+  "icons": [
+   "🐬",
+   "😴"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Delfin uxlayotganda ham bir ko‘zi ochiq bo‘ladi.",
+   "icons": [
+    "🐬",
+    "😴"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Delfin miyasining bir yarmi dam oladi, ikkinchi yarmi esa hushyor turadi.",
+   "text": "Miyaning faqat\nyarmi uxlaydi",
+   "act": {
+    "type": "split",
+    "icon": "🧠",
+    "n": 2
+   }
+  },
+  {
+   "type": "big",
+   "say": "Chunki delfin nafas olish uchun suv yuzasiga chiqishi kerak. To‘liq uxlab qolsa, nafas ololmaydi.",
+   "text": "Nafas olishni\nunutmaslik\nuchun"
+  },
+  {
+   "type": "big",
+   "say": "Bir necha soatdan keyin miya yarimlari almashadi.",
+   "text": "Keyin yarim\nalmashadi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🐬"
+   ],
+   "text": "Siz bir ko‘z bilan uxlay\nolarmidingiz?",
+   "say": "Siz bir ko‘z bilan uxlay olarmidingiz? Izohda yozing."
+  }
+ ],
+ "caption": "Delfin uxlayotganda ham bir ko‘zi ochiq bo‘ladi.\n\nDelfinlar miyasining bir yarmi bilan uxlaydi — ikkinchi yarmi nafas olish va xavfni kuzatadi.\n\n👇 Siz bir ko‘z bilan uxlay olarmidingiz? Izohda yozing.\n\n#hayvonlar #tabiat #bilasizmi #delfin",
+ "id": "045-delfin-uyqu"
+}

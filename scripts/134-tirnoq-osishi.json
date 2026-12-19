@@ -1,0 +1,64 @@
+{
+ "series": "Inson tanasi",
+ "title": [
+  "QAYSI TIRNOQ",
+  "TEZROQ O‘SADI?"
+ ],
+ "theme": "desk",
+ "cover": {
+  "text": [
+   "QO‘L TIRNOQLARI",
+   "OYOQNIKIDAN",
+   "TEZ O‘SADI"
+  ],
+  "icons": [
+   "💅",
+   "⏱️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Qo‘l tirnoqlari oyoq tirnoqlaridan ancha tez o‘sadi.",
+   "icons": [
+    "💅",
+    "⏱️"
+   ]
+  },
+  {
+   "type": "number",
+   "say": "Qo‘l tirnog‘i oyiga o‘rtacha uch yarim millimetr atrofida o‘sadi.",
+   "value": 3.5,
+   "unit": "mm / oy",
+   "label": "Qo‘l tirnog‘ining o‘rtacha o‘sish tezligi",
+   "icon": "✋",
+   "decimals": 1
+  },
+  {
+   "type": "big",
+   "say": "Oyoq tirnoqlari esa bir necha barobar sekinroq o‘sadi.",
+   "text": "Oyoq tirnog‘i —\nbir necha barobar\nsekin",
+   "act": {
+    "type": "grow",
+    "icon": "💅"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Ko‘p ishlatiladigan qo‘lning tirnog‘i odatda biroz tezroq o‘sadi.",
+   "text": "Ishlagan qo‘l —\ntezroq"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "💅"
+   ],
+   "text": "Bu farqni payqaganmisiz?",
+   "say": "Bu farqni payqaganmisiz? Izohda yozing."
+  }
+ ],
+ "caption": "Qo‘l tirnoqlari oyoq tirnoqlaridan ancha tez o‘sadi.\n\nQo‘l tirnog‘i oyiga ~3,5 mm o‘sadi; oyoq tirnog‘i bir necha barobar sekinroq.\n\n👇 Bu farqni payqaganmisiz? Izohda yozing.\n\n#insontanasi #ilm #bilasizmi",
+ "id": "134-tirnoq-osishi"
+}

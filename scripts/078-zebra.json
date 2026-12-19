@@ -1,0 +1,60 @@
+{
+ "series": "Hayvonlar dunyosi",
+ "title": [
+  "ZEBRA YO‘LLARI",
+  "NEGA KERAK?"
+ ],
+ "theme": "desert",
+ "cover": {
+  "text": [
+   "HAR BIR ZEBRA",
+   "YO‘LLARI",
+   "NOYOB"
+  ],
+  "icons": [
+   "🦓",
+   "🔍"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Ikkita zebrani bir xil deb o‘ylaysizmi? Aslida ularning yo‘llari barmoq izi kabi noyob.",
+   "icons": [
+    "🦓",
+    "🔍"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Har bir zebraning yo‘llari takrorlanmas. Tadqiqotchilar ularni shu orqali ajratadi.",
+   "text": "Har birining\nnaqshi\nboshqacha"
+  },
+  {
+   "type": "big",
+   "say": "Tadqiqotlar ko‘rsatishicha, yo‘l-yo‘l naqsh qon so‘ruvchi pashshalarni chalg‘itib, qo‘nishini qiyinlashtiradi.",
+   "text": "Pashshalar\nadashadi",
+   "act": {
+    "type": "fly",
+    "icon": "🪰"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Olimlar boshqa sabablarni ham taklif qilgan, masalan, tanani sovutish. Bahs hali davom etmoqda.",
+   "text": "Olimlar boshqa\nsabablarni ham\no‘rganmoqda"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🦓"
+   ],
+   "text": "Zebra oq-qora deb\nayting yo qora-oq?",
+   "say": "Zebra oq-qora deb ayting yo qora-oq? Izohda yozing."
+  }
+ ],
+ "caption": "Ikkita zebrani bir xil deb o‘ylaysizmi? Aslida ularning yo‘llari barmoq izi kabi noyob.\n\nZebra yo‘llari noyob; tadqiqotlarga ko‘ra ular qon so‘ruvchi pashshalarni chalg‘itadi.\n\n👇 Zebra oq-qora deb ayting yo qora-oq? Izohda yozing.\n\n#hayvonlar #tabiat #bilasizmi #zebra",
+ "id": "078-zebra"
+}

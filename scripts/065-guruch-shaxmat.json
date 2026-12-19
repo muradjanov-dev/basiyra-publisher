@@ -1,0 +1,65 @@
+{
+ "series": "Tafakkur",
+ "title": [
+  "SHAXMAT TAXTASI VA",
+  "GURUCH DONASI"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "1 DONADAN",
+   "BOSHLAB",
+   "DUNYO YETMAYDI"
+  ],
+  "icons": [
+   "♟️",
+   "🍚"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Rivoyatga ko‘ra, shaxmatni ixtiro qilgan donishmand podshohdan oddiy mukofot so‘ragan.",
+   "icons": [
+    "♟️",
+    "🍚"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Birinchi katakka bitta don, ikkinchisiga ikkita, uchinchisiga to‘rtta... Har katakda ikki barobar.",
+   "text": "Har katakka\nikki barobar\nko‘p don",
+   "act": {
+    "type": "count",
+    "icon": "🍚",
+    "n": 24,
+    "text": "1, 2, 4, 8..."
+   }
+  },
+  {
+   "type": "number",
+   "say": "Oltmish to‘rtinchi katakka to‘qqiz kvintillion dondan ko‘p kerak bo‘ladi.",
+   "value": 64,
+   "unit": "katak",
+   "label": "Oxirgi katakka 9 kvintillion dondan ko‘p",
+   "icon": "♟️"
+  },
+  {
+   "type": "big",
+   "say": "Bu butun dunyoning ko‘p yillik guruch hosilidan ham ko‘p. Podshoh va’dasini bajara olmadi.",
+   "text": "Butun dunyo\nhosili ham\nyetmaydi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "♟️"
+   ],
+   "text": "Siz qanday mukofot\nso‘ragan bo‘lardingiz?",
+   "say": "Siz qanday mukofot so‘ragan bo‘lardingiz? Izohda yozing."
+  }
+ ],
+ "caption": "Rivoyatga ko‘ra, shaxmatni ixtiro qilgan donishmand podshohdan oddiy mukofot so‘ragan.\n\nHar katakda don 2 barobar ko‘paysa, 64-katakka 9 kvintillion dondan ko‘p kerak — butun dunyo hosili ham yetmaydi.\n\n👇 Siz qanday mukofot so‘ragan bo‘lardingiz? Izohda yozing.\n\n#tafakkur #hikmat #rivojlanish",
+ "id": "065-guruch-shaxmat"
+}

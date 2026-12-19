@@ -1,0 +1,65 @@
+{
+ "series": "Bolaga tushuntirgandek",
+ "title": [
+  "CHAQMOQ QANCHA",
+  "UZOQDA?"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "3 SONIYA =",
+   "1 KILOMETR",
+   "SANAB KO‘R!"
+  ],
+  "icons": [
+   "⚡",
+   "🌩️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Chaqmoq chaqqanda sanashni boshla. Shu orqali u qancha uzoqda ekanini bilib olasan.",
+   "icons": [
+    "⚡",
+    "🌩️"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Chaqmoq yorug‘ligi bizga deyarli darhol yetib keladi, guldurak tovushi esa sekinroq yuradi.",
+   "text": "Yorug‘lik\ntovushdan\ntezroq",
+   "act": {
+    "type": "beam",
+    "icon": "⚡",
+    "target": "👀"
+   }
+  },
+  {
+   "type": "number",
+   "say": "Tovush bir kilometrni taxminan uch soniyada bosib o‘tadi.",
+   "value": 3,
+   "unit": "soniya",
+   "label": "Tovush taxminan 1 km ni shuncha vaqtda bosadi",
+   "icon": "👂",
+   "prefix": "~"
+  },
+  {
+   "type": "big",
+   "say": "Chaqmoqdan keyin guldurakkacha necha soniya o‘tganini sanab, uchga bo‘l — kilometrda masofa chiqadi.",
+   "text": "Soniyalarni\n3 ga bo‘l"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "⚡"
+   ],
+   "text": "Keyingi momaqaldiroqda\nsanab ko‘rasizmi?",
+   "say": "Keyingi momaqaldiroqda sanab ko‘rasizmi? Izohda yozing."
+  }
+ ],
+ "caption": "Chaqmoq chaqqanda sanashni boshla. Shu orqali u qancha uzoqda ekanini bilib olasan.\n\nChaqmoqdan guldurakkacha o‘tgan soniyalarni 3 ga bo‘ling — masofa kilometrda chiqadi.\n\n👇 Keyingi momaqaldiroqda sanab ko‘rasizmi? Izohda yozing.\n\n#soddatilda #ilm #fan #bolalar",
+ "id": "053-momaqaldiroq"
+}

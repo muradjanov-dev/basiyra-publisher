@@ -1,0 +1,61 @@
+{
+ "series": "Bilasizmi?",
+ "title": [
+  "BANAN",
+  "RADIOAKTIV?!"
+ ],
+ "theme": "forest",
+ "cover": {
+  "text": [
+   "BANAN",
+   "JUDA OZGINA",
+   "RADIOAKTIV"
+  ],
+  "icons": [
+   "🍌",
+   "☢️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Banan juda ozgina radioaktiv. Lekin qo‘rqmang — bu mutlaqo xavfsiz.",
+   "icons": [
+    "🍌",
+    "☢️"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Bananda kaliy ko‘p. Tabiiy kaliyning juda kichik qismi radioaktiv bo‘ladi.",
+   "text": "Sababi —\nkaliy"
+  },
+  {
+   "type": "big",
+   "say": "Bunday tabiiy nurlanish havoda, toshlarda va tanamizning o‘zida ham bor.",
+   "text": "Tabiatda\nhamma joyda\nbor",
+   "act": {
+    "type": "split",
+    "icon": "☢️",
+    "n": 6
+   }
+  },
+  {
+   "type": "big",
+   "say": "Miqdori shunchalik kichikki, hech qanday xavf tug‘dirmaydi. Bananni bemalol yeyavering.",
+   "text": "Xavf yo‘q —\nmiqdori juda\nkichik"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🍌"
+   ],
+   "text": "Banan yoqadimi?",
+   "say": "Banan yoqadimi? Izohda yozing."
+  }
+ ],
+ "caption": "Banan juda ozgina radioaktiv. Lekin qo‘rqmang — bu mutlaqo xavfsiz.\n\nBananda kaliy ko‘p, tabiiy kaliyning juda kichik qismi radioaktiv — miqdor mutlaqo xavfsiz.\n\n👇 Banan yoqadimi? Izohda yozing.\n\n#bilasizmi #qiziqarli #faktlar #banan",
+ "id": "094-y-banan-kaliy"
+}

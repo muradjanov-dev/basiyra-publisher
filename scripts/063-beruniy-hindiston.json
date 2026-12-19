@@ -1,0 +1,64 @@
+{
+ "series": "Bizning olimlar",
+ "title": [
+  "BERUNIY HINDISTONNI",
+  "QANDAY O‘RGANGAN?"
+ ],
+ "theme": "desert",
+ "cover": {
+  "text": [
+   "BEGONA TILNI",
+   "O‘RGANIB",
+   "KITOB YOZGAN"
+  ],
+  "icons": [
+   "📖",
+   "🗺️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Ming yil oldin bir olim boshqa xalqni tushunish uchun uning tilini o‘rganishga qaror qildi.",
+   "icons": [
+    "📖",
+    "🗺️"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bu — Abu Rayhon Beruniy. U Hindistonga borib, sanskrit tilini o‘rgandi.",
+   "icons": [
+    "👳",
+    "📜"
+   ],
+   "label": "Abu Rayhon\nBeruniy"
+  },
+  {
+   "type": "big",
+   "say": "Natijada “Hindiston” nomli katta kitob yozdi: hind falsafasi, fani, urf-odatlari va kalendari haqida.",
+   "text": "«Hindiston» —\nbutun bir xalq\nensiklopediyasi",
+   "act": {
+    "type": "write",
+    "icon": "✒️"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Uning usuli ajoyib edi: boshqa xalqni kamsitmasdan, uning o‘z manbalari orqali tushunishga harakat qildi.",
+   "text": "Tanqid emas —\ntushunish"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📖"
+   ],
+   "text": "Siz qaysi tilni\no‘rganmoqchisiz?",
+   "say": "Siz qaysi tilni o‘rganmoqchisiz? Izohda yozing."
+  }
+ ],
+ "caption": "Ming yil oldin bir olim boshqa xalqni tushunish uchun uning tilini o‘rganishga qaror qildi.\n\nBeruniy sanskrit tilini o‘rganib, «Hindiston» asarini yozgan — boshqa xalqni uning manbalari orqali tushunish namunasi.\n\n👇 Siz qaysi tilni o‘rganmoqchisiz? Izohda yozing.\n\n#bizningolimlar #tarix #ilm #oʻzbekiston #beruniy",
+ "id": "063-beruniy-hindiston"
+}

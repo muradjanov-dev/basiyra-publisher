@@ -1,0 +1,61 @@
+{
+ "series": "Hayvonlar dunyosi",
+ "title": [
+  "FIL OYOQLARI BILAN",
+  "ESHITADI"
+ ],
+ "theme": "desert",
+ "cover": {
+  "text": [
+   "OYOQ",
+   "ORQALI",
+   "XABAR"
+  ],
+  "icons": [
+   "🐘",
+   "👂"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Fillar bir-birining “ovozini” oyoqlari orqali ham sezadi.",
+   "icons": [
+    "🐘",
+    "👂"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Fillar biz eshitmaydigan juda past ovozda gumburlaydi.",
+   "text": "Past chastotali\ngumburlash",
+   "act": {
+    "type": "beam",
+    "icon": "🐘",
+    "target": "🐘"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Bu tovush yer bo‘ylab tebranish bo‘lib, kilometrlab masofaga tarqaladi.",
+   "text": "Yer orqali\nuzoqqa\ntarqaladi"
+  },
+  {
+   "type": "big",
+   "say": "Olimlarning fikricha, fillar oyoq tagidagi sezgir hujayralar orqali bu tebranishni sezadi.",
+   "text": "Oyoq tagidagi\nsezgir\nhujayralar"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🐘"
+   ],
+   "text": "Fil haqida yana nimani\nbilasiz?",
+   "say": "Fil haqida yana nimani bilasiz? Izohda yozing."
+  }
+ ],
+ "caption": "Fillar bir-birining “ovozini” oyoqlari orqali ham sezadi.\n\nFillar past chastotali tovushlarni yer tebranishi orqali sezishi mumkin.\n\n👇 Fil haqida yana nimani bilasiz? Izohda yozing.\n\n#hayvonlar #tabiat #bilasizmi #fil",
+ "id": "067-fil-oyoq"
+}

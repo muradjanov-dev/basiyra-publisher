@@ -1,0 +1,60 @@
+{
+ "series": "Hikmat durdonalari",
+ "title": [
+  "SABR TAGI —",
+  "SARIQ OLTIN"
+ ],
+ "theme": "desert",
+ "cover": {
+  "text": [
+   "SABR",
+   "ACHCHIQ,",
+   "MEVASI SHIRIN"
+  ],
+  "icons": [
+   "⏳",
+   "🥇"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "O‘zbek xalq maqoli: “Sabr tagi — sariq oltin”.",
+   "icons": [
+    "⏳",
+    "🥇"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Sabr — shunchaki kutish emas. Bu — kutayotganda ham ishni davom ettirish.",
+   "text": "Sabr —\nkutish\nemas"
+  },
+  {
+   "type": "big",
+   "say": "Urug‘ ekkan dehqon ertasiga meva kutmaydi. U har kuni suv quyadi va ishonadi.",
+   "text": "Urug‘ —\ndaraxt —\nmeva",
+   "act": {
+    "type": "grow",
+    "icon": "🌳"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Hayotdagi eng qimmat narsalar — bilim, do‘stlik, mahorat — sabr bilan pishadi.",
+   "text": "Eng shirin\nmeva — sabr\nbilan pishadi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "⏳"
+   ],
+   "text": "Siz nimani sabr bilan\nkutyapsiz?",
+   "say": "Siz nimani sabr bilan kutyapsiz? Izohda yozing."
+  }
+ ],
+ "caption": "O‘zbek xalq maqoli: “Sabr tagi — sariq oltin”.\n\n«Sabr tagi — sariq oltin» (xalq maqoli): eng qimmat narsalar sabr bilan pishadi.\n\n👇 Siz nimani sabr bilan kutyapsiz? Izohda yozing.\n\n#hikmat #tasavvuf #adabiyot #maʼnaviyat #maqol #sabr",
+ "id": "139-h-sabr"
+}

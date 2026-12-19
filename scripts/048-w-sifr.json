@@ -1,0 +1,65 @@
+{
+ "series": "So‘zlar tarixi",
+ "title": [
+  "«SIFR» VA «NOL»",
+  "TARIXI"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "«SIFR» —",
+   "BO‘SHLIK",
+   "DEGANI"
+  ],
+  "icons": [
+   "0️⃣",
+   "📜"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Matematikadagi eng muhim kashfiyotlardan biri — nol. Uning nomi ham uzoq tarixga ega.",
+   "icons": [
+    "0️⃣",
+    "📜"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Hind olimlari uni “shunya” — bo‘shlik deb atashgan.",
+   "icons": [
+    "🇮🇳"
+   ],
+   "label": "Sanskrit:\n«shunya»"
+  },
+  {
+   "type": "big",
+   "say": "Arab olimlari buni “sifr”, ya’ni bo‘sh deb tarjima qilishgan.",
+   "text": "Arabcha —\n«sifr»",
+   "act": {
+    "type": "travel",
+    "icon": "📜",
+    "from": "Hindiston",
+    "to": "Bag‘dod"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Yevropada bu so‘z “zero” va “cifra”, ya’ni raqam so‘zlariga aylangan.",
+   "text": "«Zero» va «cifra»\nham shundan"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "0️⃣"
+   ],
+   "text": "Nol bo‘lmaganda dunyo\nqanday bo‘lardi?",
+   "say": "Nol bo‘lmaganda dunyo qanday bo‘lardi? Izohda yozing."
+  }
+ ],
+ "caption": "Matematikadagi eng muhim kashfiyotlardan biri — nol. Uning nomi ham uzoq tarixga ega.\n\n«Sifr» arabchada «bo‘sh» degani; u sanskritdagi «shunya»dan tarjima. «Zero» va «cifra» ham shundan.\n\n👇 Nol bo‘lmaganda dunyo qanday bo‘lardi? Izohda yozing.\n\n#sozlartarixi #til #bilasizmi #nol #matematika",
+ "id": "048-w-sifr"
+}

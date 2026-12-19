@@ -1,0 +1,65 @@
+{
+ "series": "Koinot sirlari",
+ "title": [
+  "YUPITERDAGI",
+  "QIZIL DOG‘"
+ ],
+ "theme": "space",
+ "cover": {
+  "text": [
+   "YERDAN",
+   "KATTA",
+   "BO‘RON"
+  ],
+  "icons": [
+   "🪐",
+   "🌀"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Yupiterda kamida bir yuz ellik yildan beri to‘xtamayotgan ulkan bo‘ron bor.",
+   "icons": [
+    "🪐",
+    "🌀"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "U “Katta Qizil Dog‘” deb ataladi. Uni teleskopda kamida bir yuz ellik yildan beri uzluksiz kuzatishadi.",
+   "icons": [
+    "🔴",
+    "🌀"
+   ],
+   "label": "Katta Qizil Dog‘",
+   "act": {
+    "type": "orbit",
+    "center": "🔴",
+    "icon": "💨"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Bu bo‘ron shunchalik kattaki, ichiga butun Yer sig‘ib ketadi.",
+   "text": "Ichiga butun\nYer sig‘adi"
+  },
+  {
+   "type": "big",
+   "say": "Qizig‘i, so‘nggi yuz yil ichida u sezilarli darajada kichraydi. Olimlar sababini hali o‘rganmoqda.",
+   "text": "Lekin asta\nkichraymoqda"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🪐"
+   ],
+   "text": "Koinotning qaysi sirini\nbilmoqchisiz?",
+   "say": "Koinotning qaysi sirini bilmoqchisiz? Izohda yozing."
+  }
+ ],
+ "caption": "Yupiterda kamida bir yuz ellik yildan beri to‘xtamayotgan ulkan bo‘ron bor.\n\nYupiterning Katta Qizil Dog‘i — Yerdan katta bo‘ron; u asta kichraymoqda.\n\n👇 Koinotning qaysi sirini bilmoqchisiz? Izohda yozing.\n\n#koinot #astronomiya #ilm #bilasizmi #yupiter",
+ "id": "066-yupiter-dog"
+}

@@ -1,0 +1,67 @@
+{
+ "series": "Bizning olimlar",
+ "title": [
+  "ULUG‘BEK MADRASASIDA",
+  "NIMA O‘QITILGAN?"
+ ],
+ "theme": "desert",
+ "cover": {
+  "text": [
+   "MADRASADA",
+   "ASTRONOMIYA",
+   "DARS BO‘LGAN"
+  ],
+  "icons": [
+   "🕌",
+   "⭐"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Samarqanddagi Registon maydonidagi eng qadimiy madrasada nafaqat diniy, balki aniq fanlar ham o‘qitilgan.",
+   "icons": [
+    "🕌",
+    "⭐"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bu — Ulug‘bek madrasasi. U o‘n beshinchi asr boshida qurilgan.",
+   "icons": [
+    "🕌"
+   ],
+   "label": "Ulug‘bek\nmadrasasi"
+  },
+  {
+   "type": "steps",
+   "say": "Bu yerda matematika, astronomiya, falsafa va adabiyot ham o‘qitilgan.",
+   "items": [
+    "Matematika",
+    "Astronomiya",
+    "Falsafa va adabiyot"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Rivoyatlarga ko‘ra, ba’zi darslarni Ulug‘bekning o‘zi ham bergan.",
+   "text": "Ustoz — Ulug‘bekning\no‘zi",
+   "icons": [
+    "👑",
+    "📚"
+   ]
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🕌"
+   ],
+   "text": "Registonga\nborganmisiz?",
+   "say": "Registonga borganmisiz? Izohda yozing."
+  }
+ ],
+ "caption": "Samarqanddagi Registon maydonidagi eng qadimiy madrasada nafaqat diniy, balki aniq fanlar ham o‘qitilgan.\n\nUlug‘bek madrasasida matematika va astronomiya ham o‘qitilgan.\n\n👇 Registonga borganmisiz? Izohda yozing.\n\n#bizningolimlar #tarix #ilm #oʻzbekiston #registon #samarqand",
+ "id": "150-registon-madrasa"
+}

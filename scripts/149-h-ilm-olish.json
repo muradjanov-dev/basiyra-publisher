@@ -1,0 +1,60 @@
+{
+ "series": "Hikmat durdonalari",
+ "title": [
+  "ILM OLISH",
+  "NECHA YOSHGACHA?"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "BESHIKDAN",
+   "QABRGACHA",
+   "ILM IZLA"
+  ],
+  "icons": [
+   "📚",
+   "👶"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Sharqda mashhur bir hikmat bor: “Beshikdan qabrgacha ilm izla”.",
+   "icons": [
+    "📚",
+    "👶"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Ya’ni o‘rganish hech qachon to‘xtamasligi kerak.",
+   "text": "O‘rganish —\numrbod"
+  },
+  {
+   "type": "big",
+   "say": "Rivoyatga ko‘ra, Beruniy vafoti oldidan ham bir masalani so‘rab o‘rgangan.",
+   "text": "Beruniy —\noxirgi\nkunigacha",
+   "act": {
+    "type": "write",
+    "icon": "✒️"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Har kuni bitta yangi narsa — yil oxirida uch yuz oltmish beshta yangi bilim.",
+   "text": "Bugun nima\no‘rgandingiz?"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📚"
+   ],
+   "text": "Bugun nima yangi narsa\no‘rgandingiz?",
+   "say": "Bugun nima yangi narsa o‘rgandingiz? Izohda yozing."
+  }
+ ],
+ "caption": "Sharqda mashhur bir hikmat bor: “Beshikdan qabrgacha ilm izla”.\n\n«Beshikdan qabrgacha ilm izla» — o‘rganish umrbod davom etadi.\n\n👇 Bugun nima yangi narsa o‘rgandingiz? Izohda yozing.\n\n#hikmat #tasavvuf #adabiyot #maʼnaviyat #ilm",
+ "id": "149-h-ilm-olish"
+}

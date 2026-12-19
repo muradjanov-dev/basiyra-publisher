@@ -1,0 +1,65 @@
+{
+ "series": "Koinot sirlari",
+ "title": [
+  "MARSDA",
+  "QUYOSH KO‘K BOTADI"
+ ],
+ "theme": "dusk",
+ "cover": {
+  "text": [
+   "MARSDA",
+   "SHAFAQ",
+   "KO‘K RANGDA"
+  ],
+  "icons": [
+   "🔴",
+   "🌅"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Yerda quyosh qizil botadi. Marsda esa shafaq ko‘k rangda bo‘ladi.",
+   "icons": [
+    "🔴",
+    "🌅"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Buni Marsdagi robotlar suratga olgan.",
+   "icons": [
+    "🤖",
+    "📸"
+   ],
+   "label": "Marsoxod suratlari"
+  },
+  {
+   "type": "big",
+   "say": "Mars havosidagi mayda chang zarralari quyosh nurining ko‘k qismini quyosh atrofida to‘playdi.",
+   "text": "Mayda chang\nko‘k nurni\noldinga sochadi",
+   "act": {
+    "type": "beam",
+    "icon": "☀️",
+    "target": "🔵"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Qizig‘i shundaki, Marsda kunduzgi osmon sarg‘ish-qo‘ng‘ir, shafaq esa ko‘kimtir bo‘ladi — Yerdagining teskarisi.",
+   "text": "Kunduzi\nosmon esa\nsarg‘ish"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🔴"
+   ],
+   "text": "Marsga sayohat qilgan\nbo‘larmidingiz?",
+   "say": "Marsga sayohat qilgan bo‘larmidingiz? Izohda yozing."
+  }
+ ],
+ "caption": "Yerda quyosh qizil botadi. Marsda esa shafaq ko‘k rangda bo‘ladi.\n\nMarsda kunduzi osmon sarg‘ish, quyosh botishi esa ko‘kimtir — Yerdagining teskarisi.\n\n👇 Marsga sayohat qilgan bo‘larmidingiz? Izohda yozing.\n\n#koinot #astronomiya #ilm #bilasizmi #mars",
+ "id": "088-mars-kok-shafaq"
+}

@@ -1,0 +1,57 @@
+{
+ "series": "Jumboq",
+ "title": [
+  "2 OTA, 2 O‘G‘IL",
+  "VA 3 TA BALIQ"
+ ],
+ "theme": "sea",
+ "cover": {
+  "text": [
+   "4 KISHI?",
+   "YO‘Q —",
+   "3 KISHI!"
+  ],
+  "icons": [
+   "🎣",
+   "🧩"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Ikki ota va ikki o‘g‘il baliq oviga borishdi.",
+   "icons": [
+    "🎣",
+    "🧩"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Ular uchta baliq tutishdi.",
+   "text": "Uchta baliq\ntutishdi",
+   "act": {
+    "type": "count",
+    "icon": "🐟",
+    "n": 3,
+    "text": "3"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Va har biriga bittadan baliq yetdi. Qanday qilib?",
+   "text": "Har biriga\nbittadan\nyetdi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🎣"
+   ],
+   "text": "Javobingizni\nyozing",
+   "say": "Javobingizni yozing Izohda yozing."
+  }
+ ],
+ "caption": "Ikki ota va ikki o‘g‘il baliq oviga borishdi.\n\nIkki ota va ikki o‘g‘il 3 ta baliq tutdi, har biriga bittadan yetdi. Qanday qilib?\n\n👇 Javobingizni yozing Izohda yozing.\n\n.\n.\n.\n.\n.\nJavob: Ular uch kishi: bobo, ota va nabira. Ota — ham ota, ham o‘g‘il.\n\n#jumboq #mantiq #tafakkur #miya",
+ "id": "154-j-baliq"
+}

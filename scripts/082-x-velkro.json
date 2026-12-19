@@ -1,0 +1,64 @@
+{
+ "series": "Ixtirolar tarixi",
+ "title": [
+  "YOPISHQOQ LENTA",
+  "TIKANDAN O‘RGANILGAN"
+ ],
+ "theme": "forest",
+ "cover": {
+  "text": [
+   "IT JUNIGA",
+   "YOPISHGAN",
+   "TIKAN"
+  ],
+  "icons": [
+   "🌿",
+   "🐕"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Kiyim va oyoq kiyimlardagi yopishqoq lenta tabiatdan nusxa olingan.",
+   "icons": [
+    "🌿",
+    "🐕"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Shveytsariyalik muhandis Jorj de Mestral it bilan sayrdan qaytganda junga yopishgan tikanlarni ko‘rdi.",
+   "icons": [
+    "👨‍🔬",
+    "🐕"
+   ],
+   "label": "Jorj de Mestral"
+  },
+  {
+   "type": "big",
+   "say": "Mikroskopda tikanlarning uchida mayda ilmoqlar borligini ko‘rdi.",
+   "text": "Mikroskopda —\nmayda\nilmoqlar",
+   "act": {
+    "type": "think",
+    "icon": "🔬"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Bir tomonda ilmoqlar, ikkinchisida halqalar — shunday qilib mashhur yopishqoq lenta paydo bo‘ldi.",
+   "text": "Ilmoq + halqa =\nyopishqoq lenta"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🌿"
+   ],
+   "text": "Tabiatdan yana nimani\no‘rganish mumkin?",
+   "say": "Tabiatdan yana nimani o‘rganish mumkin? Izohda yozing."
+  }
+ ],
+ "caption": "Kiyim va oyoq kiyimlardagi yopishqoq lenta tabiatdan nusxa olingan.\n\nYopishqoq lentani Jorj de Mestral it juniga yopishgan tikanlarning ilmoqlaridan o‘rganib yaratgan.\n\n👇 Tabiatdan yana nimani o‘rganish mumkin? Izohda yozing.\n\n#ixtirolar #tarix #ilm #bionika",
+ "id": "082-x-velkro"
+}

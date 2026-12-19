@@ -1,0 +1,66 @@
+{
+ "series": "So‘zlar tarixi",
+ "title": [
+  "«KIOSK» SO‘ZI",
+  "QAYERDAN?"
+ ],
+ "theme": "desert",
+ "cover": {
+  "text": [
+   "KIOSK —",
+   "BOG‘DAGI",
+   "SHIYPON"
+  ],
+  "icons": [
+   "🏪",
+   "📜"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Ko‘chadagi kichik do‘kon — “kiosk”ning nomi saroy bog‘idan kelgan.",
+   "icons": [
+    "🏪",
+    "📜"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Fors tilida “kushk” — bog‘dagi shiypon yoki kichik qasr degani.",
+   "icons": [
+    "🏛️",
+    "🌳"
+   ],
+   "label": "Forscha «kushk»"
+  },
+  {
+   "type": "big",
+   "say": "Turk tilida u “köşk” bo‘lib, bog‘dagi ochiq ayvonni bildirgan.",
+   "text": "Turkchada —\n«köşk»",
+   "act": {
+    "type": "travel",
+    "icon": "🏛️",
+    "from": "Fors",
+    "to": "Yevropa"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Yevropada esa so‘z ko‘chadagi kichik do‘konni anglata boshladi.",
+   "text": "Yevropada —\nkichik do‘kon"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🏪"
+   ],
+   "text": "Bu so‘zning tarixini\nbilarmidingiz?",
+   "say": "Bu so‘zning tarixini bilarmidingiz? Izohda yozing."
+  }
+ ],
+ "caption": "Ko‘chadagi kichik do‘kon — “kiosk”ning nomi saroy bog‘idan kelgan.\n\n«Kiosk» forscha «kushk» (bog‘dagi shiypon) va turkcha «köşk»dan kelgan.\n\n👇 Bu so‘zning tarixini bilarmidingiz? Izohda yozing.\n\n#sozlartarixi #til #bilasizmi #kiosk",
+ "id": "103-w-kiosk"
+}

@@ -1,0 +1,70 @@
+{
+ "series": "Bolaga tushuntirgandek",
+ "title": [
+  "NEGA DENGIZ",
+  "SHO‘R?"
+ ],
+ "theme": "sea",
+ "cover": {
+  "text": [
+   "DARYOLAR CHUCHUK",
+   "DENGIZ ESA",
+   "SHO‘R. NEGA?"
+  ],
+  "icons": [
+   "🌊",
+   "🧂"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Daryolar chuchuk suv olib keladi. Unda nega dengiz sho‘r?",
+   "icons": [
+    "🌊",
+    "🧂"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Yomg‘ir tog‘ va toshlardan juda oz miqdorda tuz va minerallarni yuvib, daryolarga olib tushadi.",
+   "icons": [
+    "⛰️",
+    "💧"
+   ],
+   "label": "Yomg‘ir toshlarni\nyuvadi",
+   "act": {
+    "type": "fall",
+    "icon": "💧"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Daryolar bu tuzni minglab yillar davomida dengizga tashiydi.",
+   "text": "Daryo tuzni\ndengizga\nolib boradi",
+   "act": {
+    "type": "travel",
+    "icon": "🧂",
+    "from": "tog‘",
+    "to": "dengiz"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Dengiz suvi quyoshda bug‘lanib uchib ketadi, tuz esa qoladi. Shunday qilib dengiz asta-sekin sho‘r bo‘lib qolgan.",
+   "text": "Suv bug‘lanadi —\ntuz qoladi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🌊"
+   ],
+   "text": "Dengizda cho‘milganmisiz?",
+   "say": "Dengizda cho‘milganmisiz? Izohda yozing."
+  }
+ ],
+ "caption": "Daryolar chuchuk suv olib keladi. Unda nega dengiz sho‘r?\n\nYomg‘ir toshlardan tuzni yuvadi, daryolar uni dengizga olib boradi, suv bug‘lanadi — tuz qoladi.\n\n👇 Dengizda cho‘milganmisiz? Izohda yozing.\n\n#soddatilda #ilm #fan #bolalar",
+ "id": "042-dengiz-shor"
+}

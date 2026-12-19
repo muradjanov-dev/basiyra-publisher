@@ -1,0 +1,61 @@
+{
+ "series": "Hikmat durdonalari",
+ "title": [
+  "AFANDINING",
+  "QOZONI TUG‘DI"
+ ],
+ "theme": "desk",
+ "cover": {
+  "text": [
+   "QOZON TUG‘SA —",
+   "O‘LISHI",
+   "HAM MUMKIN"
+  ],
+  "icons": [
+   "🍲",
+   "😄"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Nasriddin Afandi qo‘shnisidan qozon qarzga oldi. Keyin esa g‘aroyib voqea yuz berdi.",
+   "icons": [
+    "🍲",
+    "😄"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Afandi qozonni ichiga kichik qozoncha solib qaytardi: “Qozoningiz tug‘di”, dedi. Qo‘shni xursand bo‘lib oldi.",
+   "text": "Qozon\n«tug‘di»",
+   "act": {
+    "type": "split",
+    "icon": "🍲",
+    "n": 2
+   }
+  },
+  {
+   "type": "big",
+   "say": "Keyingi safar Afandi qozonni qaytarmadi: “Qozoningiz o‘lib qoldi”, dedi.",
+   "text": "Qozon\n«o‘ldi»"
+  },
+  {
+   "type": "big",
+   "say": "Qo‘shni “qozon o‘ladimi?” deb ajablandi. Afandi javob berdi: “Tug‘ishiga ishondingiz-ku, o‘limiga nega ishonmaysiz?”",
+   "text": "Tug‘ishiga ishongan —\no‘limiga ham\nishonadi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🍲"
+   ],
+   "text": "Afandining qaysi latifasini\nyaxshi ko‘rasiz?",
+   "say": "Afandining qaysi latifasini yaxshi ko‘rasiz? Izohda yozing."
+  }
+ ],
+ "caption": "Nasriddin Afandi qo‘shnisidan qozon qarzga oldi. Keyin esa g‘aroyib voqea yuz berdi.\n\nAfandi latifasi: qozon «tug‘ishiga» ishongan qo‘shni uning «o‘lishiga» ham ishonishi kerak edi.\n\n👇 Afandining qaysi latifasini yaxshi ko‘rasiz? Izohda yozing.\n\n#hikmat #tasavvuf #adabiyot #maʼnaviyat #afandi #latifa",
+ "id": "084-h-afandi-qozon"
+}

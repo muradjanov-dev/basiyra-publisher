@@ -1,0 +1,66 @@
+{
+ "series": "Hayvonlar dunyosi",
+ "title": [
+  "TUYAQUSHNING",
+  "KO‘ZI MIYASIDAN KATTA"
+ ],
+ "theme": "desert",
+ "cover": {
+  "text": [
+   "KO‘ZI",
+   "MIYASIDAN",
+   "KATTA!"
+  ],
+  "icons": [
+   "🦤",
+   "👁️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Tuyaqushning ko‘zi uning miyasidan kattaroq.",
+   "icons": [
+    "🦤",
+    "👁️"
+   ]
+  },
+  {
+   "type": "number",
+   "say": "Uning ko‘zi taxminan besh santimetr — quruqlikdagi hayvonlar orasida eng kattalaridan biri.",
+   "value": 5,
+   "unit": "sm",
+   "label": "Tuyaqush ko‘zining taxminiy diametri",
+   "icon": "👁️",
+   "prefix": "~"
+  },
+  {
+   "type": "big",
+   "say": "Katta ko‘z ochiq dalada yirtqichni juda uzoqdan ko‘rishga yordam beradi.",
+   "text": "Uzoqdan\nxavfni\nko‘radi"
+  },
+  {
+   "type": "big",
+   "say": "Xavfni sezsa, tuyaqush soatiga yetmish kilometrgacha tezlikda yugura oladi.",
+   "text": "Yugurishda\nham chempion",
+   "act": {
+    "type": "travel",
+    "icon": "🦤",
+    "from": "",
+    "to": ""
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🦤"
+   ],
+   "text": "Eng tez qush qaysi\ndeb o‘ylaysiz?",
+   "say": "Eng tez qush qaysi deb o‘ylaysiz? Izohda yozing."
+  }
+ ],
+ "caption": "Tuyaqushning ko‘zi uning miyasidan kattaroq.\n\nTuyaqushning ko‘zi (~5 sm) miyasidan katta; u ~70 km/soat tezlikda yugura oladi.\n\n👇 Eng tez qush qaysi deb o‘ylaysiz? Izohda yozing.\n\n#hayvonlar #tabiat #bilasizmi #tuyaqush",
+ "id": "111-tuyaqush-koz"
+}

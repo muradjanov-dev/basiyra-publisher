@@ -1,0 +1,66 @@
+{
+ "series": "Bizning olimlar",
+ "title": [
+  "IMOM BUXORIY",
+  "QANDAY TANLAGAN?"
+ ],
+ "theme": "desk",
+ "cover": {
+  "text": [
+   "600 MING",
+   "RIVOYATDAN",
+   "SARALAGAN"
+  ],
+  "icons": [
+   "📜",
+   "🔍"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Rivoyatlarga ko‘ra, bir olim olti yuz ming rivoyatni o‘rganib, ulardan eng ishonchlilarini saralagan.",
+   "icons": [
+    "📜",
+    "🔍"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bu — Buxoroda tug‘ilgan Imom Buxoriy. U ilm izlab ko‘plab shaharlarni kezgan.",
+   "icons": [
+    "👳",
+    "🐫"
+   ],
+   "label": "Imom Buxoriy",
+   "act": {
+    "type": "travel",
+    "icon": "🐫",
+    "from": "Buxoro",
+    "to": "Makka"
+   }
+  },
+  {
+   "type": "big",
+   "say": "U har bir rivoyatni kimdan kimga o‘tganini, roviylarning ishonchliligini sinchiklab tekshirgan.",
+   "text": "Har bir rivoyatni\nzanjiri bilan\ntekshirgan"
+  },
+  {
+   "type": "big",
+   "say": "Uning usuli bugun ham muhim saboq beradi: har bir xabarni manbasi bilan tekshirish kerak.",
+   "text": "Ishonch —\ntekshirishdan\nboshlanadi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📜"
+   ],
+   "text": "Xabarni tarqatishdan oldin\ntekshirasizmi?",
+   "say": "Xabarni tarqatishdan oldin tekshirasizmi? Izohda yozing."
+  }
+ ],
+ "caption": "Rivoyatlarga ko‘ra, bir olim olti yuz ming rivoyatni o‘rganib, ulardan eng ishonchlilarini saralagan.\n\nRivoyatlarga ko‘ra, Imom Buxoriy 600 ming rivoyatni o‘rganib, eng ishonchlilarini saralagan.\n\n👇 Xabarni tarqatishdan oldin tekshirasizmi? Izohda yozing.\n\n#bizningolimlar #tarix #ilm #oʻzbekiston #imombuxoriy #buxoro",
+ "id": "118-buxoriy-hadis"
+}

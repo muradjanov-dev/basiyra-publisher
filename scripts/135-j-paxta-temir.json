@@ -1,0 +1,66 @@
+{
+ "series": "Jumboq",
+ "title": [
+  "QAYSI OG‘IRROQ?",
+  ""
+ ],
+ "theme": "desk",
+ "cover": {
+  "text": [
+   "1 KG PAXTA",
+   "YOKI",
+   "1 KG TEMIR?"
+  ],
+  "icons": [
+   "⚖️",
+   "🧩"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Eng eski jumboqlardan biri. Lekin ko‘pchilik hamon adashadi.",
+   "icons": [
+    "⚖️",
+    "🧩"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Bir tomonda bir kilogramm paxta.",
+   "text": "1 kg paxta",
+   "icons": [
+    "☁️"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Ikkinchi tomonda bir kilogramm temir.",
+   "text": "1 kg temir",
+   "icons": [
+    "🔩"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Qaysi biri og‘irroq?",
+   "text": "Qaysi biri\nog‘irroq?",
+   "act": {
+    "type": "think",
+    "icon": "⚖️"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "⚖️"
+   ],
+   "text": "Javobingizni\nyozing",
+   "say": "Javobingizni yozing Izohda yozing."
+  }
+ ],
+ "caption": "Eng eski jumboqlardan biri. Lekin ko‘pchilik hamon adashadi.\n\n1 kg paxta yoki 1 kg temir — qaysi biri og‘irroq?\n\n👇 Javobingizni yozing Izohda yozing.\n\n.\n.\n.\n.\n.\nJavob: Teng — ikkalasi ham 1 kg. Faqat paxta ko‘proq joy egallaydi.\n\n#jumboq #mantiq #tafakkur #miya",
+ "id": "135-j-paxta-temir"
+}

@@ -1,0 +1,65 @@
+{
+ "series": "Bilasizmi?",
+ "title": [
+  "EYNSHTEYNSIZ",
+  "GPS ADASHAR EDI"
+ ],
+ "theme": "space",
+ "cover": {
+  "text": [
+   "KOSMOSDA",
+   "VAQT",
+   "BOSHQACHA O‘TADI"
+  ],
+  "icons": [
+   "🛰️",
+   "⏱️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Agar Eynshteyn nazariyasi hisobga olinmaganda, telefoningizdagi xarita har kuni kilometrlab adashar edi.",
+   "icons": [
+    "🛰️",
+    "⏱️"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Sun’iy yo‘ldoshlardagi soatlar Yerdagidan biroz boshqacha tezlikda yuradi.",
+   "text": "Yo‘ldoshdagi\nsoat tezroq\nyuradi"
+  },
+  {
+   "type": "number",
+   "say": "Bu farq kuniga taxminan o‘ttiz sakkiz mikrosoniya.",
+   "value": 38,
+   "unit": "mikrosoniya / kun",
+   "label": "Yo‘ldosh soatlari farqi (taxminan)",
+   "icon": "⏱️",
+   "prefix": "~"
+  },
+  {
+   "type": "big",
+   "say": "Kichik tuyuladi, lekin tuzatilmasa xatolik kuniga o‘n kilometrgacha yetardi. Shuning uchun soatlar tuzatib turiladi.",
+   "text": "Tuzatilmasa —\nkuniga ~10 km\nxato",
+   "act": {
+    "type": "beam",
+    "icon": "🛰️",
+    "target": "📱"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🛰️"
+   ],
+   "text": "Fizikani yaxshi\nko‘rasizmi?",
+   "say": "Fizikani yaxshi ko‘rasizmi? Izohda yozing."
+  }
+ ],
+ "caption": "Agar Eynshteyn nazariyasi hisobga olinmaganda, telefoningizdagi xarita har kuni kilometrlab adashar edi.\n\nGPS soatlari nisbiylik tufayli kuniga ~38 mikrosoniyaga farq qiladi — tuzatilmasa xato kuniga ~10 km bo‘lardi.\n\n👇 Fizikani yaxshi ko‘rasizmi? Izohda yozing.\n\n#bilasizmi #qiziqarli #faktlar #eynshteyn",
+ "id": "105-y-gps-nisbiylik"
+}

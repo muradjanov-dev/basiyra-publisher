@@ -1,0 +1,64 @@
+{
+ "series": "Bolaga tushuntirgandek",
+ "title": [
+  "MIKROTO‘LQINLI PECH",
+  "QANDAY ISITADI?"
+ ],
+ "theme": "lab",
+ "cover": {
+  "text": [
+   "OVQAT",
+   "ICHIDAN",
+   "QIZIYDI"
+  ],
+  "icons": [
+   "🍲",
+   "⚡"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Mikroto‘lqinli pechda olov ham, issiq tepa ham yo‘q. Unda ovqat qanday qiziydi?",
+   "icons": [
+    "🍲",
+    "⚡"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Pech ichida ko‘zga ko‘rinmas mikroto‘lqinlar tarqaladi.",
+   "text": "Ko‘rinmas\nto‘lqinlar",
+   "act": {
+    "type": "beam",
+    "icon": "📡",
+    "target": "🍲"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Bu to‘lqinlar ovqatdagi suv zarralarini juda tez tebrantiradi.",
+   "text": "Suv zarralari\ntebranadi"
+  },
+  {
+   "type": "big",
+   "say": "Zarralar bir-biriga ishqalanib qiziydi. Qo‘llaringni ishqalasang ham shunday iliq bo‘ladi.",
+   "text": "Ishqalanish —\nissiqlik",
+   "icons": [
+    "🙌"
+   ]
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🍲"
+   ],
+   "text": "Qo‘llaringizni ishqalab\nko‘ring — iliqmi?",
+   "say": "Qo‘llaringizni ishqalab ko‘ring — iliqmi? Izohda yozing."
+  }
+ ],
+ "caption": "Mikroto‘lqinli pechda olov ham, issiq tepa ham yo‘q. Unda ovqat qanday qiziydi?\n\nMikroto‘lqinlar ovqatdagi suv zarralarini tebrantiradi, ular ishqalanib qiziydi.\n\n👇 Qo‘llaringizni ishqalab ko‘ring — iliqmi? Izohda yozing.\n\n#soddatilda #ilm #fan #bolalar",
+ "id": "119-mikroto-lqin"
+}

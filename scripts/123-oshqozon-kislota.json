@@ -1,0 +1,60 @@
+{
+ "series": "Inson tanasi",
+ "title": [
+  "OSHQOZONING",
+  "O‘ZINI NEGA HAZM QILMAYDI?"
+ ],
+ "theme": "lab",
+ "cover": {
+  "text": [
+   "KUCHLI KISLOTA",
+   "VA HIMOYA",
+   "QATLAMI"
+  ],
+  "icons": [
+   "🫃",
+   "🧪"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Oshqozonda shunchalik kuchli kislota borki, u ovqatni parchalaydi. Lekin oshqozonning o‘zi nega erib ketmaydi?",
+   "icons": [
+    "🫃",
+    "🧪"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Oshqozon devorlari qalin shilliq qatlam bilan qoplangan.",
+   "text": "Shilliq\nhimoya qatlami",
+   "act": {
+    "type": "build",
+    "icon": "🛡️"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Bu himoya qatlami va uning ostidagi hujayralar doimiy ravishda yangilanib turadi.",
+   "text": "Qatlam doim\nyangilanadi"
+  },
+  {
+   "type": "big",
+   "say": "Tanamiz har kuni o‘zini o‘zi ta’mirlaydigan ajoyib zavodga o‘xshaydi.",
+   "text": "Tanamiz —\nmukammal\nzavod"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🫃"
+   ],
+   "text": "Tanangiz haqida yana\nnimani bilmoqchisiz?",
+   "say": "Tanangiz haqida yana nimani bilmoqchisiz? Izohda yozing."
+  }
+ ],
+ "caption": "Oshqozonda shunchalik kuchli kislota borki, u ovqatni parchalaydi. Lekin oshqozonning o‘zi nega erib ketmaydi?\n\nOshqozon devori shilliq himoya qatlami bilan qoplangan va doimiy yangilanadi.\n\n👇 Tanangiz haqida yana nimani bilmoqchisiz? Izohda yozing.\n\n#insontanasi #ilm #bilasizmi",
+ "id": "123-oshqozon-kislota"
+}

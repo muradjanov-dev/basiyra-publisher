@@ -1,0 +1,63 @@
+{
+ "series": "Koinot sirlari",
+ "title": [
+  "QUYOSH YERDAN",
+  "QANCHA KATTA?"
+ ],
+ "theme": "space",
+ "cover": {
+  "text": [
+   "QUYOSHGA",
+   "1 MILLION YER",
+   "SIG‘ADI"
+  ],
+  "icons": [
+   "☀️",
+   "🌍"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Agar Quyosh ichi bo‘sh shar bo‘lsa, unga taxminan bir million Yer sig‘ar edi.",
+   "icons": [
+    "☀️",
+    "🌍"
+   ]
+  },
+  {
+   "type": "number",
+   "say": "Quyoshning diametri Yernikidan bir yuz to‘qqiz barobar katta.",
+   "value": 109,
+   "unit": "barobar",
+   "label": "Quyosh diametri Yernikidan shuncha katta",
+   "icon": "☀️"
+  },
+  {
+   "type": "big",
+   "say": "Hajmda esa farq yanada katta: taxminan bir million barobar.",
+   "text": "Hajmi —\nmillion\nbarobar",
+   "act": {
+    "type": "grow",
+    "icon": "☀️"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Eng qizig‘i, Quyosh koinotdagi o‘rtacha bir yulduz. Undan yuzlab marta kattalari ham bor.",
+   "text": "Lekin u —\noddiy yulduz"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "☀️"
+   ],
+   "text": "Eng katta yulduz qaysi\ndeb o‘ylaysiz?",
+   "say": "Eng katta yulduz qaysi deb o‘ylaysiz? Izohda yozing."
+  }
+ ],
+ "caption": "Agar Quyosh ichi bo‘sh shar bo‘lsa, unga taxminan bir million Yer sig‘ar edi.\n\nQuyosh diametri Yernikidan 109 barobar, hajmi ~1 million barobar katta.\n\n👇 Eng katta yulduz qaysi deb o‘ylaysiz? Izohda yozing.\n\n#koinot #astronomiya #ilm #bilasizmi #quyosh",
+ "id": "055-quyosh-109"
+}

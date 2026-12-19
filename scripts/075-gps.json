@@ -1,0 +1,68 @@
+{
+ "series": "Bolaga tushuntirgandek",
+ "title": [
+  "TELEFON QAYERDALIGINGNI",
+  "QANDAY BILADI?"
+ ],
+ "theme": "space",
+ "cover": {
+  "text": [
+   "4 TA",
+   "SUN’IY YO‘LDOSH",
+   "SENI TOPADI"
+  ],
+  "icons": [
+   "📱",
+   "🛰️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Xaritani ochsang, telefon qayerda turganingni bir zumda ko‘rsatadi. U buni qayerdan biladi?",
+   "icons": [
+    "📱",
+    "🛰️"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Osmonda aylanayotgan sun’iy yo‘ldoshlar doimiy ravishda aniq vaqt signalini yuborib turadi.",
+   "icons": [
+    "🛰️",
+    "⏱️"
+   ],
+   "label": "Yo‘ldoshlar vaqt\nsignali yuboradi",
+   "act": {
+    "type": "beam",
+    "icon": "🛰️",
+    "target": "📱"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Telefon signal qancha vaqtda kelganini o‘lchaydi va har bir yo‘ldoshgacha masofani hisoblaydi.",
+   "text": "Signal qancha\nkechiksa — shuncha\nuzoq"
+  },
+  {
+   "type": "number",
+   "say": "Kamida to‘rtta yo‘ldoshdan signal olib, telefon joyingni aniqlaydi.",
+   "value": 4,
+   "unit": "yo‘ldosh",
+   "label": "Aniq joyni topish uchun kamida shuncha kerak",
+   "icon": "🛰️"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📱"
+   ],
+   "text": "Xaritasiz yo‘l topa\nolasizmi?",
+   "say": "Xaritasiz yo‘l topa olasizmi? Izohda yozing."
+  }
+ ],
+ "caption": "Xaritani ochsang, telefon qayerda turganingni bir zumda ko‘rsatadi. U buni qayerdan biladi?\n\nTelefon kamida 4 ta sun’iy yo‘ldosh signalining kechikishini o‘lchab, joyingizni topadi.\n\n👇 Xaritasiz yo‘l topa olasizmi? Izohda yozing.\n\n#soddatilda #ilm #fan #bolalar",
+ "id": "075-gps"
+}

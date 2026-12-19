@@ -1,0 +1,65 @@
+{
+ "series": "Koinot sirlari",
+ "title": [
+  "OY BIZDAN",
+  "QOCHYAPTI"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "HAR YILI",
+   "3,8 SM",
+   "UZOQROQ"
+  ],
+  "icons": [
+   "🌙",
+   "📏"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Oy har yili bizdan biroz uzoqlashmoqda. Buni olimlar lazer bilan o‘lchaydi.",
+   "icons": [
+    "🌙",
+    "📏"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Astronavtlar Oy yuzasida maxsus ko‘zgular qoldirgan. Olimlar ularga Yerdan lazer yuboradi.",
+   "text": "Oyda\nko‘zgular\nqoldirilgan",
+   "act": {
+    "type": "beam",
+    "icon": "🌍",
+    "target": "🌙"
+   }
+  },
+  {
+   "type": "number",
+   "say": "Nur qaytish vaqtidan masofa hisoblanadi: Oy har yili taxminan uch yarim santimetrdan ko‘proq uzoqlashadi.",
+   "value": 3.8,
+   "unit": "sm / yil",
+   "label": "Oyning uzoqlashish tezligi",
+   "icon": "📏",
+   "decimals": 1
+  },
+  {
+   "type": "big",
+   "say": "Bu taxminan tirnog‘ingiz o‘sish tezligiga teng.",
+   "text": "Tirnoq o‘sish\ntezligida"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🌙"
+   ],
+   "text": "Oyni durbin bilan\nko‘rganmisiz?",
+   "say": "Oyni durbin bilan ko‘rganmisiz? Izohda yozing."
+  }
+ ],
+ "caption": "Oy har yili bizdan biroz uzoqlashmoqda. Buni olimlar lazer bilan o‘lchaydi.\n\nOy har yili ~3,8 sm uzoqlashadi — buni Oydagi ko‘zgularga yuborilgan lazer bilan o‘lchashadi.\n\n👇 Oyni durbin bilan ko‘rganmisiz? Izohda yozing.\n\n#koinot #astronomiya #ilm #bilasizmi #oy",
+ "id": "044-oy-uzoqlashyapti"
+}

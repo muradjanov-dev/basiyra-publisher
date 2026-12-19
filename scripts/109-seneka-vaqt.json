@@ -1,0 +1,64 @@
+{
+ "series": "Tafakkur",
+ "title": [
+  "UMR QISQA",
+  "EMASMI?"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "UMR QISQA",
+   "EMAS — BIZ",
+   "ISROF QILAMIZ"
+  ],
+  "icons": [
+   "⏳",
+   "🏛️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Ikki ming yil oldin bir faylasuf shunday degan: umr qisqa emas, biz uning ko‘p qismini isrof qilamiz.",
+   "icons": [
+    "⏳",
+    "🏛️"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bu — Rim faylasufi Seneka. Uning “Umrning qisqaligi haqida” asari shu fikr bilan boshlanadi.",
+   "icons": [
+    "🏛️",
+    "📜"
+   ],
+   "label": "Seneka,\n«Umrning qisqaligi\nhaqida»"
+  },
+  {
+   "type": "big",
+   "say": "U yozadi: odamlar pulini qizg‘anadi, lekin vaqtini hech o‘ylamay boshqalarga beradi.",
+   "text": "Vaqt — yagona\nqaytmaydigan\nboylik",
+   "act": {
+    "type": "fall",
+    "icon": "⏳"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Uning savoli bugun ham dolzarb: bugungi kuningizning qancha qismi sizniki bo‘ldi?",
+   "text": "Bugun\nnimaga\nsarfladingiz?"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "⏳"
+   ],
+   "text": "Bugungi vaqtingiz\nnimaga ketdi?",
+   "say": "Bugungi vaqtingiz nimaga ketdi? Izohda yozing."
+  }
+ ],
+ "caption": "Ikki ming yil oldin bir faylasuf shunday degan: umr qisqa emas, biz uning ko‘p qismini isrof qilamiz.\n\nSeneka: umr qisqa emas — biz uning katta qismini isrof qilamiz.\n\n👇 Bugungi vaqtingiz nimaga ketdi? Izohda yozing.\n\n#tafakkur #hikmat #rivojlanish #seneka #falsafa",
+ "id": "109-seneka-vaqt"
+}

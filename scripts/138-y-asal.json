@@ -1,0 +1,60 @@
+{
+ "series": "Bilasizmi?",
+ "title": [
+  "ASAL BUZILMAYDIMI?",
+  ""
+ ],
+ "theme": "desk",
+ "cover": {
+  "text": [
+   "MINGLAB YIL",
+   "BUZILMAGAN",
+   "ASAL?"
+  ],
+  "icons": [
+   "🍯",
+   "🏺"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "To‘g‘ri saqlangan asal juda uzoq vaqt buzilmaydi. Nega?",
+   "icons": [
+    "🍯",
+    "🏺"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Asalda suv juda kam, shakar esa ko‘p. Mikroblar bunday muhitda yashay olmaydi.",
+   "text": "Suv juda\nkam"
+  },
+  {
+   "type": "big",
+   "say": "Asalarilar asalga maxsus moddalar qo‘shadi, ular ham mikroblarga qarshi kurashadi.",
+   "text": "Tabiiy\nhimoya",
+   "act": {
+    "type": "build",
+    "icon": "🐝"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Arxeologlar qadimiy Misr qabrlarida ham asal solingan idishlar topgan.",
+   "text": "Qadimiy\nqabrlarda ham\ntopilgan"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🍯"
+   ],
+   "text": "Sizga qaysi asal\nyoqadi?",
+   "say": "Sizga qaysi asal yoqadi? Izohda yozing."
+  }
+ ],
+ "caption": "To‘g‘ri saqlangan asal juda uzoq vaqt buzilmaydi. Nega?\n\nAsalda suv kam va shakar ko‘p — mikroblar yashay olmaydi, shuning uchun u uzoq buzilmaydi.\n\n👇 Sizga qaysi asal yoqadi? Izohda yozing.\n\n#bilasizmi #qiziqarli #faktlar #asal",
+ "id": "138-y-asal"
+}

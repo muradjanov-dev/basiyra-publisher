@@ -1,0 +1,67 @@
+{
+ "series": "Bizning olimlar",
+ "title": [
+  "JAMSHID KOSHIY",
+  "PI SONINI QANDAY TOPGAN?"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "170 YIL",
+   "HECH KIM UNI",
+   "ORTDA QOLDIRMADI"
+  ],
+  "icons": [
+   "🔵",
+   "📐"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Olti yuz yil oldin Samarqandda bir olim pi sonini o‘n olti xona aniqlikda hisoblab chiqqan.",
+   "icons": [
+    "🔵",
+    "📐"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bu — G‘iyosiddin Jamshid Koshiy, Ulug‘bek rasadxonasining yetakchi olimlaridan biri.",
+   "icons": [
+    "👳",
+    "🏛️"
+   ],
+   "label": "G‘iyosiddin\nJamshid Koshiy"
+  },
+  {
+   "type": "big",
+   "say": "U aylana ichiga va tashqarisiga tomonlari soni juda ko‘p bo‘lgan ko‘pburchaklar chizib hisobladi.",
+   "text": "Aylana ichiga\nko‘pburchak chizdi",
+   "act": {
+    "type": "build",
+    "icon": "📐"
+   }
+  },
+  {
+   "type": "number",
+   "say": "Natija: o‘n olti xona aniq pi soni. Bu rekordni qariyb bir yuz yetmish yil hech kim yangilay olmadi.",
+   "value": 16,
+   "unit": "xona aniqlik",
+   "label": "3,1415926535897932",
+   "icon": "🔵"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🔵"
+   ],
+   "text": "Pi sonining nechta xonasini\nyoddan bilasiz?",
+   "say": "Pi sonining nechta xonasini yoddan bilasiz? Izohda yozing."
+  }
+ ],
+ "caption": "Olti yuz yil oldin Samarqandda bir olim pi sonini o‘n olti xona aniqlikda hisoblab chiqqan.\n\nJamshid Koshiy 1424-yilda pi sonini 16 xona aniqlikda hisoblagan — bu rekord qariyb 170 yil saqlangan.\n\n👇 Pi sonining nechta xonasini yoddan bilasiz? Izohda yozing.\n\n#bizningolimlar #tarix #ilm #oʻzbekiston #koshiy #matematika",
+ "id": "030-koshiy-pi"
+}

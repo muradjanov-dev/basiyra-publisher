@@ -1,0 +1,65 @@
+{
+ "series": "Tafakkur",
+ "title": [
+  "80/20 QOIDASI",
+  "NIMA?"
+ ],
+ "theme": "desk",
+ "cover": {
+  "text": [
+   "20% HARAKAT",
+   "80% NATIJA",
+   "BERADI"
+  ],
+  "icons": [
+   "📊",
+   "🎯"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Bir italyan iqtisodchisi raqamlarni o‘rganib, hayratlanarli qonuniyatni payqagan.",
+   "icons": [
+    "📊",
+    "🎯"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bu — Vilfredo Pareto. U Italiyada yerlarning taxminan sakson foizi aholining yigirma foiziga tegishli ekanini hisoblagan.",
+   "icons": [
+    "🫛",
+    "👨‍🌾"
+   ],
+   "label": "Vilfredo Pareto"
+  },
+  {
+   "type": "big",
+   "say": "Keyinchalik shunga o‘xshash nisbat ko‘p joyda kuzatildi: natijaning katta qismini kichik qism beradi.",
+   "text": "Ko‘p sohada\nshunga o‘xshash\nnisbat",
+   "act": {
+    "type": "split",
+    "icon": "🎯",
+    "n": 5
+   }
+  },
+  {
+   "type": "big",
+   "say": "Saboq: barcha ishga bir xil kuch sarflama. Eng katta natija beradigan oz narsani topib, unga e’tibor qarat.",
+   "text": "Eng muhim\n20% ni top"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📊"
+   ],
+   "text": "Sizning “20 foizingiz”\nqaysi ish?",
+   "say": "Sizning “yigirma foizingiz” qaysi ish? Izohda yozing."
+  }
+ ],
+ "caption": "Bir italyan iqtisodchisi raqamlarni o‘rganib, hayratlanarli qonuniyatni payqagan.\n\nPareto tamoyili: ko‘p hollarda natijaning katta qismini kichik qism beradi (aniq qonun emas, kuzatish).\n\n👇 Sizning “20 foizingiz” qaysi ish? Izohda yozing.\n\n#tafakkur #hikmat #rivojlanish #pareto #samaradorlik",
+ "id": "087-pareto"
+}

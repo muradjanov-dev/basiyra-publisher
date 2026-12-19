@@ -1,0 +1,67 @@
+{
+ "series": "Jumboq",
+ "title": [
+  "OLMALARNI",
+  "OLIB KETDINGIZ"
+ ],
+ "theme": "forest",
+ "cover": {
+  "text": [
+   "3 TA OLMADAN",
+   "2 TASINI OLSANGIZ",
+   "NECHTA?"
+  ],
+  "icons": [
+   "🍎",
+   "🧩"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Bu bolalar jumbog‘i kattalarni ham chalg‘itadi.",
+   "icons": [
+    "🍎",
+    "🧩"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Savatda uchta olma bor.",
+   "text": "Savatda\n3 ta olma",
+   "icons": [
+    "🍎",
+    "🍎",
+    "🍎"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Siz ikkitasini olib ketdingiz.",
+   "text": "Siz 2 tasini\nolib ketdingiz",
+   "act": {
+    "type": "travel",
+    "icon": "🍎",
+    "from": "",
+    "to": ""
+   }
+  },
+  {
+   "type": "big",
+   "say": "Savol: sizda nechta olma bor?",
+   "text": "Sizda nechta\nolma bor?"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🍎"
+   ],
+   "text": "Javobingizni\nyozing",
+   "say": "Javobingizni yozing Izohda yozing."
+  }
+ ],
+ "caption": "Bu bolalar jumbog‘i kattalarni ham chalg‘itadi.\n\nSavatda 3 ta olma bor, siz 2 tasini olib ketdingiz. Sizda nechta olma bor?\n\n👇 Javobingizni yozing Izohda yozing.\n\n.\n.\n.\n.\n.\nJavob: 2 ta — siz olganingiz. Ko‘pchilik 1 deydi (savatda qolgani).\n\n#jumboq #mantiq #tafakkur #miya",
+ "id": "124-j-olma"
+}

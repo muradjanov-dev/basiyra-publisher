@@ -1,0 +1,65 @@
+{
+ "series": "Bizning olimlar",
+ "title": [
+  "MAHMUD QOSHG‘ARIY",
+  "XARITASI SIRI"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "DUNYO MARKAZI",
+   "QAYERDA",
+   "BO‘LGAN?"
+  ],
+  "icons": [
+   "🗺️",
+   "📖"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Ming yil oldin chizilgan bir xaritada dunyoning markazida Bolosog‘un shahri turadi.",
+   "icons": [
+    "🗺️",
+    "📖"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bu — Mahmud Qoshg‘ariy. U “Devonu lug‘otit turk” — turkiy so‘zlar lug‘atini yozgan.",
+   "icons": [
+    "👳",
+    "📚"
+   ],
+   "label": "Mahmud\nQoshg‘ariy"
+  },
+  {
+   "type": "big",
+   "say": "Lug‘at ichida turkiy xalqlar yashagan yerlar tasvirlangan aylana xarita bor.",
+   "text": "Kitob ichida —\naylana xarita",
+   "act": {
+    "type": "orbit",
+    "center": "📍",
+    "icon": "🐫"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Qoshg‘ariy so‘zlar bilan birga maqollar, she’rlar va urf-odatlarni ham yozib qoldirgan.",
+   "text": "Til — xalqning\nxotirasi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🗺️"
+   ],
+   "text": "Qaysi qadimiy so‘zni\nbilasiz?",
+   "say": "Qaysi qadimiy so‘zni bilasiz? Izohda yozing."
+  }
+ ],
+ "caption": "Ming yil oldin chizilgan bir xaritada dunyoning markazida Bolosog‘un shahri turadi.\n\nMahmud Qoshg‘ariyning «Devonu lug‘otit turk» asarida turkiy yerlar tasvirlangan aylana xarita bor.\n\n👇 Qaysi qadimiy so‘zni bilasiz? Izohda yozing.\n\n#bizningolimlar #tarix #ilm #oʻzbekiston #qoshgariy #til",
+ "id": "107-qoshgariy-xarita"
+}

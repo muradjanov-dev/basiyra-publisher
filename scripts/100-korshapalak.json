@@ -1,0 +1,61 @@
+{
+ "series": "Hayvonlar dunyosi",
+ "title": [
+  "KO‘RSHAPALAK",
+  "QORONG‘IDA QANDAY KO‘RADI?"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "OVOZ BILAN",
+   "KO‘RADIGAN",
+   "HAYVON"
+  ],
+  "icons": [
+   "🦇",
+   "🌑"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Ko‘rshapalak zim-ziyo qorong‘ida ham chivinni ovlay oladi. Qanday qilib?",
+   "icons": [
+    "🦇",
+    "🌑"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "U biz eshitmaydigan juda baland ovozda chiyillaydi.",
+   "text": "Juda baland\nchiyillaydi",
+   "act": {
+    "type": "beam",
+    "icon": "🦇",
+    "target": "🦟"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Ovoz atrofdagi narsalarga urilib qaytadi. Ko‘rshapalak aks-sadoga qarab masofa va shaklni biladi.",
+   "text": "Aks-sadoni\ntinglaydi"
+  },
+  {
+   "type": "big",
+   "say": "Bu usul “exolokatsiya” deb ataladi. Delfinlar ham shundan foydalanadi.",
+   "text": "Bu —\nexolokatsiya"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🦇"
+   ],
+   "text": "Ko‘rshapalakdan\nqo‘rqasizmi?",
+   "say": "Ko‘rshapalakdan qo‘rqasizmi? Izohda yozing."
+  }
+ ],
+ "caption": "Ko‘rshapalak zim-ziyo qorong‘ida ham chivinni ovlay oladi. Qanday qilib?\n\nKo‘rshapalaklar exolokatsiya — o‘z ovozining aks-sadosi bilan yo‘l topadi va ovlaydi.\n\n👇 Ko‘rshapalakdan qo‘rqasizmi? Izohda yozing.\n\n#hayvonlar #tabiat #bilasizmi #korshapalak",
+ "id": "100-korshapalak"
+}

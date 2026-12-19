@@ -1,0 +1,64 @@
+{
+ "series": "Hikmat durdonalari",
+ "title": [
+  "«HIBAT UL-HAQOYIQ»",
+  "NIMA O‘RGATADI?"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "BILIM —",
+   "QORONG‘IDAGI",
+   "CHIROQ"
+  ],
+  "icons": [
+   "📜",
+   "🕯️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Sakkiz yuz yil oldin yashagan bir ko‘zi ojiz shoir bilimni qorong‘idagi chiroqqa o‘xshatgan.",
+   "icons": [
+    "📜",
+    "🕯️"
+   ]
+  },
+  {
+   "type": "icons",
+   "say": "Bu — Ahmad Yugnakiy, “Hibat ul-haqoyiq”, ya’ni “Haqiqatlar tuhfasi” dostoni muallifi.",
+   "icons": [
+    "👳",
+    "📖"
+   ],
+   "label": "Ahmad Yugnakiy"
+  },
+  {
+   "type": "big",
+   "say": "U bilimni insonning yo‘lini yorituvchi chiroq deb ta’riflagan.",
+   "text": "Bilimli inson —\nnurli yo‘l",
+   "act": {
+    "type": "grow",
+    "icon": "🕯️"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Dostonda odob, saxiylik va kamtarlik haqida hikmatlar jamlangan.",
+   "text": "Odob, saxiylik,\nkamtarlik"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📜"
+   ],
+   "text": "Sizning yo‘lingizni kim\nyoritgan?",
+   "say": "Sizning yo‘lingizni kim yoritgan? Izohda yozing."
+  }
+ ],
+ "caption": "Sakkiz yuz yil oldin yashagan bir ko‘zi ojiz shoir bilimni qorong‘idagi chiroqqa o‘xshatgan.\n\nAhmad Yugnakiyning «Hibat ul-haqoyiq» dostonida bilim insonning yo‘lini yorituvchi nur sifatida ulug‘lanadi.\n\n👇 Sizning yo‘lingizni kim yoritgan? Izohda yozing.\n\n#hikmat #tasavvuf #adabiyot #maʼnaviyat #yugnakiy",
+ "id": "073-h-yugnakiy"
+}

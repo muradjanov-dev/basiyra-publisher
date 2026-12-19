@@ -1,0 +1,60 @@
+{
+ "series": "Jumboq",
+ "title": [
+  "OTA VA O‘G‘IL",
+  "YOSHI"
+ ],
+ "theme": "desk",
+ "cover": {
+  "text": [
+   "YIG‘INDI 36",
+   "FARQ 30",
+   "YOSHLARI?"
+  ],
+  "icons": [
+   "👨",
+   "👦"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Bu matematik jumboq ko‘rinishidan oson, lekin ko‘pchilik adashadi.",
+   "icons": [
+    "👨",
+    "👦"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Ota va o‘g‘ilning yoshi qo‘shilsa o‘ttiz olti bo‘ladi.",
+   "text": "Ikkovining yoshi\nqo‘shilsa —\n36"
+  },
+  {
+   "type": "big",
+   "say": "Ota o‘g‘lidan o‘ttiz yosh katta.",
+   "text": "Ota o‘g‘ildan\n30 yosh katta"
+  },
+  {
+   "type": "big",
+   "say": "Savol: o‘g‘il necha yoshda?",
+   "text": "O‘g‘il necha\nyoshda?",
+   "act": {
+    "type": "think",
+    "icon": "🧮"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "👨"
+   ],
+   "text": "Javobingizni\nyozing",
+   "say": "Javobingizni yozing Izohda yozing."
+  }
+ ],
+ "caption": "Bu matematik jumboq ko‘rinishidan oson, lekin ko‘pchilik adashadi.\n\nOta va o‘g‘il yoshlari yig‘indisi 36, ota 30 yosh katta. O‘g‘il necha yoshda?\n\n👇 Javobingizni yozing Izohda yozing.\n\n.\n.\n.\n.\n.\nJavob: 3 yoshda (ota 33 da). Ko‘pchilik 6 deydi — unda ota 36 bo‘lib, yig‘indi 42 chiqadi.\n\n#jumboq #mantiq #tafakkur #miya",
+ "id": "091-j-ota-ogil-yosh"
+}

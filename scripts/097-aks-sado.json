@@ -1,0 +1,64 @@
+{
+ "series": "Bolaga tushuntirgandek",
+ "title": [
+  "AKS-SADO",
+  "QANDAY PAYDO BO‘LADI?"
+ ],
+ "theme": "desert",
+ "cover": {
+  "text": [
+   "OVOZING",
+   "QAYTIB",
+   "KELADI"
+  ],
+  "icons": [
+   "🏔️",
+   "🗣️"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "say": "Tog‘da baqirsang, ovozing qaytib keladi. Xuddi kimdir senga javob berayotgandek.",
+   "icons": [
+    "🏔️",
+    "🗣️"
+   ]
+  },
+  {
+   "type": "big",
+   "say": "Tovush havoda to‘lqin bo‘lib tarqaladi, xuddi suvga tosh tashlaganda hosil bo‘ladigan halqalardek.",
+   "text": "Tovush —\nhavo to‘lqini",
+   "act": {
+    "type": "beam",
+    "icon": "🗣️",
+    "target": "🏔️"
+   }
+  },
+  {
+   "type": "big",
+   "say": "Bu to‘lqin qattiq qoyaga urilib, orqaga qaytadi va qulog‘ingga yana yetib keladi.",
+   "text": "Qoyaga urilib\nqaytadi"
+  },
+  {
+   "type": "icons",
+   "say": "Ko‘rshapalaklar qorong‘ida aynan shu usulda — o‘z ovozining aks-sadosi bilan yo‘l topadi.",
+   "icons": [
+    "🦇"
+   ],
+   "label": "Ko‘rshapalaklar\nshunday ko‘radi"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🏔️"
+   ],
+   "text": "Aks-sado bor joyni\nbilasizmi?",
+   "say": "Aks-sado bor joyni bilasizmi? Izohda yozing."
+  }
+ ],
+ "caption": "Tog‘da baqirsang, ovozing qaytib keladi. Xuddi kimdir senga javob berayotgandek.\n\nTovush to‘lqini qattiq yuzaga urilib qaytadi — shu aks-sado. Ko‘rshapalaklar shu bilan yo‘l topadi.\n\n👇 Aks-sado bor joyni bilasizmi? Izohda yozing.\n\n#soddatilda #ilm #fan #bolalar",
+ "id": "097-aks-sado"
+}
