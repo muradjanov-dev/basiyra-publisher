@@ -1,0 +1,18 @@
+{
+  "caption": "Har kuni atigi 1% yaxshilansangiz — bir yilda 37 barobar. Har kuni 1% yomonlashsangiz — atigi 2,6% qoladi. 📈\n\nBir kunda farq ko‘rinmaydi. Bir yilda — hammasi.\n\n👇 Sizning 1% odatingiz qaysi bo‘ladi? Izohda yozing.\n\n#tafakkur #odat #rivojlanish #motivatsiya #oʻzbekiston\n\n🎵 Musiqa: Tanner Helland (CC BY 4.0)",
+  "share_to_feed": true,
+  "source": "010-bir-foiz.json",
+  "sound": {
+    "music": "wonder",
+    "sfx": "light",
+    "events": 17,
+    "track": "From Here",
+    "credit": "Musiqa: Tanner Helland (CC BY 4.0)"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "male",
+    "voice": "RaNVfTYq3HYeFPLng6XN"
+  },
+  "look": "collage"
+}
