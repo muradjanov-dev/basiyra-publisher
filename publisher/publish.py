@@ -81,6 +81,19 @@ def next_item(name):
 
 
 def publish_reel(acc, token, video, caption, story=False):
+    """yuklash ba'zan Instagram tomonida "ProcessingFailedError" bilan tushadi — yangi konteyner bilan qayta urinamiz"""
+    last = None
+    for attempt in range(4):
+        try:
+            return _publish_once(acc, token, video, caption, story)
+        except RuntimeError as e:
+            last = e
+            print(f"  urinish {attempt + 1} muvaffaqiyatsiz: {str(e)[:160]}")
+            time.sleep(20 * (attempt + 1))
+    raise last
+
+
+def _publish_once(acc, token, video, caption, story=False):
     size = video.stat().st_size
     params = {"media_type": "STORIES", "upload_type": "resumable", "access_token": token} if story else {
         "media_type": "REELS", "upload_type": "resumable", "caption": caption,
