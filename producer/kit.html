@@ -157,7 +157,8 @@ const SC={
   if(a>0){c.save();c.globalAlpha=a;c.translate(W/2,1500);c.rotate(-.06);c.scale(sc,sc);c.strokeStyle='#e0342a';c.lineWidth=10;c.font='92px Anton';const st1=s.stamp||'DAVOMI ERTAGA 20:00 DA',w=Math.min(980,c.measureText(st1).width+80);
    rr(-w/2,-80,w,124,14);c.stroke();c.fillStyle='#e0342a';c.textAlign='center';let f=92;while(c.measureText(st1).width>w-60&&f>50){f-=4;c.font=f+'px Anton'}c.fillText(st1,0,f*.36);c.restore();
    stroked(s.sub||'🔔 Obuna bo‘ling — davomini o‘tkazib yubormang',W/2,1650,'600 46px "Fira Sans"','#fff',9,cl((ut-st-.3)/.3))}},
- cta(s,ut){const ic=s.icons||['💬'];icons(ic.slice(0,2),W/2,700,230,ut,300);
+ cta(s,ut){if(S.dm_on){const ic=s.icons||['💬'];icons(ic.slice(0,2),W/2,600,200,ut,280);const L=String(s.text||'').toUpperCase().split('\n').flatMap(l=>{c.font='100px Anton';return wrap(l,920)});const fs=fitFont(L,96,920);L.forEach((l,i)=>stroked(l,W/2,880+i*(fs+16),`${fs}px Anton`,i?'#ffd21f':'#fff',16,cl((ut-.2)/.3)));dmBadge(ut,1240,false);return}
+  const ic=s.icons||['💬'];icons(ic.slice(0,2),W/2,700,230,ut,300);
   const lines=String(s.text||'Izohda yozing').toUpperCase().split('\n').flatMap(l=>{c.font='100px Anton';return wrap(l,920)});const fs=fitFont(lines,100,920);
   lines.forEach((l,i)=>stroked(l,W/2,1000+i*(fs+16),`${fs}px Anton`,i?'#ffd21f':'#fff',16,cl((ut-.3)/.3)));
   const y=1000+lines.length*(fs+16)+30;stroked(s.sub||'Izohda yozing',W/2,y,'600 56px "Fira Sans"','#fff',10,cl((ut-.7)/.3));
@@ -215,10 +216,16 @@ function kdraw(t){let si=0;while(si<D.length-1&&t>=T0[si+1])si++;const ut=t-T0[s
   ktext(cue,u,1000,150,s)}
  else ktext(cue,u,s.type==='recap'?980:900,230,s);
  if(s.type==='recap'){c.save();c.font='700 40px Poppins';const tg='◀ OLDINGI QISMDA',tw=c.measureText(tg).width+50;c.fillStyle=KRED;rr(W/2-tw/2,300,tw,64,8);c.fill();c.fillStyle='#fff';c.textAlign='center';c.fillText(tg,W/2,345);c.restore()}
- if(s.type==='cta'){const a=cl((ut-1)/.3);c.save();c.globalAlpha=a;c.fillStyle=KINK;c.textAlign='center';c.font='700 56px Poppins';c.fillText(s.sub||'Izohda yozing 👇',W/2,1450);c.restore()}
+ if(s.type==='cta'&&S.dm_on){dmBadge(ut,1330,true)}
+ else if(s.type==='cta'){const a=cl((ut-1)/.3);c.save();c.globalAlpha=a;c.fillStyle=KINK;c.textAlign='center';c.font='700 56px Poppins';c.fillText(s.sub||'Izohda yozing 👇',W/2,1450);c.restore()}
  if(s.type==='cliff'){const st=Math.max(.8,d-1.5),a=cl((ut-st)/.12),sc=1+1.4*(1-eo(cl((ut-st)/.25)));if(a>0){c.save();c.globalAlpha=a;c.translate(W/2,1440);c.rotate(-.06);c.scale(sc,sc);c.strokeStyle=KRED;c.lineWidth=10;const st1=s.stamp||'DAVOMI ERTAGA 20:00 DA';let f=84;c.font=f+'px Anton';while(c.measureText(st1).width>880&&f>50){f-=4;c.font=f+'px Anton'}const w=c.measureText(st1).width+80;rr(-w/2,-78,w,120,14);c.stroke();c.fillStyle=KRED;c.textAlign='center';c.fillText(st1,0,f*.36);c.restore()}}
  kcat(t);
  const fi=cl(ut/.18);if(si>0&&fi<1){c.fillStyle=`rgba(217,185,148,${1-fi})`;c.fillRect(0,0,W,H)}}
+
+function dmBadge(ut,y,kin){if(!S.dm_on||!S.dm)return;const a=cl((ut-.6)/.3);if(a<=0)return;const kw=String(S.dm.keyword),p=1+.05*Math.sin(ut*6);
+ c.save();c.globalAlpha=a;c.translate(W/2,y);c.scale(p*(0.6+0.4*back(a)),p*(0.6+0.4*back(a)));c.font='140px Anton';const w=Math.max(380,c.measureText(kw).width+140);
+ c.shadowColor='rgba(0,0,0,.4)';c.shadowBlur=20;c.shadowOffsetY=10;c.fillStyle=kin?'#a3161f':'#c8372d';rr(-w/2,-110,w,190,26);c.fill();c.shadowColor='transparent';
+ c.fillStyle='#fff';c.textAlign='center';c.fillText(kw,0,38);c.font='700 40px "Fira Sans"';c.fillStyle=kin?'#141110':'#fff';c.fillText('📩 izohga yozing — DM’ga yuboraman',0,150);c.restore()}
 /* ---------- frame ---------- */
 const COVER=1.0,CX=.35,COV=mk(W,H);let covReady=false;
 function draw(t){const K=S.style==='kinetic';if(S.cover&&t<COVER){K?kcover():cover(t);return}

@@ -32,6 +32,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Reply to keyword comments with DM
+        if: github.event.inputs.mode != 'check'
+        continue-on-error: true
+        env:
+          IG_TOKEN_MAIN: ${{ secrets.IG_TOKEN_MAIN }}
+        run: python publisher/dm_bot.py
       - name: Decide mode
         id: m
         run: |
@@ -74,5 +80,5 @@ jobs:
         run: |
           git config user.name "publisher-bot"
           git config user.email "publisher-bot@users.noreply.github.com"
-          git add -A queue done scripts preview 2>/dev/null || true
+          git add -A queue done scripts preview state 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "Auto: ${{ steps.m.outputs.mode }}" && git pull --rebase -q && git push)

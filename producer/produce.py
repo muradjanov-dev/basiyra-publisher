@@ -181,6 +181,16 @@ def mix(silent, mp3s, durs, out, script, work):
 
 def produce(script_path, out_dir, fake=False):
     script = json.loads(Path(script_path).read_text(encoding="utf-8"))
+    feats = json.loads((ROOT / "config" / "features.json").read_text(encoding="utf-8")) if (ROOT / "config" / "features.json").exists() else {}
+    dm = script.get("dm")
+    if dm and feats.get("dm"):            # "izohga so'z yozing — DM'ga yuboraman" CTA
+        if dm.get("cta"):
+            script["scenes"][-1] = dm["cta"]
+        if dm.get("caption_cta"):
+            script["caption"] = re.sub(r"👇[^\n]*", dm["caption_cta"], script["caption"], count=1)
+        script["dm_on"] = True
+    else:
+        dm = None
     if "style" not in script and not script.get("story"):
         import random   # ~40% postlar — kinetik tipografiya uslubida
         script["style"] = "kinetic" if random.Random(script.get("id") or str(script.get("title"))).random() < .4 else "collage"
@@ -197,6 +207,8 @@ def produce(script_path, out_dir, fake=False):
     asyncio.run(render(script, durs, caps, silent))
     info = mix(silent, mp3s, durs, out_dir / "video.mp4", script, work)
     post = {"caption": script["caption"], "share_to_feed": True, "source": Path(script_path).name, "sound": info}
+    if dm:
+        post["dm"] = {k: dm[k] for k in ("keyword", "reply", "public_reply") if k in dm}
     (out_dir / "post.json").write_text(json.dumps(post, ensure_ascii=False, indent=2), encoding="utf-8")
     shutil.rmtree(work, ignore_errors=True)
     print(f"tayyor: {out_dir/'video.mp4'} ({sum(durs):.1f} s)")

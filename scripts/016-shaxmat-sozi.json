@@ -70,5 +70,23 @@
    "say": "Yana qaysi so‘zning kelib chiqishini bilmoqchisiz? Izohda yozing."
   }
  ],
- "caption": "Shaxmatda “mat” deganingda qadimgi fors tilida gapiryapsan. ♟️\n\n“Shoh” — podsho, “mot” — ilojsiz qolgan. Shohmot = shoh ilojsiz qoldi. Inglizcha “checkmate” ham shundan.\n\n👇 Qaysi so‘zning tarixini bilmoqchisiz? Izohda yozing.\n\n#sozlartarixi #shaxmat #til #bilasizmi #tarix"
+ "caption": "Shaxmatda “mat” deganingda qadimgi fors tilida gapiryapsan. ♟️\n\n“Shoh” — podsho, “mot” — ilojsiz qolgan. Shohmot = shoh ilojsiz qoldi. Inglizcha “checkmate” ham shundan.\n\n👇 Qaysi so‘zning tarixini bilmoqchisiz? Izohda yozing.\n\n#sozlartarixi #shaxmat #til #bilasizmi #tarix",
+ "dm": {
+  "keyword": "FARZIN",
+  "reply": "«Farzin» forscha — maslahatchi, vazir degani. Qadimgi shaxmatda u faqat bir katak qiyshiq yura olgan, eng kuchsiz donalardan biri edi. XV asr oxirida Yevropada qoidalar o‘zgarib, u eng kuchli donaga — «qirolicha»ga aylandi ♛\n\n— Basiyra mind 🌙 Obuna bo‘lib turing, har kuni yangi sir.",
+  "public_reply": "DM’ga yubordim 📩",
+  "cta": {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "♟️"
+   ],
+   "text": "Farzin qanday qilib\nqirolichaga\naylangan?",
+   "say": "Shaxmatdagi farzin Yevropada qanday qilib qirolichaga aylanib qolganini bilasizmi? Bilmoqchi bo‘lsangiz, izohga “FARZIN” deb yozing — shaxsiy xabaringizga yuboraman.",
+   "kw": [
+    "farzin"
+   ]
+  },
+  "caption_cta": "👇 Izohga «FARZIN» deb yozing — bonus sirni DM’ga yuboraman 📩"
+ }
 }

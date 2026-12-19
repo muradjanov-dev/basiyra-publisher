@@ -1,0 +1,34 @@
+name: Comment → DM
+
+# Har 10 daqiqada izohlarni tekshiradi. Faqat repo ochiq (public) bo'lsa ishlaydi —
+# yopiq repoda GitHub daqiqalari tejaladi, DM esa soatlik ish ichida baribir yuboriladi.
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  dm:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reply to keyword comments with DM
+        env:
+          IG_TOKEN_MAIN: ${{ secrets.IG_TOKEN_MAIN }}
+        run: python3 publisher/dm_bot.py
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "publisher-bot"
+          git config user.email "publisher-bot@users.noreply.github.com"
+          git add -A state 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "DM state" && git pull --rebase -q && git push)

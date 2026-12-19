@@ -58,3 +58,15 @@ Hikoyalar haqiqiy tarixiy/ilmiy voqealarga asoslanadi (5–8 qism). Har bir fakt
 
 ## Ohang
 Samimiy, do'stona, hurmatli: tomoshabin bilan suhbatdek. Clickbait yolg'on yo'q — muqovadagi va'da videoda albatta ochiladi. Har bir post foydali bitta aniq bilim beradi.
+
+## Izoh → DM ("sirni bilmoqchimisiz?")
+Taxminan har 3-postdan birida ixtiyoriy `dm` bloki bo'ladi:
+```json
+"dm": {"keyword": "SIR", "reply": "DM matni: videoda aytilmagan BONUS fakt (tekshirilgan) + imzo",
+       "public_reply": "DM’ga yubordim 📩",
+       "cta": {"type": "cta", "icons": ["💬","🔑"], "text": "Qiziq savol\n?", "kw": ["sir"],
+               "say": "<bonus haqida qiziqtiruvchi savol>. Bilmoqchi bo‘lsangiz, izohga “SIR” deb yozing — shaxsiy xabaringizga yuboraman."},
+       "caption_cta": "👇 Izohga «SIR» deb yozing — bonus sirni DM’ga yuboraman 📩"}
+```
+Kalit so'z qisqa, bitta so'z (SIR, NEY, QUSH, FARZIN …), mavzuga mos. Oddiy `cta` sahnasi ham bo'lishi shart —
+config/features.json da `"dm": false` bo'lsa o'shasi ishlatiladi. Bonus fakt ham tekshirilgan bo'lishi kerak.
