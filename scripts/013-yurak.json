@@ -1,0 +1,76 @@
+{
+ "id": "013-yurak",
+ "series": "Inson tanasi",
+ "title": [
+  "YURAGING BIR KUNDA",
+  "NECHA MARTA URADI?"
+ ],
+ "theme": "dusk",
+ "cover": {
+  "text": [
+   "BIR KUNDA",
+   "100 000 MARTA",
+   "DAM OLMASDAN"
+  ],
+  "icons": [
+   "❤️",
+   "⏱️"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "❤️",
+    "⏱️"
+   ],
+   "say": "Sen bu videoni ko‘rayotganingda yuraging bir daqiqa ham to‘xtamay ishlayapti."
+  },
+  {
+   "type": "number",
+   "icon": "💓",
+   "value": 70,
+   "prefix": "~",
+   "unit": "zarba / daqiqa",
+   "label": "Tinch holatda kattalarda odatda 60–100",
+   "say": "Tinch holatda kattalarning yuragi odatda daqiqasiga oltmishdan yuz martagacha uradi."
+  },
+  {
+   "type": "number",
+   "icon": "📅",
+   "value": 100000,
+   "prefix": "~",
+   "unit": "zarba / kun",
+   "label": "Bir kunda — taxminan yuz ming marta",
+   "say": "Bir kunda bu taxminan yuz ming zarba bo‘ladi."
+  },
+  {
+   "type": "number",
+   "icon": "🧓",
+   "value": 2.5,
+   "decimals": 1,
+   "suffix": " mlrd",
+   "unit": "zarba / umr",
+   "label": "Uzoq umrda — milliardlab zarba",
+   "say": "Uzoq umr davomida esa yurak ikki yarim milliarddan ortiq marta urishi mumkin."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "✊"
+   ],
+   "text": "Yurak taxminan\nmushtingdek\nkatta",
+   "say": "Va bu ishni taxminan mushtingdek keladigan mushak bajaradi."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "❤️"
+   ],
+   "text": "Hozir pulsingni\no‘lchab ko‘r!",
+   "say": "Hozir pulsingni o‘lchab ko‘r: o‘n besh soniyada nechta? Izohda yoz."
+  }
+ ],
+ "caption": "Yuraging bir kunda taxminan 100 000 marta uradi — dam olmasdan. ❤️\n\nUzoq umrda bu milliardlab zarba. Va bu ishni mushtingdek mushak bajaradi.\n\n👇 Pulsingni o‘lchab ko‘r: 15 soniyada nechta? Izohda yoz.\n\n#insontanasi #yurak #bilasizmi #ilm #qiziqarli"
+}

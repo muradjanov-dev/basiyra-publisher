@@ -1,0 +1,74 @@
+{
+ "id": "022-suyaklar",
+ "series": "Inson tanasi",
+ "title": [
+  "CHAQALOQNING SUYAKLARI",
+  "KATTALARDAN KO‘P!"
+ ],
+ "theme": "lab",
+ "cover": {
+  "text": [
+   "CHAQALOQDA",
+   "~300 SUYAK",
+   "SENDA ESA 206"
+  ],
+  "icons": [
+   "👶",
+   "🦴"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "👶",
+    "🦴"
+   ],
+   "say": "Chaqaloqning suyaklari sening suyaklaringdan ko‘p. Qanday qilib?"
+  },
+  {
+   "type": "number",
+   "icon": "👶",
+   "value": 300,
+   "prefix": "~",
+   "unit": "suyak",
+   "label": "Yangi tug‘ilgan chaqaloqda",
+   "say": "Yangi tug‘ilgan chaqaloqda taxminan uch yuzga yaqin suyak va tog‘ay qismlari bor."
+  },
+  {
+   "type": "number",
+   "icon": "🧍",
+   "value": 206,
+   "unit": "suyak",
+   "label": "Katta odamda",
+   "say": "Katta odamda esa odatda ikki yuz oltita suyak bo‘ladi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🔗"
+   ],
+   "text": "O‘sgan sari\nsuyaklar\nbirikib ketadi",
+   "say": "Sababi: bola o‘sgani sari ba’zi suyaklar bir-biriga birikib, bitta suyakka aylanadi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "🧠",
+    "🫶"
+   ],
+   "label": "Bosh suyagi\nshunday",
+   "say": "Masalan, chaqaloq bosh suyagining yumshoq joylari vaqt o‘tib bitib, qattiq bir butun bo‘ladi."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🦴"
+   ],
+   "text": "Eng kichik suyak\nqayerda? Taxmin qil",
+   "say": "Tanangdagi eng kichik suyak qayerda? Taxminingni izohda yoz."
+  }
+ ],
+ "caption": "Chaqaloqda ~300 ta suyak bor, kattalarda esa 206 ta. 👶🦴\n\nO‘sgan sari ba’zi suyaklar birikib, bitta suyakka aylanadi.\n\n👇 Tanangdagi eng kichik suyak qayerda? Taxminingni yoz.\n\n#insontanasi #suyak #bilasizmi #ilm #qiziqarli"
+}

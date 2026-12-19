@@ -1,0 +1,74 @@
+{
+ "id": "016-shaxmat-sozi",
+ "series": "So‘zlar tarixi",
+ "title": [
+  "«SHAXMAT» SO‘ZI",
+  "NIMANI ANGLATADI?"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "«MAT» DEGANDA",
+   "ASLIDA NIMA",
+   "DEYAPSAN?"
+  ],
+  "icons": [
+   "♟️",
+   "👑"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "♟️",
+    "👑"
+   ],
+   "say": "Shaxmatda “mat” deganingda aslida qadimgi fors tilida gapiryapsan."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "👑"
+   ],
+   "label": "Shoh",
+   "say": "“Shaxmat” so‘zining birinchi qismi — “shoh”, ya’ni podsho."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "😶"
+   ],
+   "text": "«Mot» —\nhayron, ojiz\nqolgan",
+   "say": "“Mot” esa fors tilida hayron, ilojsiz qolgan degan ma’noni beradi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "♟️",
+    "🔒"
+   ],
+   "text": "Shohmot =\nShoh ilojsiz\nqoldi",
+   "say": "Demak “shohmot” — shoh ilojsiz qoldi, qochadigan joyi yo‘q degani. Inglizchadagi “checkmate” ham shu so‘zdan kelgan."
+  },
+  {
+   "type": "steps",
+   "items": [
+    "Hindistonda tug‘ilgan",
+    "Forslar orqali tarqalgan",
+    "Arablar va Yevropaga o‘tgan"
+   ],
+   "say": "O‘yinning o‘zi esa Hindistonda paydo bo‘lgan, forslar va arablar orqali Yevropaga yetib borgan."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📚"
+   ],
+   "text": "Qaysi so‘zning tarixini\nbilmoqchisiz?",
+   "say": "Yana qaysi so‘zning kelib chiqishini bilmoqchisiz? Izohda yozing."
+  }
+ ],
+ "caption": "Shaxmatda “mat” deganingda qadimgi fors tilida gapiryapsan. ♟️\n\n“Shoh” — podsho, “mot” — ilojsiz qolgan. Shohmot = shoh ilojsiz qoldi. Inglizcha “checkmate” ham shundan.\n\n👇 Qaysi so‘zning tarixini bilmoqchisiz? Izohda yozing.\n\n#sozlartarixi #shaxmat #til #bilasizmi #tarix"
+}

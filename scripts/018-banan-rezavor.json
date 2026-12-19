@@ -1,0 +1,74 @@
+{
+ "id": "018-banan-rezavor",
+ "series": "Bilasizmi?",
+ "title": [
+  "BANAN — REZAVOR",
+  "QULUPNAY ESA YO‘Q!"
+ ],
+ "theme": "forest",
+ "cover": {
+  "text": [
+   "BANAN",
+   "REZAVOR MEVA",
+   "QULUPNAY ESA EMAS"
+  ],
+  "icons": [
+   "🍌",
+   "🍓"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "🍌",
+    "🍓"
+   ],
+   "say": "Botaniklar uchun banan — rezavor meva. Qulupnay esa rezavor emas!"
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌸"
+   ],
+   "text": "Rezavor = bitta\ngulning tugunchasidan\nichida urug‘lar",
+   "say": "Olimlar uchun rezavor — bu bitta gulning tugunchasidan o‘sadigan, urug‘lari etining ichida bo‘lgan meva."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "🍌",
+    "🍇",
+    "🍅"
+   ],
+   "label": "Bular — rezavor",
+   "say": "Shu qoidaga ko‘ra banan, uzum, hatto pomidor ham rezavor hisoblanadi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "🍓"
+   ],
+   "label": "Urug‘lari\ntashqarida",
+   "say": "Qulupnayning urug‘lari esa tashqarisida joylashgan. Qizil eti esa gulning boshqa qismidan o‘sadi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🤯"
+   ],
+   "text": "Nom bilan\nhaqiqat\nhar doim mos emas",
+   "say": "Demak, kundalik nomlar bilan ilmiy haqiqat har doim ham bir xil bo‘lavermaydi."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🍉"
+   ],
+   "text": "Tarvuz rezavormi?\nTaxminingni yoz",
+   "say": "Tarvuz-chi? U rezavormi? Taxminingni izohda yoz."
+  }
+ ],
+ "caption": "Botaniklar uchun banan — rezavor meva, qulupnay esa rezavor emas! 🍌🍓\n\nRezavor — bitta gul tugunchasidan o‘sadigan, urug‘lari ichida bo‘lgan meva. Uzum va pomidor ham shu guruhda.\n\n👇 Tarvuz rezavormi? Taxminingni izohda yoz.\n\n#bilasizmi #botanika #qiziqarli #ilm #tabiat"
+}

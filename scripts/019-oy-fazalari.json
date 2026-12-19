@@ -1,0 +1,76 @@
+{
+ "id": "019-oy-fazalari",
+ "series": "Bolaga tushuntirgandek",
+ "title": [
+  "NEGA OY SHAKLINI",
+  "O‘ZGARTIRADI?"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "OY HECH QACHON",
+   "KICHRAYMAYDI",
+   "SIR SHUNDA"
+  ],
+  "icons": [
+   "🌙",
+   "🌕"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "🌒",
+    "🌓",
+    "🌕"
+   ],
+   "say": "Oy bir kuni ingichka, bir kuni yumaloq. U rostdan ham kichrayib-kattalashadimi?"
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌕"
+   ],
+   "text": "Oy o‘zi\nnur sochmaydi",
+   "say": "Yo‘q. Oyning o‘zi nur sochmaydi. U xuddi oyna kabi Quyosh nurini qaytaradi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "☀️",
+    "🌗"
+   ],
+   "label": "Doim yarmi\nyoritilgan",
+   "say": "Quyosh har doim Oyning yarmini yoritib turadi. Qolgan yarmi esa qorong‘i."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🔄",
+    "🌍"
+   ],
+   "text": "Oy Yer atrofida\naylanadi — biz\nturli qismini ko‘ramiz",
+   "say": "Oy Yer atrofida aylanganda biz yoritilgan qismning goh kichik, goh katta bo‘lagini ko‘ramiz."
+  },
+  {
+   "type": "number",
+   "icon": "🌙",
+   "value": 29.5,
+   "decimals": 1,
+   "unit": "kun",
+   "label": "To‘lin oydan keyingi to‘lin oygacha",
+   "say": "To‘lin oydan keyingi to‘lin oygacha taxminan yigirma to‘qqiz yarim kun o‘tadi."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🔦"
+   ],
+   "text": "Uyda chiroq va koptok\nbilan sinab ko‘ring!",
+   "say": "Uyda qorong‘ida chiroq va koptok bilan sinab ko‘ring. Natijani izohda yozing."
+  }
+ ],
+ "caption": "Oy hech qachon kichraymaydi — biz uning yoritilgan qismini turlicha ko‘ramiz. 🌙\n\nQuyosh doim Oyning yarmini yoritadi. Oy Yer atrofida aylanganda bu yarmning goh kichik, goh katta qismi ko‘rinadi.\n\n👇 Chiroq va koptok bilan sinab ko‘ring!\n\n#soddatilda #oy #koinot #bolalar #ilm"
+}

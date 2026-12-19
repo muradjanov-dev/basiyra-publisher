@@ -1,0 +1,75 @@
+{
+ "id": "024-neytron-yulduz",
+ "series": "Koinot sirlari",
+ "title": [
+  "BIR CHOY QOSHIQ",
+  "MILLIARDLAB TONNA"
+ ],
+ "theme": "space",
+ "cover": {
+  "text": [
+   "BIR CHOY QOSHIQ",
+   "MILLIARDLAB",
+   "TONNA"
+  ],
+  "icons": [
+   "🥄",
+   "⭐"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "🥄",
+    "⭐"
+   ],
+   "say": "Shunday yulduz borki, uning bir choy qoshiq moddasi milliardlab tonna keladi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "💥",
+    "⭐"
+   ],
+   "label": "Neytron\nyulduz",
+   "say": "Bu — neytron yulduz. Ulkan yulduz portlaganidan keyin qolgan juda zich yadrosi."
+  },
+  {
+   "type": "number",
+   "icon": "🏙️",
+   "value": 20,
+   "prefix": "~",
+   "unit": "km diametr",
+   "label": "Bir katta shahar kattaligida",
+   "say": "Uning kattaligi atigi yigirma kilometr atrofida, xuddi bitta katta shahardek."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "☀️",
+    "🤏"
+   ],
+   "text": "Lekin massasi\nQuyoshdan\nham og‘ir",
+   "say": "Lekin massasi Quyoshnikidan ham katta bo‘lishi mumkin. Shuncha modda shaharcha joyga siqilgan."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌀"
+   ],
+   "text": "Soniyasiga\nyuzlab marta\naylanadi",
+   "say": "Ba’zi neytron yulduzlar soniyasiga yuzlab marta aylanadi."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🌌"
+   ],
+   "text": "Koinotning qaysi sirini\nbilmoqchisiz?",
+   "say": "Koinotning yana qaysi siri haqida bilmoqchisiz? Izohda yozing."
+  }
+ ],
+ "caption": "Neytron yulduzning bir choy qoshiq moddasi milliardlab tonna keladi. ⭐🥄\n\nKattaligi ~20 km — bir shahardek, massasi esa Quyoshnikidan ham katta bo‘lishi mumkin.\n\n👇 Koinotning qaysi siri haqida bilmoqchisiz? Izohda yozing.\n\n#koinot #yulduz #astronomiya #ilm #bilasizmi"
+}

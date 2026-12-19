@@ -1,0 +1,75 @@
+{
+ "id": "020-yer-tezligi",
+ "series": "Tafakkur",
+ "title": [
+  "SEN HOZIR",
+  "TEZ UCHYAPSAN"
+ ],
+ "theme": "space",
+ "cover": {
+  "text": [
+   "TOSHKENTDA",
+   "SOATIGA 1 260 KM",
+   "AYLANYAPSAN"
+  ],
+  "icons": [
+   "🌍",
+   "💨"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "🌍",
+    "💨"
+   ],
+   "say": "Hozir jim o‘tirgan bo‘lsang ham, sen samolyotdan tezroq harakatlanyapsan."
+  },
+  {
+   "type": "number",
+   "icon": "🌍",
+   "value": 1670,
+   "prefix": "~",
+   "unit": "km / soat",
+   "label": "Ekvatorda Yerning aylanish tezligi",
+   "say": "Yer o‘z o‘qi atrofida aylanadi. Ekvatorda bu soatiga qariyb bir ming olti yuz yetmish kilometr."
+  },
+  {
+   "type": "number",
+   "icon": "📍",
+   "value": 1260,
+   "prefix": "~",
+   "unit": "km / soat",
+   "label": "Toshkent kengligida",
+   "say": "Toshkentda esa taxminan soatiga bir ming ikki yuz oltmish kilometr."
+  },
+  {
+   "type": "number",
+   "icon": "☀️",
+   "value": 107000,
+   "prefix": "~",
+   "unit": "km / soat",
+   "label": "Yerning Quyosh atrofidagi tezligi",
+   "say": "Yer Quyosh atrofida esa soatiga qariyb bir yuz yetti ming kilometr tezlikda uchadi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🤫"
+   ],
+   "text": "Lekin biz\nhech narsani\nsezmaymiz",
+   "say": "Lekin biz buni sezmaymiz, chunki atrofimizdagi hamma narsa biz bilan birga harakatlanadi."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🌀"
+   ],
+   "text": "Yana qaysi «sezilmas»\nhaqiqatni bilasan?",
+   "say": "Yana qaysi biz sezmaydigan haqiqatni bilasan? Izohda yoz."
+  }
+ ],
+ "caption": "Jim o‘tirgan bo‘lsang ham, Toshkentda soatiga ~1 260 km tezlikda aylanyapsan. 🌍\n\nQuyosh atrofida esa Yer soatiga ~107 000 km uchadi. Biz sezmaymiz — hamma narsa biz bilan birga harakatlanadi.\n\n👇 Yana qaysi sezilmas haqiqatni bilasan? Izohda yoz.\n\n#tafakkur #koinot #yer #fizika #ilm"
+}

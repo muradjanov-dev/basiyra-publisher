@@ -1,0 +1,75 @@
+{
+ "id": "021-tuya-orkachi",
+ "series": "Hayvonlar dunyosi",
+ "title": [
+  "TUYA O‘RKACHIDA",
+  "SUV BORMI?"
+ ],
+ "theme": "desert",
+ "cover": {
+  "text": [
+   "O‘RKACHDA",
+   "SUV YO‘Q",
+   "UNDA NIMA BOR?"
+  ],
+  "icons": [
+   "🐫",
+   "💧"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "🐫",
+    "💧"
+   ],
+   "say": "Ko‘pchilik tuya o‘rkachida suv saqlaydi deb o‘ylaydi. Aslida unday emas."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🐫"
+   ],
+   "text": "O‘rkachda —\nyog‘ zaxirasi",
+   "say": "Tuya o‘rkachida yog‘ saqlaydi. Ovqat topilmaganda tanasi shu yog‘dan kuch oladi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "🌡️",
+    "🏜️"
+   ],
+   "label": "Yog‘ bir joyda —\ntana salqinroq",
+   "say": "Yog‘ butun tanaga emas, bir joyga yig‘ilgani uchun cho‘l issig‘ida tananing qolgan qismi oson soviydi."
+  },
+  {
+   "type": "number",
+   "icon": "💧",
+   "value": 100,
+   "prefix": "~",
+   "unit": "litr",
+   "label": "Bir martada ichishi mumkin bo‘lgan suv",
+   "say": "Suvni esa tuya juda ko‘p ichadi: bir martada taxminan yuz litrgacha."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🏜️",
+    "💪"
+   ],
+   "text": "Cho‘lning\nhaqiqiy\nqahramoni",
+   "say": "Shuning uchun tuya cho‘lda kunlab suvsiz yura oladi."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🐪"
+   ],
+   "text": "Siz ham suv bor\ndeb o‘ylarmidingiz?",
+   "say": "Siz ham o‘rkachda suv bor deb o‘ylarmidingiz? Izohda yozing."
+  }
+ ],
+ "caption": "Tuya o‘rkachida suv yo‘q — u yerda yog‘ zaxirasi bor. 🐫\n\nOvqat topilmaganda tana shu yog‘dan kuch oladi. Suvni esa tuya bir martada ~100 litrgacha ichishi mumkin.\n\n👇 Siz ham o‘rkachda suv bor deb o‘ylarmidingiz? Izohda yozing.\n\n#hayvonlar #tuya #bilasizmi #tabiat #qiziqarli"
+}

@@ -1,0 +1,76 @@
+{
+ "id": "015-quyosh-8-daqiqa",
+ "series": "Koinot sirlari",
+ "title": [
+  "SEN QUYOSHNI",
+  "O‘TMISHDA KO‘RYAPSAN"
+ ],
+ "theme": "space",
+ "cover": {
+  "text": [
+   "QUYOSHGA QARAB",
+   "8 DAQIQA",
+   "O‘TMISHNI KO‘RASAN"
+  ],
+  "icons": [
+   "☀️",
+   "⏳"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "☀️",
+    "⏳"
+   ],
+   "say": "Quyoshga qaraganingda sen uni hozirgi holatida emas, sakkiz daqiqa oldingi holatida ko‘rasan."
+  },
+  {
+   "type": "number",
+   "icon": "🌍",
+   "value": 150,
+   "prefix": "~",
+   "suffix": " mln",
+   "unit": "km",
+   "label": "Yerdan Quyoshgacha o‘rtacha masofa",
+   "say": "Yerdan Quyoshgacha o‘rtacha bir yuz ellik million kilometr."
+  },
+  {
+   "type": "number",
+   "icon": "⚡",
+   "value": 300000,
+   "prefix": "~",
+   "unit": "km / soniya",
+   "label": "Yorug‘lik tezligi",
+   "say": "Yorug‘lik soniyasiga qariyb uch yuz ming kilometr uchadi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "⏱️"
+   ],
+   "text": "8 daqiqa\n20 soniya\nyo‘lda",
+   "say": "Shunda ham Quyosh nuri bizga taxminan sakkiz daqiqa yigirma soniyada yetib keladi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "⭐",
+    "🔭"
+   ],
+   "text": "Yulduzlar —\nyuzlab yillik\no‘tmish",
+   "say": "Kechasi ko‘rgan yulduzlaringning nuri esa yuzlab, hatto minglab yil yo‘l bosgan. Osmonga qarash — o‘tmishga qarash."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🌌"
+   ],
+   "text": "Bu fikr seni\nhayratga soldimi?",
+   "say": "Bu fikr seni hayratga soldimi? Izohda yoz."
+  }
+ ],
+ "caption": "Quyoshga qaraganingda uni 8 daqiqa oldingi holatida ko‘rasan. ☀️\n\nNur 150 million km ni taxminan 8 daqiqa 20 soniyada bosib o‘tadi. Yulduzlar esa — yuzlab yillik o‘tmish.\n\n👇 Bu fikr seni hayratga soldimi? Izohda yoz.\n\n#koinot #quyosh #yorugʻlik #tafakkur #ilm"
+}

@@ -1,0 +1,75 @@
+{
+ "id": "017-samarqand-qogozi",
+ "series": "Ixtirolar tarixi",
+ "title": [
+  "SAMARQAND QOG‘OZI",
+  "DUNYOGA QANDAY TARQALGAN?"
+ ],
+ "theme": "desk",
+ "cover": {
+  "text": [
+   "YEVROPA",
+   "QOG‘OZNI",
+   "SAMARQANDDAN BILGAN"
+  ],
+  "icons": [
+   "📜",
+   "🕌"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "📜",
+    "🕌"
+   ],
+   "say": "Qo‘lingdagi kitob, daftar va qog‘oz pulning tarixi Samarqand orqali o‘tgan."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "🏯",
+    "📜"
+   ],
+   "label": "Qog‘oz —\nXitoy ixtirosi",
+   "say": "Qog‘ozni Xitoyda ixtiro qilishgan va uzoq vaqt sirini hech kimga bermagan."
+  },
+  {
+   "type": "number",
+   "icon": "⚔️",
+   "value": 751,
+   "unit": "yil, Talas jangi",
+   "label": "Rivoyatga ko‘ra, asir ustalar sirni Samarqandga olib kelgan",
+   "say": "Rivoyatga ko‘ra, yetti yuz ellik birinchi yildagi Talas jangidan keyin asirga tushgan xitoylik ustalar qog‘oz sirini Samarqandga olib kelgan."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "✨"
+   ],
+   "text": "Samarqand qog‘ozi\nbutun Sharqda\nmashhur bo‘ldi",
+   "say": "Ko‘p o‘tmay Samarqand qog‘ozi o‘zining sifati bilan butun Sharqda mashhur bo‘ldi."
+  },
+  {
+   "type": "steps",
+   "items": [
+    "Samarqand",
+    "Bag‘dod",
+    "Shimoliy Afrika va Ispaniya",
+    "Butun Yevropa"
+   ],
+   "say": "Keyin qog‘oz yasash Bag‘dodga, u yerdan Shimoliy Afrika va Ispaniya orqali butun Yevropaga tarqaldi."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📜"
+   ],
+   "text": "Samarqand haqida yana\nnimani bilasiz?",
+   "say": "Samarqand haqida yana qanday qiziq faktni bilasiz? Izohda yozing."
+  }
+ ],
+ "caption": "Qog‘ozning dunyoga tarqalishi Samarqand orqali o‘tgan. 📜\n\nRivoyatga ko‘ra, 751-yildagi Talas jangidan so‘ng xitoylik ustalar qog‘oz sirini Samarqandga olib kelgan. Samarqand qog‘ozi butun Sharqda mashhur bo‘lgan.\n\n👇 Samarqand haqida yana qanday fakt bilasiz? Izohda yozing.\n\n#samarqand #qogoz #ixtirolar #tarix #oʻzbekiston"
+}

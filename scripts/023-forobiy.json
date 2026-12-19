@@ -1,0 +1,75 @@
+{
+ "id": "023-forobiy",
+ "series": "Bizning olimlar",
+ "title": [
+  "FOROBIYNI NEGA",
+  "«IKKINCHI MUALLIM» DEYISHADI?"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "ARASTUDAN KEYIN",
+   "IKKINCHI",
+   "USTOZ"
+  ],
+  "icons": [
+   "📚",
+   "🎵"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "📚",
+    "🎵"
+   ],
+   "say": "Sharqda uni Arastudan keyingi ikkinchi ustoz deb atashgan."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "👳",
+    "📜"
+   ],
+   "label": "Abu Nasr\nal-Forobiy",
+   "say": "Bu — Abu Nasr al-Forobiy. U to‘qqizinchi asrda Sirdaryo bo‘yidagi Forob shahrida tug‘ilgan."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🥇",
+    "🥈"
+   ],
+   "text": "Birinchi muallim —\nArastu\nIkkinchisi — Forobiy",
+   "say": "Arastuni “birinchi muallim” deyishgan. Forobiy esa uning asarlarini sharhlagani uchun “ikkinchi muallim” deb nom olgan."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "🎵",
+    "🪕"
+   ],
+   "label": "«Musiqa haqida\nkatta kitob»",
+   "say": "U musiqani ham ilm sifatida o‘rgangan va “Musiqa haqida katta kitob”ni yozgan."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🏙️"
+   ],
+   "text": "Fozil odamlar\nshahri",
+   "say": "Eng mashhur asarlaridan biri — “Fozil odamlar shahri”. Unda u adolatli jamiyat qanday bo‘lishi haqida yozgan."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📖"
+   ],
+   "text": "Forobiyning yana\nqaysi asarini bilasiz?",
+   "say": "Forobiyning yana qaysi asarini bilasiz? Izohda yozing."
+  }
+ ],
+ "caption": "Sharqda Forobiyni Arastudan keyingi “ikkinchi muallim” deb atashgan. 📚\n\nU falsafa, mantiq va musiqani o‘rgangan, “Fozil odamlar shahri” asarida adolatli jamiyat haqida yozgan.\n\n👇 Forobiyning yana qaysi asarini bilasiz? Izohda yozing.\n\n#forobiy #bizningolimlar #falsafa #tarix #ilm"
+}

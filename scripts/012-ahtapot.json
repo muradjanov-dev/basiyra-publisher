@@ -1,0 +1,75 @@
+{
+ "id": "012-ahtapot",
+ "series": "Hayvonlar dunyosi",
+ "title": [
+  "AHTAPOTNING",
+  "3 TA YURAGI BOR"
+ ],
+ "theme": "ocean",
+ "cover": {
+  "text": [
+   "UCHTA YURAK",
+   "KO‘K QON",
+   "BITTA JONIVORDA"
+  ],
+  "icons": [
+   "🐙",
+   "💙"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "🐙",
+    "💙"
+   ],
+   "say": "Bu jonivorning uchta yuragi bor, qoni esa qizil emas — ko‘k."
+  },
+  {
+   "type": "number",
+   "icon": "❤️",
+   "value": 3,
+   "unit": "yurak",
+   "label": "2 tasi jabraga, 1 tasi butun tanaga qon haydaydi",
+   "say": "Ahtapotning ikkita yuragi qonni jabralarga haydaydi, uchinchisi esa butun tanaga."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🩸",
+    "💙"
+   ],
+   "text": "Qonida temir emas\nmis bor\nshuning uchun ko‘k",
+   "say": "Bizning qonimizda kislorodni temir tashiydi, shuning uchun qizil. Ahtapotda esa mis tashiydi — qoni ko‘k rangda."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "🧠",
+    "🦑"
+   ],
+   "label": "Neyronlarning\nko‘pi qo‘llarida",
+   "say": "Yana bir sir: ahtapotning nerv hujayralarining katta qismi miyasida emas, sakkizta qo‘lida joylashgan."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🫙",
+    "🔓"
+   ],
+   "text": "Qopqoqni ochishni\nham uddalaydi",
+   "say": "Shuning uchun ahtapot idish qopqog‘ini burab ochishni, labirintdan chiqishni o‘rgana oladi."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🐙"
+   ],
+   "text": "Qaysi hayvon haqida\ngapiraylik?",
+   "say": "Keyingi safar qaysi hayvon haqida gapiraylik? Izohda yozing."
+  }
+ ],
+ "caption": "Ahtapotning 3 ta yuragi bor, qoni esa ko‘k. 🐙💙\n\nQonida kislorodni temir emas, mis tashiydi. Nerv hujayralarining katta qismi esa qo‘llarida.\n\n👇 Qaysi hayvon haqida gapiraylik? Izohda yozing.\n\n#hayvonlar #ahtapot #qiziqarli #bilasizmi #tabiat"
+}

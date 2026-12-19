@@ -1,0 +1,65 @@
+{
+ "id": "025-jumboq-nilufar",
+ "series": "Jumboq",
+ "title": [
+  "BU SAVOLDA",
+  "KO‘PCHILIK ADASHADI"
+ ],
+ "theme": "forest",
+ "cover": {
+  "text": [
+   "48 KUN",
+   "YARMI",
+   "NECHA KUNDA?"
+  ],
+  "icons": [
+   "🪷",
+   "🧩"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "🪷",
+    "🧩"
+   ],
+   "say": "Oddiy jumboq, lekin ko‘pchilik shoshilib xato javob beradi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "🪷"
+   ],
+   "label": "Har kuni\n2 barobar",
+   "say": "Ko‘lda nilufar o‘sadi. U egallagan joy har kuni ikki barobar kattalashadi."
+  },
+  {
+   "type": "number",
+   "icon": "📅",
+   "value": 48,
+   "unit": "kun",
+   "label": "Butun ko‘lni qoplashi uchun",
+   "say": "Nilufar butun ko‘lni qirq sakkiz kunda qoplaydi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "❓"
+   ],
+   "text": "Ko‘lning yarmini\nnecha kunda\nqoplaydi?",
+   "say": "Savol: ko‘lning yarmini necha kunda qoplaydi?"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🧠"
+   ],
+   "text": "Javobingni\nizohda yoz",
+   "sub": "To‘g‘ri javob — post matnida",
+   "say": "Javobingni izohda yoz. To‘g‘ri javob post matnining oxirida."
+  }
+ ],
+ "caption": "Bu jumboqda ko‘pchilik adashadi. 🪷\n\nNilufar egallagan joy har kuni 2 barobar kattalashadi va butun ko‘lni 48 kunda qoplaydi. Ko‘lning yarmini necha kunda qoplaydi?\n\n👇 Javobingni izohda yoz!\n\n.\n.\n.\n.\n.\nJavob: 47 kunda. Ertasi kuni ikki barobar bo‘lib, butun ko‘lni qoplaydi. Ko‘pchilik 24 deydi.\n\n#jumboq #mantiq #tafakkur #miya #savol"
+}
