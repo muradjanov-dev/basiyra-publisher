@@ -88,7 +88,8 @@ def publish_reel(acc, token, video, caption):
     cid = c["id"]
     up = c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{API}/{cid}"
     http("POST", up, data=video.read_bytes(), timeout=600, headers={
-        "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size)})
+        "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size),
+        "Content-Type": "application/octet-stream"})
     for _ in range(60):  # 10 daqiqagacha kutadi
         st = http("GET", f"{GRAPH}/{cid}", {"fields": "status_code,status", "access_token": token})
         code = st.get("status_code")
