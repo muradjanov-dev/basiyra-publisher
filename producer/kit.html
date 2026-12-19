@@ -67,7 +67,13 @@ const THEMES={
 /* ---------- LOOKS: har post o'z "uslub terisi" bilan — lenta bir xil ko'rinmasin ---------- */
 let HF='Anton',HL='#ffd21f',LOOK='collage';
 const LOOKS={collage:{hf:'Anton',hl:'#ffd21f'},gilded:{hf:'Fraunces',hl:'#e9b949',theme:'lapis'},riso:{hf:'Anton',hl:'#ffe800'},
- ink:{hf:'Fraunces',hl:'#ffffff'},chalk:{hf:'Anton',hl:'#f6f2a8',theme:'board'},poster:{hf:'Anton',hl:'#f2a541'}};
+ ink:{hf:'Fraunces',hl:'#ffffff'},chalk:{hf:'Anton',hl:'#f6f2a8',theme:'board'},poster:{hf:'Anton',hl:'#f2a541'},
+ silent:{hf:'Fraunces',hl:'#f3ead7',gm:[[12,10,8],[70,64,58],[170,162,150],[240,233,220]],frame:'film',grain:1,flicker:1},
+ blueprint:{hf:'Anton',hl:'#ffffff',theme:'lab',gm:[[8,40,110],[22,78,170],[120,170,230],[235,245,255]],frame:'line'},
+ neon:{hf:'Anton',hl:'#39ffe0',gm:[[6,4,18],[40,10,70],[220,40,160],[120,255,240]],bloom:1},
+ papercut:{hf:'Fraunces',hl:'#fff3dc',gm:[[110,10,18],[200,16,46],[236,120,90],[252,240,220]],frame:'cut'},
+ ukiyoe:{hf:'Fraunces',hl:'#fff0d8',gm:[[24,36,72],[46,84,130],[200,80,50],[238,226,200]],frame:'line',grain:1},
+ watercolor:{hf:'Fraunces',hl:'#ffffff',wash:1}};
 const LFX=mk(W,H),lfx=LFX.getContext('2d');
 let HTP=null;const GMAP={};function halftonePat(step,r,col){const p=mk(step,step),g=p.getContext('2d');g.fillStyle=col;g.beginPath();g.arc(step/2,step/2,r,0,TAU);g.fill();return c.createPattern(p,'repeat')}
 function lookFrame(gold){const b=30;if(gold){const g=c.createLinearGradient(0,0,W,H);['#8a5a12','#f3d27a','#b9821f','#ffe9a6','#9a6514'].forEach((col,i)=>g.addColorStop(i/4,col));c.fillStyle=g;
@@ -75,7 +81,19 @@ function lookFrame(gold){const b=30;if(gold){const g=c.createLinearGradient(0,0,
   c.fillStyle='rgba(255,252,240,.9)';for(let x=b+30;x<W-b;x+=34){c.beginPath();c.arc(x,b+22,3.2,0,TAU);c.fill();c.beginPath();c.arc(x,H-b-22,3.2,0,TAU);c.fill()}
   for(let y=b+30;y<H-b;y+=34){c.beginPath();c.arc(b+22,y,3.2,0,TAU);c.fill();c.beginPath();c.arc(W-b-22,y,3.2,0,TAU);c.fill()}}
  else{c.strokeStyle='#111';c.lineWidth=22;c.strokeRect(11,11,W-22,H-22)}}
-function look(t){const L=LOOK;if(L==='collage')return;
+function look(t){const L=LOOK;if(L==='collage')return;const Lk=LOOKS[L];
+ if(Lk.gm){const im=c.getImageData(0,0,W,H),d=im.data;if(!GMAP[L]){const st=Lk.gm,lut=new Uint8Array(768);for(let v=0;v<256;v++){const x=v/255*(st.length-1),i=Math.min(st.length-2,Math.floor(x)),f=x-i;for(let k=0;k<3;k++)lut[v*3+k]=Math.round(st[i][k]+(st[i+1][k]-st[i][k])*f)}GMAP[L]=lut}
+  const lut=GMAP[L],fl=Lk.flicker?(Math.sin(t*37)*6+Math.sin(t*13)*4):0;for(let i=0;i<d.length;i+=4){let v=(.3*d[i]+.59*d[i+1]+.11*d[i+2]+fl)|0;v=v<0?0:v>255?255:v;d[i]=lut[v*3];d[i+1]=lut[v*3+1];d[i+2]=lut[v*3+2]}c.putImageData(im,0,0);
+  if(Lk.bloom){lfx.clearRect(0,0,W,H);lfx.filter='blur(18px) brightness(1.4)';lfx.drawImage(cv,0,0);lfx.filter='none';c.save();c.globalCompositeOperation='lighter';c.globalAlpha=.45;c.drawImage(LFX,0,0);c.restore()}
+  if(Lk.grain){c.save();c.globalCompositeOperation='overlay';c.globalAlpha=.5;c.translate((t*977)%40-20,(t*613)%40-20);c.drawImage(TEX,0,0);c.restore()}
+  const fr=Lk.frame;if(fr==='film'){c.fillStyle='#0a0908';c.fillRect(0,0,W,26);c.fillRect(0,H-26,W,26);c.strokeStyle='rgba(240,233,220,.35)';c.lineWidth=2;for(let k=0;k<3;k++){const x=(t*53+k*331)%W;c.beginPath();c.moveTo(x,0);c.lineTo(x+4,H);c.stroke()}
+   const v=c.createRadialGradient(W/2,H/2,H*.3,W/2,H/2,H*.7);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(0,0,0,.55)');c.fillStyle=v;c.fillRect(0,0,W,H)}
+  else if(fr==='line'){c.strokeStyle=Lk.hl;c.globalAlpha=.8;c.lineWidth=4;c.strokeRect(36,36,W-72,H-72);c.lineWidth=1.5;c.strokeRect(48,48,W-96,H-96);c.globalAlpha=1}
+  else if(fr==='cut'){c.fillStyle='#c8102e';for(let x=0;x<W;x+=40){c.beginPath();c.arc(x+20,0,22,0,Math.PI);c.fill();c.beginPath();c.arc(x+20,H,22,Math.PI,TAU);c.fill()}for(let y=0;y<H;y+=40){c.beginPath();c.arc(0,y+20,22,-Math.PI/2,Math.PI/2);c.fill();c.beginPath();c.arc(W,y+20,22,Math.PI/2,Math.PI*1.5);c.fill()}}
+  return}
+ if(Lk.wash){lfx.clearRect(0,0,W,H);lfx.filter='saturate(.8) contrast(.92) brightness(1.08) blur(1.2px)';lfx.drawImage(cv,0,0);lfx.filter='none';c.drawImage(LFX,0,0);
+  c.save();c.globalCompositeOperation='multiply';c.fillStyle='#f4ecdc';c.fillRect(0,0,W,H);c.globalAlpha=.55;c.drawImage(TEX,0,0);c.restore();
+  const v=c.createRadialGradient(W/2,H/2,H*.35,W/2,H/2,H*.75);v.addColorStop(0,'rgba(255,250,240,0)');v.addColorStop(1,'rgba(255,250,240,.55)');c.fillStyle=v;c.fillRect(0,0,W,H);return}
  if(L==='gilded'){c.save();c.globalCompositeOperation='multiply';c.globalAlpha=.10;c.fillStyle='#e8c98a';c.fillRect(0,0,W,H);c.restore();lookFrame(true);return}
  if(L==='ink'){lfx.clearRect(0,0,W,H);lfx.filter='grayscale(1) contrast(1.45) brightness(1.08)';lfx.drawImage(cv,0,0);lfx.filter='none';c.drawImage(LFX,0,0);
   c.save();c.globalCompositeOperation='multiply';c.fillStyle='#efe2c6';c.fillRect(0,0,W,H);c.globalAlpha=.35;c.drawImage(TEX,0,0);c.restore();
@@ -117,7 +135,7 @@ function grade(){c.save();c.globalCompositeOperation='overlay';c.globalAlpha=.55
 /* ---------- text helpers ---------- */
 function wrap(t,mw){const ws=String(t).split(' '),out=[];let l='';for(const w of ws){const tt=l?l+' '+w:w;if(c.measureText(tt).width>mw&&l){out.push(l);l=w}else l=tt}if(l)out.push(l);return out}
 function stroked(txt,x,y,font,fill,lw=16,a=1){c.save();c.globalAlpha=cl(a);c.font=font;c.textAlign='center';c.lineJoin='round';c.lineWidth=lw;c.strokeStyle='rgba(10,8,6,.92)';c.strokeText(txt,x,y);c.fillStyle=fill;c.fillText(txt,x,y);c.restore()}
-function fitFont(lines,base,mw,fam=HF){if(LOOK==='gilded'||LOOK==='chalk'||LOOK==='ink')mw=Math.min(mw,880);let s=base;c.font=`${s}px ${fam}`;while(s>40&&Math.max(...lines.map(l=>c.measureText(l).width))>mw){s-=4;c.font=`${s}px ${fam}`}return s}
+function fitFont(lines,base,mw,fam=HF){if(['gilded','chalk','ink','blueprint','papercut','ukiyoe'].includes(LOOK))mw=Math.min(mw,880);let s=base;c.font=`${s}px ${fam}`;while(s>40&&Math.max(...lines.map(l=>c.measureText(l).width))>mw){s-=4;c.font=`${s}px ${fam}`}return s}
 function header(a,small){if(!S.title)return;const [t1,t2='']=S.title;const s=small?66:96;const y1=small?200:250,y2=small?280:362;
  const fs=fitFont([t1,t2],s,960);stroked(t1,W/2,y1,`${fs}px ${HF}`,'#fff',small?14:18,a);stroked(t2,W/2,y2,`${fs}px ${HF}`,HL,small?14:18,a)}
 function badge(a){if(!S.series)return;c.save();c.globalAlpha=cl(a);c.font='700 34px "Fira Sans"';const txt=S.series.toUpperCase(),w=c.measureText(txt).width+56;

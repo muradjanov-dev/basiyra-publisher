@@ -295,7 +295,7 @@ def produce(script_path, out_dir, fake=False):
             looks = json.loads((ROOT / "config" / "features.json").read_text(encoding="utf-8")).get("looks")
         except Exception:  # noqa: BLE001
             looks = None
-        looks = looks or ["collage", "gilded", "riso", "ink", "chalk", "poster"]
+        looks = looks or ["collage", "gilded", "riso", "ink", "chalk", "poster", "silent", "blueprint", "neon", "papercut", "ukiyoe", "watercolor"]
         key = script.get("story") or script.get("id") or str(script.get("title"))
         script["look"] = looks[int(hashlib.md5(("look" + key).encode()).hexdigest()[:8], 16) % len(looks)]
     print("uslub terisi:", script["look"])
