@@ -80,15 +80,33 @@ def next_item(name):
     return None
 
 
+def safe_copy(video):
+    """Instagram qabul qilmasa — eng xavfsiz formatga qayta kodlaymiz (H.264 High 4.1, 30fps, AAC 44.1k, faststart)"""
+    import subprocess
+    out = str(video).rsplit(".", 1)[0] + "_safe.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video),
+                    "-vf", "scale=1080:1920:flags=lanczos,fps=30,format=yuv420p", "-c:v", "libx264", "-preset", "medium",
+                    "-profile:v", "high", "-level", "4.1", "-b:v", "5M", "-maxrate", "6M", "-bufsize", "10M", "-g", "60",
+                    "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
+                    "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-ac", "2", "-movflags", "+faststart", out], check=True)
+    return out
+
+
 def publish_reel(acc, token, video, caption, story=False):
-    """yuklash ba'zan Instagram tomonida "ProcessingFailedError" bilan tushadi — yangi konteyner bilan qayta urinamiz"""
+    """yuklash ba'zan Instagram tomonida "ProcessingFailedError" bilan tushadi — yangi konteyner bilan qayta urinamiz,
+    ikkinchi muvaffaqiyatsizlikdan keyin videoni xavfsiz formatga qayta kodlab yuboramiz"""
     last = None
-    for attempt in range(4):
+    for attempt in range(5):
         try:
             return _publish_once(acc, token, video, caption, story)
         except RuntimeError as e:
             last = e
             print(f"  urinish {attempt + 1} muvaffaqiyatsiz: {str(e)[:160]}")
+            if attempt == 1:
+                try:
+                    video = safe_copy(video); print("  video xavfsiz formatga qayta kodlandi:", video)
+                except Exception as ee:  # noqa: BLE001
+                    print("  qayta kodlash xatosi:", ee)
             time.sleep(20 * (attempt + 1))
     raise last
 
