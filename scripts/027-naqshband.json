@@ -1,0 +1,75 @@
+{
+ "id": "027-naqshband",
+ "series": "Hikmat durdonalari",
+ "title": [
+  "«DIL BA YORU",
+  "DAST BA KOR»"
+ ],
+ "theme": "desk",
+ "cover": {
+  "text": [
+   "QALB — ALLOHDA",
+   "QO‘L —",
+   "ISHDA"
+  ],
+  "icons": [
+   "🤲",
+   "🧵"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "🤲",
+    "🧵"
+   ],
+   "say": "Olti yuz yil oldin Buxoroda yashagan bir zot butun hayot falsafasini to‘rtta so‘zga sig‘dirgan."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "👳",
+    "🕌"
+   ],
+   "label": "Bahouddin\nNaqshband",
+   "say": "Bu — Bahouddin Naqshband. U Buxoro yaqinida yashagan va butun dunyoga tarqalgan naqshbandiya tariqatining asoschisi sifatida tanilgan."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "❤️",
+    "🛠️"
+   ],
+   "text": "«Dil ba yoru\ndast ba kor»",
+   "say": "Unga nisbat beriladigan mashhur shior: “Dil ba yoru dast ba kor”."
+  },
+  {
+   "type": "steps",
+   "items": [
+    "Dil — qalbing Alloh bilan",
+    "Dast — qo‘ling ish bilan",
+    "Dunyodan qochma, uni obod qil"
+   ],
+   "say": "Ma’nosi: qalbing Alloh bilan bo‘lsin, qo‘ling esa ish bilan band bo‘lsin. Ya’ni dunyodan qochma, mehnat qil, lekin qalbingni unutma."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌍"
+   ],
+   "text": "Ish va ma’naviyat\nbir-biriga\nqarshi emas",
+   "say": "Bu fikr asrlar davomida hunarmandlar, savdogarlar va olimlarga yo‘l ko‘rsatgan: ish va ma’naviyat bir-biriga qarshi emas."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🤲"
+   ],
+   "text": "Bu shior sizning\nhayotingizga mosmi?",
+   "say": "Bu shior sizning hayotingizga qanchalik mos? Izohda yozing."
+  }
+ ],
+ "caption": "“Dil ba yoru dast ba kor” — qalbing Alloh bilan, qo‘ling ish bilan. 🤲\n\nBahouddin Naqshbandga nisbat beriladigan bu shior asrlar davomida mehnat va ma’naviyatni birlashtirgan.\n\n👇 Bu shior sizning hayotingizga mosmi? Izohda yozing.\n\n#naqshband #buxoro #hikmat #tasavvuf #maʼnaviyat"
+}

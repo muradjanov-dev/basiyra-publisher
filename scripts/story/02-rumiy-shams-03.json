@@ -1,0 +1,70 @@
+{
+ "id": "rumiy-shams-03",
+ "story": "rumiy-shams",
+ "episode": 3,
+ "series": "Hikoya · Rumiy va Shams",
+ "title": [
+  "RUMIY",
+  "VA SHAMS"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "DO‘STI G‘OYIB BO‘LDI",
+   "OLIM ESA",
+   "SHOIRGA AYLANDI"
+  ],
+  "icons": [
+   "💔",
+   "✍️"
+  ],
+  "episode": "3-QISM"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "icons": [
+    "😠",
+    "🚪"
+   ],
+   "text": "Shogirdlar Shamsdan rashk qila boshladi. Bir kuni ertalab Konyada hamma hayron qoldi...",
+   "say": "Oldingi qismda: shogirdlar Shamsdan rashk qila boshladi. Va bir kuni ertalab hamma hayron qoldi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌫️"
+   ],
+   "text": "Shams indamay\nKonyani tark\netdi",
+   "say": "Shams hech kimga aytmasdan Konyani tark etgan edi. U qayerga ketgani noma’lum edi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "💔",
+    "✍️"
+   ],
+   "label": "Ayriliqdan\nshe’r tug‘ildi",
+   "say": "Rumiy chuqur qayg‘uga botdi. Va aynan shu ayriliq paytida u she’r yoza boshladi. Olim shoirga aylanayotgan edi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "✉️",
+    "🐫"
+   ],
+   "label": "Damashqdan\nxat keldi",
+   "say": "Ko‘p o‘tmay Damashqdan Shamsdan xat keldi. Rumiy o‘g‘li Sulton Valadni Shamsni qaytarib olib kelish uchun Damashqqa jo‘natdi."
+  },
+  {
+   "type": "cliff",
+   "icons": [
+    "🚶",
+    "🌙"
+   ],
+   "text": "Shams qaytdi.\nLekin bu safar\nhammasi boshqacha edi...",
+   "say": "Shams qaytib keldi. Konyada yana bayram bo‘ldi. Lekin bu qaytish uzoq davom etmadi. Bu safar hammasi boshqacha tugadi..."
+  }
+ ],
+ "caption": "3-qism. Shams Konyani indamay tark etdi. Ayriliqdan Rumiy she’r yoza boshladi — olim shoirga aylandi. 💔✍️\n\nO‘g‘li Sulton Valad Shamsni Damashqdan qaytarib keldi. Lekin bu safar...\n\n👇 Nima bo‘ladi deb o‘ylaysiz? Izohda yozing.\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #rumiy #shamstabriziy #tasavvuf #hikmat #maʼnaviyat"
+}

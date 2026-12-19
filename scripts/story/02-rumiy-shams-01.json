@@ -1,0 +1,69 @@
+{
+ "id": "rumiy-shams-01",
+ "story": "rumiy-shams",
+ "episode": 1,
+ "series": "Hikoya · Rumiy va Shams",
+ "title": [
+  "RUMIY",
+  "VA SHAMS"
+ ],
+ "theme": "desert",
+ "cover": {
+  "text": [
+   "BITTA SAVOL",
+   "OLIMNING HAYOTINI",
+   "O‘ZGARTIRDI"
+  ],
+  "icons": [
+   "📚",
+   "❓"
+  ],
+  "episode": "1-QISM"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "📚",
+    "🕌"
+   ],
+   "say": "Bir ming ikki yuz qirq to‘rtinchi yil, Konya shahri. Mashhur olim, yuzlab shogirdlarning ustozi, odatdagidek ko‘chadan o‘tib boryapti."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "👳",
+    "📖"
+   ],
+   "label": "Jaloliddin\nRumiy",
+   "say": "Bu — Jaloliddin Rumiy. Otasidan keyin madrasani boshqargan, hamma hurmat qiladigan alloma. Uning hayoti tinch va tartibli edi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "🧥",
+    "🚶"
+   ],
+   "label": "Qora kiyimli\nsayyoh",
+   "say": "Shu kunlarda Konyaga qora kiyimli, kimsasiz bir sayyoh kelib qoldi. U o‘zini oddiy savdogar deb tanishtirgan edi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "❓"
+   ],
+   "text": "U Rumiyning\nyo‘lini to‘sib\nbir savol berdi",
+   "say": "Rivoyatga ko‘ra, bu sayyoh Rumiyning yo‘lini to‘sib, unga birgina savol berdi. Rumiy javob berishga ojiz qoldi."
+  },
+  {
+   "type": "cliff",
+   "icons": [
+    "❓",
+    "👁️"
+   ],
+   "text": "Bu sayyoh\nkim edi va\nnima so‘radi?",
+   "say": "Shu bir savol Rumiyning butun hayotini ostin-ustun qildi. Bu sayyoh kim edi? Va u qanday savol berdi?"
+  }
+ ],
+ "caption": "1-qism. 1244-yil, Konya. Mashhur olim Jaloliddin Rumiyning yo‘lini qora kiyimli bir sayyoh to‘sadi va bitta savol beradi. ❓\n\nShu savol uning butun hayotini o‘zgartirdi.\n\n👇 Sizningcha, u nima so‘ragan? Izohda yozing.\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #rumiy #shamstabriziy #tasavvuf #hikmat #maʼnaviyat"
+}

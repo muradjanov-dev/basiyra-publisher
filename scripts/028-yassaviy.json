@@ -1,0 +1,75 @@
+{
+ "id": "028-yassaviy",
+ "series": "Hikmat durdonalari",
+ "title": [
+  "TURKIY TILDA",
+  "HIKMAT AYTGAN ZOT"
+ ],
+ "theme": "desert",
+ "cover": {
+  "text": [
+   "TEMUR",
+   "UNGA MAQBARA",
+   "QURDIRGAN"
+  ],
+  "icons": [
+   "🕌",
+   "📜"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "🕌",
+    "📜"
+   ],
+   "say": "Amir Temur o‘zidan ikki yuz yil oldin yashagan bir zotga ulkan maqbara qurdirgan. Kim edi u?"
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "👳",
+    "🏜️"
+   ],
+   "label": "Xoja Ahmad\nYassaviy",
+   "say": "Bu — Xoja Ahmad Yassaviy. U o‘n ikkinchi asrda Yassi shahrida, hozirgi Turkistonda yashagan."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "📜",
+    "🗣️"
+   ],
+   "text": "Hikmatlarini\nxalq tilida —\nturkiyda aytgan",
+   "say": "O‘sha davrda ilmiy asarlar asosan arab va fors tilida yozilardi. Yassaviy esa o‘z hikmatlarini oddiy xalq tushunadigan turkiy tilda aytdi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "📖"
+   ],
+   "label": "«Devoni hikmat»",
+   "say": "Unga nisbat beriladigan hikmatlar “Devoni hikmat” nomi bilan to‘plangan va asrlar davomida yod olib kelingan."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🏛️",
+    "🌍"
+   ],
+   "text": "Maqbarasi —\nYUNESKO merosi",
+   "say": "Amir Temur buyurtmasi bilan qurilgan uning maqbarasi bugun YUNESKOning Butunjahon merosi ro‘yxatiga kiritilgan."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📜"
+   ],
+   "text": "Yassaviyning qaysi\nhikmatini bilasiz?",
+   "say": "Yassaviyning qaysi hikmatini bilasiz? Izohda yozing."
+  }
+ ],
+ "caption": "Amir Temur o‘zidan ikki asr oldin yashagan Xoja Ahmad Yassaviyga ulkan maqbara qurdirgan. 🕌\n\nYassaviy hikmatlarini xalq tushunadigan turkiy tilda aytgan. Maqbarasi bugun YUNESKO merosi.\n\n👇 Yassaviyning qaysi hikmatini bilasiz? Izohda yozing.\n\n#yassaviy #turkiston #hikmat #tasavvuf #tarix"
+}

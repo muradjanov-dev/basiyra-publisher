@@ -44,16 +44,69 @@ def parse_subs(path):
     return cues
 
 
+def tts_words(text, mp3):
+    """edge-tts Python API: audio + har bir so'zning vaqti (WordBoundary)."""
+    import edge_tts
+
+    async def go():
+        com = edge_tts.Communicate(text, VOICE, rate=RATE, boundary="WordBoundary")
+        words = []
+        with open(mp3, "wb") as f:
+            async for ch in com.stream():
+                if ch["type"] == "audio":
+                    f.write(ch["data"])
+                elif ch["type"] in ("WordBoundary", "SentenceBoundary"):
+                    a = ch["offset"] / 1e7; b = a + ch["duration"] / 1e7
+                    words.append([a, b, ch["text"], ch["type"]])
+        return words
+    return asyncio.run(go())
+
+
 def tts(text, mp3, srt):
+    """mp3 yozadi va so'zlar ro'yxatini qaytaradi: [[boshi, oxiri, so'z], ...]"""
+    last = None
     for attempt in range(4):
         try:
-            run("edge-tts", "--voice", VOICE, f"--rate={RATE}", "--text", text,
-                "--write-media", str(mp3), "--write-subtitles", str(srt))
+            ws = tts_words(text, mp3)
             if mp3.exists() and mp3.stat().st_size > 1000:
-                return
-        except subprocess.CalledProcessError:
-            pass
-    raise RuntimeError(f"TTS ishlamadi: {text[:40]}")
+                w = [x[:3] for x in ws if x[3] == "WordBoundary"]
+                if w:
+                    return w
+                # faqat jumla chegaralari kelsa — so'zlarga taqsimlaymiz
+                return spread([[a, b, t] for a, b, t, _ in ws] or [[0.1, dur(mp3), text]])
+        except Exception as e:  # noqa: BLE001
+            last = e
+    # zaxira: CLI + SRT
+    run("edge-tts", "--voice", VOICE, f"--rate={RATE}", "--text", text,
+        "--write-media", str(mp3), "--write-subtitles", str(srt))
+    if not (mp3.exists() and mp3.stat().st_size > 1000):
+        raise RuntimeError(f"TTS ishlamadi: {text[:40]} ({last})")
+    return spread(parse_subs(srt))
+
+
+def spread(cues):
+    """jumla/bo'lak vaqtlarini so'zlarga harf soniga qarab bo'lib beradi"""
+    out = []
+    for a, b, t in cues:
+        ws = t.split(); tot = sum(len(w) + 2 for w in ws) or 1; x = a
+        for w in ws:
+            d = (b - a) * (len(w) + 2) / tot; out.append([x, x + d, w]); x += d
+    return out
+
+
+def group_words(words, max_words=4, max_chars=26):
+    """so'zlarni ekranga chiqadigan qisqa bo'laklarga yig'adi (karaoke uchun)"""
+    cues, cur = [], []
+    for w in words:
+        cur.append(w)
+        txt = " ".join(x[2] for x in cur)
+        if len(cur) >= max_words or len(txt) >= max_chars or w[2].endswith((".", "!", "?", ",", ":", "—")):
+            cues.append([cur[0][0], cur[-1][1], txt, [list(x) for x in cur]]); cur = []
+    if cur:
+        cues.append([cur[0][0], cur[-1][1], " ".join(x[2] for x in cur), [list(x) for x in cur]])
+    for i in range(len(cues) - 1):           # bo'laklar orasida bo'shliq qolmasin
+        cues[i][1] = max(cues[i][1], cues[i + 1][0])
+    return cues
 
 
 def fake_tts(text, mp3, srt):
@@ -76,6 +129,7 @@ def fake_tts(text, mp3, srt):
         out.append(f"{i}\n{f(t)} --> {f(e)}\n{' '.join(p)}\n")
         t = e
     Path(srt).write_text("\n".join(out), encoding="utf-8")
+    return spread(parse_subs(srt))
 
 
 async def render(script, durs, caps, out_mp4):
@@ -127,15 +181,18 @@ def mix(silent, mp3s, durs, out, script, work):
 
 def produce(script_path, out_dir, fake=False):
     script = json.loads(Path(script_path).read_text(encoding="utf-8"))
+    if "style" not in script and not script.get("story"):
+        import random   # ~40% postlar — kinetik tipografiya uslubida
+        script["style"] = "kinetic" if random.Random(script.get("id") or str(script.get("title"))).random() < .4 else "collage"
     out_dir = Path(out_dir); out_dir.mkdir(parents=True, exist_ok=True)
     work = Path(tempfile.mkdtemp())
     mp3s, durs, caps = [], [], []
     for i, sc in enumerate(script["scenes"]):
         mp3, srt = work / f"s{i}.mp3", work / f"s{i}.srt"
-        (fake_tts if fake else tts)(sc["say"], mp3, srt)
+        words = (fake_tts if fake else tts)(sc["say"], mp3, srt)
         mp3s.append(mp3)
         durs.append(round(dur(mp3) + PAD + LEAD, 3))
-        caps.append(parse_subs(srt))
+        caps.append(group_words(words))
     silent = work / "silent.mp4"
     asyncio.run(render(script, durs, caps, silent))
     info = mix(silent, mp3s, durs, out_dir / "video.mp4", script, work)

@@ -1,0 +1,76 @@
+{
+ "id": "026-attor-simurg",
+ "series": "Hikmat durdonalari",
+ "title": [
+  "30 TA QUSH",
+  "VA SIMURG‘ SIRI"
+ ],
+ "theme": "dusk",
+ "cover": {
+  "text": [
+   "MINGLAB QUSH",
+   "FAQAT 30 TASI",
+   "MANZILGA YETDI"
+  ],
+  "icons": [
+   "🐦",
+   "🪞"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "🐦",
+    "🪶",
+    "🪞"
+   ],
+   "say": "Sakkiz yuz yildan ortiq oldin yozilgan bir dostonda dunyoning hamma qushlari o‘z podshohini izlab yo‘lga chiqadi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "🧴",
+    "📖"
+   ],
+   "label": "Fariduddin\nAttor",
+   "say": "Bu doston muallifi — Nishopurlik Fariduddin Attor. “Attor” — dori-darmon sotuvchi degani. Dostonning nomi — “Mantiq ut-tayr”, ya’ni “Qushlar tili”."
+  },
+  {
+   "type": "steps",
+   "items": [
+    "Hudhud qushlarni yo‘lga boshlaydi",
+    "Har bir qush bahona topadi",
+    "Yetti vodiydan o‘tishadi",
+    "Ko‘plari yo‘lda qoladi"
+   ],
+   "say": "Qushlarni hudhud boshlaydi. Har biri qochish uchun bahona topadi. Ular yetti xatarli vodiydan o‘tishadi va ko‘plari yo‘lda qolib ketadi."
+  },
+  {
+   "type": "number",
+   "icon": "🐦",
+   "value": 30,
+   "unit": "qush",
+   "label": "Manzilga faqat o‘ttiztasi yetib boradi",
+   "say": "Minglab qushdan faqat o‘ttiztasi Simurg‘ning dargohiga yetib boradi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🪞"
+   ],
+   "text": "«Si murg‘» —\no‘ttiz qush",
+   "say": "Va ular hayratda qoladi: forscha “si murg‘” — “o‘ttiz qush” degani. Izlagan podshohlari ularning o‘zi edi. Haqiqat uzoqda emas, inson qalbida."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🐦"
+   ],
+   "text": "Siz qaysi qushsiz?\nBahona topadiganmi\nyo yo‘lga chiqadiganmi?",
+   "say": "Siz qaysi qushsiz: bahona topadiganmi yoki yo‘lga chiqadiganmi? Izohda yozing."
+  }
+ ],
+ "caption": "Minglab qush o‘z podshohi Simurg‘ni izlab yo‘lga chiqadi. Manzilga faqat 30 tasi yetadi. 🐦\n\nForscha “si murg‘” — “o‘ttiz qush”. Izlagan narsalari o‘zlari edi.\n\nFariduddin Attor, “Mantiq ut-tayr”. Alisher Navoiy unga javoban “Lison ut-tayr”ni yozgan.\n\n👇 Siz qaysi qushsiz? Izohda yozing.\n\n#attor #hikmat #tasavvuf #navoiy #adabiyot"
+}

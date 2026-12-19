@@ -1,0 +1,70 @@
+{
+ "id": "rumiy-shams-05",
+ "story": "rumiy-shams",
+ "episode": 5,
+ "series": "Hikoya · Rumiy va Shams",
+ "title": [
+  "RUMIY",
+  "VA SHAMS"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "IZLAGANINI",
+   "O‘Z ICHIDAN",
+   "TOPDI"
+  ],
+  "icons": [
+   "🪞",
+   "☀️"
+  ],
+  "episode": "5-QISM"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "icons": [
+    "🔍",
+    "🐫"
+   ],
+   "text": "Shams g‘oyib bo‘ldi. Rumiy uni izlab Damashqqa ketdi...",
+   "say": "Oldingi qismda: Shams g‘oyib bo‘ldi va Rumiy uni izlab Damashqqa ketdi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🪞"
+   ],
+   "text": "Izlagan narsasi\no‘zining\nichida edi",
+   "say": "Rumiy Damashq ko‘chalarida do‘stini topmadi. Lekin u bir narsani angladi: Shams uni o‘zgartirib bo‘lgan, uning ruhi endi o‘zi bilan birga."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "📜",
+    "☀️"
+   ],
+   "label": "«Devoni Shamsi\nTabriziy»",
+   "say": "U qaytib kelib, minglab g‘azal yozdi va ularni o‘z nomi bilan emas, Shams nomi bilan atadi: “Devoni Shamsi Tabriziy”."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "🎋",
+    "📖"
+   ],
+   "label": "«Masnaviy»",
+   "say": "Keyinchalik u eng mashhur asari — “Masnaviy”ni yozdi. U ney, ya’ni qamish nayning ayriliqdan shikoyati bilan boshlanadi."
+  },
+  {
+   "type": "cliff",
+   "icons": [
+    "🕯️",
+    "💍"
+   ],
+   "text": "Rumiy o‘z o‘limini\nnima deb\natagan?",
+   "say": "Rumiyning hayoti o‘ttiz yildan ko‘proq shunday davom etdi. Lekin eng hayratlisi — u o‘z o‘limini qanday atagani edi..."
+  }
+ ],
+ "caption": "5-qism. Rumiy Damashqda Shamsni topmadi — lekin uni o‘z ichida topdi. Minglab g‘azallarini Shams nomi bilan atadi, keyin “Masnaviy”ni yozdi. 🪞☀️\n\nEng hayratlisi esa — u o‘z o‘limini qanday atagani...\n\n👇 Taxmin qiling: nima deb atagan?\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #rumiy #shamstabriziy #tasavvuf #hikmat #maʼnaviyat"
+}

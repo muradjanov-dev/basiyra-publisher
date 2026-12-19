@@ -1,0 +1,74 @@
+{
+ "id": "029-rumiy-ney",
+ "series": "Hikmat durdonalari",
+ "title": [
+  "NEY NIMA",
+  "HIKOYA QILADI?"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "700 YILLIK KITOB",
+   "BITTA QAMISHDAN",
+   "BOSHLANADI"
+  ],
+  "icons": [
+   "🎋",
+   "📖"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "🎋",
+    "📖"
+   ],
+   "say": "Dunyodagi eng mashhur she’riy kitoblardan biri bitta qamish nay haqidagi hikoya bilan boshlanadi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "📖",
+    "👳"
+   ],
+   "label": "Rumiy,\n«Masnaviy»",
+   "say": "Bu — Jaloliddin Rumiyning “Masnaviy”si. Uning ilk satrlarida ney, ya’ni qamish nay o‘z ayriliqlaridan shikoyat qiladi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌾",
+    "✂️"
+   ],
+   "text": "Ney qamishzordan\nkesib olingan",
+   "say": "Ney qamishzordan kesib olingan. Shuning uchun uning ovozi doim mahzun: u o‘z vatanini, asliga qaytishni sog‘inadi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🧍",
+    "💭"
+   ],
+   "text": "Ney — bu\ninson qalbi",
+   "say": "Rumiy uchun ney — inson qalbining ramzi. Biz ham nimanidir sog‘inamiz va asl mohiyatimizni izlaymiz."
+  },
+  {
+   "type": "quote",
+   "icon": "🗺️",
+   "text": "Attor ishqning yetti shahrini kezib chiqdi, biz esa hali bir ko‘chaning muyulishidamiz",
+   "who": "Jaloliddin Rumiy",
+   "say": "Rumiy o‘zidan oldingi ustoz Attor haqida shunday degan: “Attor ishqning yetti shahrini kezib chiqdi, biz esa hali bir ko‘chaning muyulishidamiz.”"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🎋"
+   ],
+   "text": "Siz nimani\nsog‘inasiz?",
+   "say": "Sizning qalbingiz nimani sog‘inadi? Izohda yozing."
+  }
+ ],
+ "caption": "Rumiyning “Masnaviy”si qamish nayning ayriliqdan shikoyati bilan boshlanadi. 🎋\n\nNey qamishzordan kesib olingan — shuning uchun asliga qaytishni sog‘inadi. Rumiy uchun ney — inson qalbining ramzi.\n\n👇 Sizning qalbingiz nimani sog‘inadi? Izohda yozing.\n\n#rumiy #masnaviy #hikmat #tasavvuf #adabiyot"
+}

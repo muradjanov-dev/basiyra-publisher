@@ -14,7 +14,7 @@ Har bir fayl — bitta Reels. Fayl nomi: `NNN-qisqa-nom.json` (NNN — oldingi e
 }
 ```
 
-Ixtiyoriy: `"music": "wonder|mystery|calm|epic|none"`, `"sfx": "none|light|medium|rich"` — bo'lmasa avtomatik tasodifiy tanlanadi.
+Ixtiyoriy: `"style": "collage|kinetic"` (bo'lmasa ~40% kinetik — bej qog'oz, katta qizil serif kalit so'zlar; kalit so'zlarni `scene.kw` bilan berish mumkin), `"music": "wonder|mystery|calm|epic|none"`, `"sfx": "none|light|medium|rich"` — bo'lmasa avtomatik tasodifiy tanlanadi.
 
 ## Sahna turlari (har birida `say` — diktor matni)
 - `hook` — `icons` (1–3 emoji). Birinchi sahna doim hook.
@@ -36,7 +36,8 @@ Har sahnada ixtiyoriy `theme` (fonni almashtirish).
 - Mavzular Keto, savdo yoki biznes reklama bilan bog'liq bo'lmasin. Maqsad — tafakkurni ochish.
 - Seriyalar (navbatma-navbat, ketma-ket ikki post bir xil seriyadan bo'lmasin):
   Bizning olimlar · Bolaga tushuntirgandek · Tafakkur · Koinot sirlari · Hayvonlar dunyosi · Inson tanasi ·
-  Jumboq (javob caption oxirida, nuqtalardan keyin) · So‘zlar tarixi · Ixtirolar tarixi · Bilasizmi?
+  Jumboq (javob caption oxirida, nuqtalardan keyin) · So‘zlar tarixi · Ixtirolar tarixi · Bilasizmi? ·
+  Hikmat durdonalari (tasavvuf allomalari: Rumiy, Shams, Attor, Yassaviy, Naqshband, G‘ijduvoniy, Najmiddin Kubro, Navoiy — hikmat va hikoyalar; bahsli diniy masalalarsiz, samimiy va hurmat bilan)
 - Fon (theme) mavzuga mos va xilma-xil bo'lsin; ketma-ket ikkita postda bir xil fon bo'lmasin.
 - Mavzu takrorlanmasin: `scripts/` va `scripts/done/` dagi barcha mavzularni tekshiring.
 
@@ -54,3 +55,6 @@ Qism tuzilishi (5–6 sahna, 60–90 so'z):
 Caption: "N-qism. ..." + intriga + taxmin so'raydigan savol + "🔔 Davomi ertaga soat 20:00 da."
 
 Hikoyalar haqiqiy tarixiy/ilmiy voqealarga asoslanadi (5–8 qism). Har bir fakt tekshiriladi; aniq bo'lmagani "rivoyatga ko'ra" deb beriladi.
+
+## Ohang
+Samimiy, do'stona, hurmatli: tomoshabin bilan suhbatdek. Clickbait yolg'on yo'q — muqovadagi va'da videoda albatta ochiladi. Har bir post foydali bitta aniq bilim beradi.

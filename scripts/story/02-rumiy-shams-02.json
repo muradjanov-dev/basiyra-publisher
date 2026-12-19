@@ -1,0 +1,69 @@
+{
+ "id": "rumiy-shams-02",
+ "story": "rumiy-shams",
+ "episode": 2,
+ "series": "Hikoya · Rumiy va Shams",
+ "title": [
+  "RUMIY",
+  "VA SHAMS"
+ ],
+ "theme": "dusk",
+ "cover": {
+  "text": [
+   "40 KUN",
+   "ESHIK YOPIQ",
+   "ICHKARIDA NIMA BO‘LDI?"
+  ],
+  "icons": [
+   "🚪",
+   "🕯️"
+  ],
+  "episode": "2-QISM"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "icons": [
+    "🧥",
+    "❓"
+   ],
+   "text": "Konyada qora kiyimli sayyoh Rumiyga bir savol berdi va u javob topa olmadi...",
+   "say": "Oldingi qismda: qora kiyimli bir sayyoh Rumiyga savol berdi va u javob topa olmadi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "🧥",
+    "☀️"
+   ],
+   "label": "Shams\nTabriziy",
+   "say": "Bu sayyohning ismi Shams Tabriziy edi. Tabrizlik, butun umrini yo‘lda o‘tkazgan darvesh. “Shams” — quyosh degani."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🗣️"
+   ],
+   "text": "Savollar\nturlicha\nrivoyat qilinadi",
+   "say": "U bergan savol haqida turli rivoyatlar bor. Lekin barchasining mohiyati bitta: ilmni yod bilish boshqa, uni qalb bilan anglash boshqa."
+  },
+  {
+   "type": "number",
+   "icon": "🚪",
+   "value": 40,
+   "unit": "kun",
+   "label": "Rivoyatga ko‘ra, ular yolg‘iz suhbatlashgan",
+   "say": "Rivoyat qilinishicha, shundan keyin ikkalasi qirq kun yolg‘izlikda suhbatlashdi. Rumiy darslarini ham to‘xtatdi."
+  },
+  {
+   "type": "cliff",
+   "icons": [
+    "😠",
+    "🚪"
+   ],
+   "text": "Shogirdlar\nrashk qila boshladi.\nVa bir kuni...",
+   "say": "Shogirdlar ustozlarini yo‘qotib qo‘yganday bo‘ldi va rashk qila boshladi. Va bir kuni ertalab Konyada hamma hayron qoldi..."
+  }
+ ],
+ "caption": "2-qism. Sayyohning ismi — Shams Tabriziy. Rivoyatga ko‘ra, Rumiy bilan qirq kun yolg‘iz suhbatlashgan, Rumiy darslarini ham to‘xtatgan. ☀️\n\nShogirdlar rashk qila boshladi. Va bir kuni ertalab...\n\n👇 Nima bo‘lgan deb o‘ylaysiz? Izohda yozing.\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #rumiy #shamstabriziy #tasavvuf #hikmat #maʼnaviyat"
+}

@@ -1,0 +1,68 @@
+{
+ "id": "rumiy-shams-04",
+ "story": "rumiy-shams",
+ "episode": 4,
+ "series": "Hikoya · Rumiy va Shams",
+ "title": [
+  "RUMIY",
+  "VA SHAMS"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "BIR KECHA",
+   "ESHIK TAQILLADI",
+   "U QAYTMADI"
+  ],
+  "icons": [
+   "🚪",
+   "🌑"
+  ],
+  "episode": "4-QISM"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "icons": [
+    "🚶",
+    "🌙"
+   ],
+   "text": "Shams Damashqdan qaytdi. Lekin bu safar hammasi boshqacha tugadi...",
+   "say": "Oldingi qismda: Shams Damashqdan qaytdi. Lekin bu safar hammasi boshqacha tugadi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "😠"
+   ],
+   "text": "Norozilik\nyana kuchaydi",
+   "say": "Rumiy atrofidagi ba’zi odamlar, hatto uning o‘g‘illaridan biri ham Shamsga qarshi chiqdi. Norozilik yana kuchaydi."
+  },
+  {
+   "type": "number",
+   "icon": "🌑",
+   "value": 1248,
+   "unit": "yil, Konya",
+   "label": "Shams so‘nggi marta ko‘rilgan yil",
+   "say": "Bir ming ikki yuz qirq sakkizinchi yil. Rivoyatga ko‘ra, bir kecha Rumiy va Shams suhbatlashib o‘tirganda, eshik taqilladi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🚪"
+   ],
+   "text": "Shams chiqdi\nva boshqa\nhech qachon qaytmadi",
+   "say": "Shams eshikka chiqdi... va boshqa hech qachon qaytmadi. Uning taqdiri haqida bugungacha turli taxminlar bor."
+  },
+  {
+   "type": "cliff",
+   "icons": [
+    "🔍",
+    "🐫"
+   ],
+   "text": "Rumiy uni izlab\nDamashqqa ketdi.\nVa u yerda...",
+   "say": "Rumiy do‘stini izlab Damashqqa yo‘l oldi. Va o‘sha yerda u kutilmagan bir haqiqatni angladi. Qanday haqiqat?"
+  }
+ ],
+ "caption": "4-qism. 1248-yil. Rivoyatga ko‘ra, bir kecha eshik taqilladi. Shams chiqdi — va boshqa hech qachon qaytmadi. 🚪🌑\n\nRumiy uni izlab Damashqqa ketdi va u yerda bir haqiqatni angladi...\n\n👇 Qanday haqiqat deb o‘ylaysiz? Izohda yozing.\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #rumiy #shamstabriziy #tasavvuf #hikmat #maʼnaviyat"
+}

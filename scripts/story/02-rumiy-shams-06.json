@@ -1,0 +1,71 @@
+{
+ "id": "rumiy-shams-06",
+ "story": "rumiy-shams",
+ "episode": 6,
+ "series": "Hikoya · Rumiy va Shams",
+ "title": [
+  "RUMIY",
+  "VA SHAMS"
+ ],
+ "theme": "dusk",
+ "cover": {
+  "text": [
+   "O‘LIMNI",
+   "«VISOL KECHASI»",
+   "DEB ATAGAN"
+  ],
+  "icons": [
+   "🕯️",
+   "🌙"
+  ],
+  "episode": "6-QISM"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "icons": [
+    "🕯️",
+    "💍"
+   ],
+   "text": "Rumiy “Masnaviy”ni yozdi. Eng hayratlisi — u o‘z o‘limini qanday atagani edi...",
+   "say": "Oldingi qismda: Rumiy “Masnaviy”ni yozdi. Eng hayratlisi esa u o‘z o‘limini qanday atagani edi."
+  },
+  {
+   "type": "number",
+   "icon": "🕯️",
+   "value": 1273,
+   "unit": "yil, 17-dekabr",
+   "label": "Rumiy Konyada vafot etgan kun",
+   "say": "Rumiy bir ming ikki yuz yetmish uchinchi yil, o‘n yettinchi dekabrda Konyada vafot etdi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "💍",
+    "🌙"
+   ],
+   "text": "«Shabi arus» —\nvisol\nkechasi",
+   "say": "U o‘limni yo‘qotish emas, sevgan zoti bilan uchrashuv deb bilgan. Shuning uchun bu kecha “Shabi arus”, ya’ni visol kechasi deb ataladi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "🕌",
+    "🌍"
+   ],
+   "label": "Har yili\nKonyada yod etiladi",
+   "say": "Bugun ham har yili dekabrda Konyada bu kun yod etiladi. Uning she’rlari esa yetti asrdan beri dunyo bo‘ylab o‘qilmoqda."
+  },
+  {
+   "type": "cliff",
+   "icons": [
+    "📖",
+    "✨"
+   ],
+   "text": "Yangi hikoya\nertaga boshlanadi",
+   "stamp": "YANGI HIKOYA — ERTAGA 20:00",
+   "say": "Rumiy va Shamsning hikoyasi shu yerda tugadi. Ertaga esa yangi hikoya boshlanadi. O‘tkazib yubormang."
+  }
+ ],
+ "caption": "6-qism, final. Rumiy 1273-yil 17-dekabrda vafot etdi. U o‘limni ayriliq emas, uchrashuv deb bilgan — bu kecha “Shabi arus”, visol kechasi deb ataladi. 🕯️🌙\n\n👇 Rumiyning qaysi so‘zi sizga eng yaqin? Izohda yozing.\n🔔 Yangi hikoya ertaga soat 20:00 da.\n\n#hikoya #rumiy #shamstabriziy #tasavvuf #hikmat #maʼnaviyat"
+}
