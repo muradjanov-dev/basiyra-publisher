@@ -82,5 +82,75 @@
     "title": "Crossroads"
    }
   ]
+ },
+ "eleven": {
+  "wonder": [
+   {
+    "file": "eleven/curious-pizzicato.mp3",
+    "title": "curious-pizzicato",
+    "credit": ""
+   },
+   {
+    "file": "eleven/discovery-pulse.mp3",
+    "title": "discovery-pulse",
+    "credit": ""
+   },
+   {
+    "file": "eleven/dutar-groove.mp3",
+    "title": "dutar-groove",
+    "credit": ""
+   },
+   {
+    "file": "eleven/bright-steps.mp3",
+    "title": "bright-steps",
+    "credit": ""
+   }
+  ],
+  "mystery": [
+   {
+    "file": "eleven/riddle-pulse.mp3",
+    "title": "riddle-pulse",
+    "credit": ""
+   },
+   {
+    "file": "eleven/desert-secret.mp3",
+    "title": "desert-secret",
+    "credit": ""
+   },
+   {
+    "file": "eleven/night-chase.mp3",
+    "title": "night-chase",
+    "credit": ""
+   }
+  ],
+  "epic": [
+   {
+    "file": "eleven/rise-of-scholars.mp3",
+    "title": "rise-of-scholars",
+    "credit": ""
+   },
+   {
+    "file": "eleven/golden-age.mp3",
+    "title": "golden-age",
+    "credit": ""
+   }
+  ],
+  "calm": [
+   {
+    "file": "eleven/sufi-heart.mp3",
+    "title": "sufi-heart",
+    "credit": ""
+   },
+   {
+    "file": "eleven/reflective-beat.mp3",
+    "title": "reflective-beat",
+    "credit": ""
+   },
+   {
+    "file": "eleven/garden-morning.mp3",
+    "title": "garden-morning",
+    "credit": ""
+   }
+  ]
  }
 }
