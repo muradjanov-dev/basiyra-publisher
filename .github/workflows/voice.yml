@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install edge-tts==7.0.2
+      - run: pip install --upgrade edge-tts
       - name: Generate missing voice files
         env:
           VOICE: uz-UZ-SardorNeural
@@ -29,7 +29,7 @@ jobs:
             mp3="${t%.txt}.mp3"; vtt="${t%.txt}.vtt"
             if [ ! -f "$mp3" ] || [ "$t" -nt "$mp3" ]; then
               voice="$VOICE"; [ -f "$(dirname $t)/voice.cfg" ] && voice="$(cat $(dirname $t)/voice.cfg)"
-              edge-tts --voice "$voice" --rate=+0% --file "$t" --write-media "$mp3" --write-subtitles "$vtt"
+              for a in 1 2 3; do edge-tts --voice "$voice" --rate=+0% --file "$t" --write-media "$mp3" --write-subtitles "$vtt" && break; sleep 5; done; test -s "$mp3"
               echo "made $mp3"
             fi
           done
