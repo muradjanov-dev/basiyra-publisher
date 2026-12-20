@@ -1,0 +1,18 @@
+{
+  "caption": "Quyoshga qaraganingizda uni 8 daqiqa oldingi holatida ko‘rasiz. ☀️\n\nNur 150 million km ni taxminan 8 daqiqa 20 soniyada bosib o‘tadi. Yulduzlar esa — yuzlab yillik o‘tmish.\n\n👇 Bu fikr sizni hayratga soldimi? Izohda yozing.\n\n#koinot #quyosh #yorugʻlik #tafakkur #ilm",
+  "share_to_feed": true,
+  "source": "015-quyosh-8-daqiqa.json",
+  "sound": {
+    "music": "wonder",
+    "sfx": "rich",
+    "events": 34,
+    "track": "dutar-groove",
+    "credit": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "male",
+    "voice": "RaNVfTYq3HYeFPLng6XN"
+  },
+  "look": "ink"
+}
