@@ -1,0 +1,23 @@
+{
+  "caption": "Jim o‘tirgan bo‘lsangiz ham, Toshkentda soatiga ~1 260 km tezlikda aylanyapsiz. 🌍\n\nQuyosh atrofida esa Yer soatiga ~107 000 km uchadi. Biz sezmaymiz — hamma narsa biz bilan birga harakatlanadi.\n\n👇 Izohga \"SIR\" deb yozing — bonus sirni DM’ga yuboramiz 📩\n\n#tafakkur #koinot #yer #fizika #ilm",
+  "share_to_feed": true,
+  "source": "020-yer-tezligi.json",
+  "sound": {
+    "music": "mystery",
+    "sfx": "medium",
+    "events": 31,
+    "track": "riddle-pulse",
+    "credit": ""
+  },
+  "voice": {
+    "provider": "edge",
+    "gender": "female",
+    "voice": "uz-UZ-MadinaNeural"
+  },
+  "look": "chalk",
+  "dm": {
+    "keyword": "SIR",
+    "reply": "Yo‘q! Oyning tortishi tufayli Yerning aylanishi juda sekin-asta sekinlashyapti. Olimlarning hisobicha, dinozavrlar davri oxirida bir kun taxminan 23,5 soat bo‘lgan 🦖\n\n— Basiyra mind 🌙 Obuna bo‘lib turing, har kuni yangi sir.",
+    "public_reply": "DM’ga yubordik 📩"
+  }
+}
