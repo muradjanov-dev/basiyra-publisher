@@ -1,0 +1,18 @@
+{
+  "caption": "Beruniy turli toshlar va metallarning zichligini shunchalik aniq o‘lchaganki, natijalari bugungiga juda yaqin.\n\nBeruniy minerallar va metallarning solishtirma og‘irligini juda aniq o‘lchagan.\n\n👇 Beruniy haqida yana nimani bilasiz? Izohda yozing.\n\n#bizningolimlar #tarix #ilm #oʻzbekiston #beruniy #fizika\n\n🎵 Musiqa: Tanner Helland (CC BY 4.0)",
+  "share_to_feed": true,
+  "source": "074-beruniy-minerallar.json",
+  "sound": {
+    "music": "epic",
+    "sfx": "light",
+    "events": 5,
+    "track": "Destiny",
+    "credit": "Musiqa: Tanner Helland (CC BY 4.0)"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "male",
+    "voice": "9TwIsobDB8LwfbmaVTlt"
+  },
+  "look": "watercolor"
+}
