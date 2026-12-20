@@ -1,0 +1,18 @@
+{
+  "caption": "Yevropa shifokorlari qariyb besh asr bir buxorolik olimning kitobidan o‘qigan. 📖\n\nIbn Sinoning \"Tib qonunlari\" lotin tiliga tarjima qilinib, Yevropa universitetlarida asosiy darslik bo‘lgan.\n\n👇 Ibn Sinoning yana qaysi asarini bilasiz? Izohda yozing.\n\n#ibnsino #bizningolimlar #tibbiyot #buxoro #tarix #oʻzbekiston\n\n🎵 Musiqa: Tanner Helland (CC BY 4.0)",
+  "share_to_feed": true,
+  "source": "008-ibn-sino.json",
+  "sound": {
+    "music": "epic",
+    "sfx": "rich",
+    "events": 22,
+    "track": "Destiny",
+    "credit": "Musiqa: Tanner Helland (CC BY 4.0)"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "female",
+    "voice": "132QLQIkg1RJGmpicuhR"
+  },
+  "look": "riso"
+}
