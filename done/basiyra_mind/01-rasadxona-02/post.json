@@ -1,0 +1,18 @@
+{
+  "caption": "2-qism. Marmar yoy — Mirzo Ulug‘bek rasadxonasining qoldig‘i. Bu yerda 1018 yulduzning o‘rni hisoblangan. 🏛️⭐\n\nLekin 1449-yilda hammasi o‘zgardi...\n\n👇 Sizningcha, nima bo‘lgan? Izohda yozing.\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #yoqolganrasadxona #ulugbek #samarqand #tarix #oʻzbekiston\n\n🎵 Musiqa: Tanner Helland (CC BY 4.0)",
+  "share_to_feed": true,
+  "source": "01-rasadxona-02.json",
+  "sound": {
+    "music": "mystery",
+    "sfx": "rich",
+    "events": 50,
+    "track": "Nevermore",
+    "credit": "Musiqa: Tanner Helland (CC BY 4.0)"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "male",
+    "voice": "9TwIsobDB8LwfbmaVTlt"
+  },
+  "look": "blueprint"
+}
