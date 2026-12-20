@@ -1,0 +1,18 @@
+{
+  "caption": "Olti yuz yil oldin Samarqandda bir olim pi sonini o‘n olti xona aniqlikda hisoblab chiqqan.\n\nJamshid Koshiy 1424-yilda pi sonini 16 xona aniqlikda hisoblagan — bu rekord qariyb 170 yil saqlangan.\n\n👇 Pi sonining nechta xonasini yoddan bilasiz? Izohda yozing.\n\n#bizningolimlar #tarix #ilm #oʻzbekiston #koshiy #matematika\n\n🎵 Musiqa: Tanner Helland (CC BY 4.0)",
+  "share_to_feed": true,
+  "source": "030-koshiy-pi.json",
+  "sound": {
+    "music": "wonder",
+    "sfx": "medium",
+    "events": 11,
+    "track": "From Here",
+    "credit": "Musiqa: Tanner Helland (CC BY 4.0)"
+  },
+  "voice": {
+    "provider": "edge",
+    "gender": "female",
+    "voice": "uz-UZ-MadinaNeural"
+  },
+  "look": "ink"
+}
