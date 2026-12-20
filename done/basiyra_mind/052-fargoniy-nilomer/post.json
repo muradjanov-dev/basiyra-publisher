@@ -1,0 +1,18 @@
+{
+  "caption": "Misrda ming yildan ortiq vaqtdan beri turgan bir inshoot bor. Uni qurishda farg‘onalik olimning qo‘li bor.\n\nQohiradagi nilometr IX asrda al-Farg‘oniy loyihasi bilan qurilgan deb hisoblanadi.\n\n👇 Farg‘oniyning yana qaysi ishlarini bilasiz? Izohda yozing.\n\n#bizningolimlar #tarix #ilm #oʻzbekiston #fargoniy #misr\n\n🎵 Musiqa: Tanner Helland (CC BY 4.0)",
+  "share_to_feed": true,
+  "source": "052-fargoniy-nilomer.json",
+  "sound": {
+    "music": "wonder",
+    "sfx": "rich",
+    "events": 17,
+    "track": "From Here",
+    "credit": "Musiqa: Tanner Helland (CC BY 4.0)"
+  },
+  "voice": {
+    "provider": "edge",
+    "gender": "male",
+    "voice": "uz-UZ-SardorNeural"
+  },
+  "look": "ink"
+}
