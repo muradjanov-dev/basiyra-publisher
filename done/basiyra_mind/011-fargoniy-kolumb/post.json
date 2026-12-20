@@ -1,0 +1,18 @@
+{
+  "caption": "Kolumb Amerikaga suzishdan oldin farg‘onalik olim al-Farg‘oniyning hisob-kitoblarini o‘qigan. ⛵\n\nLekin u arab milini qisqaroq Rim mili deb o‘ylab, Yerni kichik hisoblagan — Osiyo yaqin deb suzib, Amerikaga duch kelgan.\n\n👇 Bu tarixni bilarmidingiz? Izohda yozing.\n\n#alfargoniy #bizningolimlar #kolumb #tarix #astronomiya #oʻzbekiston\n\n🎵 Musiqa: Tanner Helland (CC BY 4.0)",
+  "share_to_feed": true,
+  "source": "011-fargoniy-kolumb.json",
+  "sound": {
+    "music": "mystery",
+    "sfx": "rich",
+    "events": 20,
+    "track": "Nevermore",
+    "credit": "Musiqa: Tanner Helland (CC BY 4.0)"
+  },
+  "voice": {
+    "provider": "edge",
+    "gender": "male",
+    "voice": "uz-UZ-SardorNeural"
+  },
+  "look": "blueprint"
+}
