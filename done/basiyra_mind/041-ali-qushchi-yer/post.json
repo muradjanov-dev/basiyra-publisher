@@ -1,0 +1,18 @@
+{
+  "caption": "Yevropada Kopernik tug‘ilishidan oldin bir samarqandlik olim muhim savolni o‘rtaga tashlagan.\n\nAli Qushchi (1403–1474) Yerning harakatlanishi mumkinligini ilmiy asosda muhokama qilgan.\n\n👇 Ali Qushchi haqida oldin eshitganmisiz? Izohda yozing.\n\n#bizningolimlar #tarix #ilm #oʻzbekiston #aliqushchi #astronomiya",
+  "share_to_feed": true,
+  "source": "041-ali-qushchi-yer.json",
+  "sound": {
+    "music": "mystery",
+    "sfx": "medium",
+    "events": 8,
+    "track": "desert-secret",
+    "credit": ""
+  },
+  "voice": {
+    "provider": "edge",
+    "gender": "female",
+    "voice": "uz-UZ-MadinaNeural"
+  },
+  "look": "neon"
+}
