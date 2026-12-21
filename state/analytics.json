@@ -8,16 +8,16 @@
    "permalink": "https://www.instagram.com/reel/DhIBMAQAHZN/",
    "voice": null,
    "metrics": {
-    "views": 19,
+    "views": 20,
     "reach": 8,
     "saved": 0,
     "shares": 4,
-    "likes": 6,
+    "likes": 7,
     "comments": 2,
-    "total_interactions": 16,
-    "ig_reels_avg_watch_time": 10380
+    "total_interactions": 17,
+    "ig_reels_avg_watch_time": 9866
    },
-   "score": 153
+   "score": 157
   },
   "002-ulugbek": {
    "series": "Bizning olimlar",
@@ -27,16 +27,16 @@
    "permalink": "https://www.instagram.com/reel/DhIY01MAKc1/",
    "voice": null,
    "metrics": {
-    "views": 140,
-    "reach": 121,
+    "views": 141,
+    "reach": 122,
     "saved": 0,
     "shares": 10,
     "likes": 11,
     "comments": 8,
     "total_interactions": 32,
-    "ig_reels_avg_watch_time": 6446
+    "ig_reels_avg_watch_time": 6450
    },
-   "score": 487
+   "score": 488
   },
   "003-internet": {
    "series": "Bolaga tushuntirgandek",
@@ -47,7 +47,7 @@
    "voice": null,
    "metrics": {
     "views": 140,
-    "reach": 114,
+    "reach": 115,
     "saved": 0,
     "shares": 0,
     "likes": 6,
@@ -65,16 +65,16 @@
    "permalink": "https://www.instagram.com/reel/DhIvUvbBXX-/",
    "voice": null,
    "metrics": {
-    "views": 147,
-    "reach": 124,
+    "views": 151,
+    "reach": 129,
     "saved": 0,
     "shares": 12,
     "likes": 5,
     "comments": 11,
     "total_interactions": 32,
-    "ig_reels_avg_watch_time": 8694
+    "ig_reels_avg_watch_time": 8489
    },
-   "score": 550
+   "score": 554
   },
   "005-xorazmiy": {
    "series": "Bizning olimlar",
@@ -84,16 +84,16 @@
    "permalink": "https://www.instagram.com/reel/DhI7g9aOFtH/",
    "voice": null,
    "metrics": {
-    "views": 79,
-    "reach": 69,
+    "views": 87,
+    "reach": 79,
     "saved": 0,
     "shares": 6,
     "likes": 4,
     "comments": 6,
     "total_interactions": 19,
-    "ig_reels_avg_watch_time": 4930
+    "ig_reels_avg_watch_time": 5130
    },
-   "score": 289
+   "score": 297
   },
   "006-osmon-kok": {
    "series": "Bolaga tushuntirgandek",
@@ -103,16 +103,16 @@
    "permalink": "https://www.instagram.com/reel/DhI9wLThs8B/",
    "voice": "elevenlabs",
    "metrics": {
-    "views": 117,
-    "reach": 104,
+    "views": 119,
+    "reach": 107,
     "saved": 0,
     "shares": 5,
     "likes": 4,
     "comments": 4,
     "total_interactions": 13,
-    "ig_reels_avg_watch_time": 8123
+    "ig_reels_avg_watch_time": 8048
    },
-   "score": 286
+   "score": 288
   },
   "01-rasadxona-01": {
    "series": "Hikoya · Yo‘qolgan rasadxona",
@@ -160,16 +160,16 @@
    "permalink": "https://www.instagram.com/reel/DhJSLcuB9GP/",
    "voice": "elevenlabs",
    "metrics": {
-    "views": 131,
-    "reach": 111,
+    "views": 133,
+    "reach": 113,
     "saved": 1,
     "shares": 0,
-    "likes": 3,
+    "likes": 4,
     "comments": 0,
-    "total_interactions": 4,
-    "ig_reels_avg_watch_time": 10812
+    "total_interactions": 6,
+    "ig_reels_avg_watch_time": 10615
    },
-   "score": 155
+   "score": 160
   },
   "015-quyosh-8-daqiqa": {
    "series": "Koinot sirlari",
@@ -183,12 +183,12 @@
     "reach": 0,
     "saved": 0,
     "shares": 0,
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 6408
    },
-   "score": 0
+   "score": 3
   },
   "020-yer-tezligi": {
    "series": "Tafakkur",
@@ -198,16 +198,16 @@
    "permalink": "https://www.instagram.com/reel/DhJ7ItYCdGT/",
    "voice": "edge",
    "metrics": {
-    "views": 74,
-    "reach": 56,
+    "views": 108,
+    "reach": 98,
     "saved": 0,
     "shares": 0,
     "likes": 1,
     "comments": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 3752
+    "ig_reels_avg_watch_time": 3869
    },
-   "score": 77
+   "score": 111
   },
   "109-seneka-vaqt": {
    "series": "Tafakkur",
@@ -227,57 +227,272 @@
     "ig_reels_avg_watch_time": 0
    },
    "score": 0
+  },
+  "008-ibn-sino": {
+   "series": "Bizning olimlar",
+   "title": "IBN SINO KITOBI NECHA ASR O‘QILGAN?",
+   "words": 82,
+   "published_at": "2026-12-20T21:20:55.543014+00:00",
+   "permalink": "https://www.instagram.com/reel/DhL2s3PSa4K/",
+   "voice": "elevenlabs",
+   "metrics": {
+    "views": 112,
+    "reach": 97,
+    "saved": 0,
+    "shares": 3,
+    "likes": 2,
+    "comments": 0,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 6114
+   },
+   "score": 193
+  },
+  "01-rasadxona-02": {
+   "series": "Hikoya · Yo‘qolgan rasadxona",
+   "title": "YO‘QOLGAN RASADXONA SIRI",
+   "words": 86,
+   "published_at": "2026-12-20T15:25:17.079450+00:00",
+   "permalink": "https://www.instagram.com/reel/DhLN9Z7KcC0/",
+   "voice": "elevenlabs",
+   "metrics": {
+    "views": 102,
+    "reach": 97,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 2865
+   },
+   "score": 102
+  },
+  "011-fargoniy-kolumb": {
+   "series": "Bizning olimlar",
+   "title": "KOLUMB QAYSI O‘ZBEK OLIMINI O‘QIGAN?",
+   "words": 67,
+   "published_at": "2026-12-20T17:24:54.263641+00:00",
+   "permalink": "https://www.instagram.com/reel/DhLbsLDBlZX/",
+   "voice": "edge",
+   "metrics": {
+    "views": 122,
+    "reach": 110,
+    "saved": 0,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 7496
+   },
+   "score": 125
+  },
+  "023-forobiy": {
+   "series": "Bizning olimlar",
+   "title": "FOROBIYNI NEGA «IKKINCHI MUALLIM» DEYISHADI?",
+   "words": 71,
+   "published_at": "2026-12-21T03:21:14.823156+00:00",
+   "permalink": "https://www.instagram.com/reel/DhMf8hxueQ-/",
+   "voice": "elevenlabs",
+   "metrics": {
+    "views": 51,
+    "reach": 35,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 11068
+   },
+   "score": 51
+  },
+  "030-koshiy-pi": {
+   "series": "Bizning olimlar",
+   "title": "JAMSHID KOSHIY PI SONINI QANDAY TOPGAN?",
+   "words": 64,
+   "published_at": "2026-12-20T04:58:00.508458+00:00",
+   "permalink": "https://www.instagram.com/reel/DhKGOazJJX1/",
+   "voice": "edge",
+   "metrics": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 4557
+   },
+   "score": 3
+  },
+  "041-ali-qushchi-yer": {
+   "series": "Bizning olimlar",
+   "title": "ALI QUSHCHI NIMANI ISBOTLAMOQCHI EDI?",
+   "words": 57,
+   "published_at": "2026-12-20T18:21:25.186738+00:00",
+   "permalink": "https://www.instagram.com/reel/DhLiKSWCVd8/",
+   "voice": "edge",
+   "metrics": {
+    "views": 120,
+    "reach": 104,
+    "saved": 0,
+    "shares": 0,
+    "likes": 2,
+    "comments": 1,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 4532
+   },
+   "score": 134
+  },
+  "052-fargoniy-nilomer": {
+   "series": "Bizning olimlar",
+   "title": "FARG‘ONIY NIL DARYOSINI O‘LCHAGAN",
+   "words": 58,
+   "published_at": "2026-12-20T09:19:48.991018+00:00",
+   "permalink": "https://www.instagram.com/reel/DhKkLyBt-zI/",
+   "voice": "edge",
+   "metrics": {
+    "views": 129,
+    "reach": 110,
+    "saved": 0,
+    "shares": 0,
+    "likes": 2,
+    "comments": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 6493
+   },
+   "score": 135
+  },
+  "063-beruniy-hindiston": {
+   "series": "Bizning olimlar",
+   "title": "BERUNIY HINDISTONNI QANDAY O‘RGANGAN?",
+   "words": 58,
+   "published_at": "2026-12-21T00:22:06.316941+00:00",
+   "permalink": "https://www.instagram.com/reel/DhMLcerzfkT/",
+   "voice": "elevenlabs",
+   "metrics": {
+    "views": 119,
+    "reach": 104,
+    "saved": 0,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 11119
+   },
+   "score": 122
+  },
+  "074-beruniy-minerallar": {
+   "series": "Bizning olimlar",
+   "title": "BERUNIY TOSHLARNI QANDAY TORTGAN?",
+   "words": 56,
+   "published_at": "2026-12-20T21:37:14.521952+00:00",
+   "permalink": "https://www.instagram.com/reel/DhL4k00ogeV/",
+   "voice": "elevenlabs",
+   "metrics": {
+    "views": 123,
+    "reach": 111,
+    "saved": 0,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 8695
+   },
+   "score": 126
+  },
+  "139-h-sabr": {
+   "series": "Hikmat durdonalari",
+   "title": "SABR TAGI — SARIQ OLTIN",
+   "words": 52,
+   "published_at": "2026-12-20T06:18:53.867054+00:00",
+   "permalink": "https://www.instagram.com/p/DhKPhe7ki9d/",
+   "voice": null,
+   "metrics": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 1
+   },
+   "score": 3
+  },
+  "152-xatoni-tan-olish": {
+   "series": "Tafakkur",
+   "title": "ENG KUCHLI 3 SO‘Z",
+   "words": 50,
+   "published_at": "2026-12-20T12:19:21.387693+00:00",
+   "permalink": "https://www.instagram.com/p/DhK4w5Aj3Nu/",
+   "voice": null,
+   "metrics": {
+    "views": 2,
+    "reach": 1,
+    "saved": 0,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 1
+   },
+   "score": 5
   }
  },
  "series": {
-  "Bizning olimlar": {
+  "Bolaga tushuntirgandek": {
    "n": 2,
-   "score": 440.68311313472225,
-   "views": 219,
-   "shares": 16,
+   "score": 454.0,
+   "views": 259,
+   "shares": 5,
    "saved": 0,
-   "avg": 220.3
+   "avg": 227.0
   },
   "Hikoya · Yo‘qolgan rasadxona": {
-   "n": 1,
-   "score": 173.64362276217594,
-   "views": 12,
+   "n": 2,
+   "score": 370.16491787638887,
+   "views": 114,
    "shares": 9,
    "saved": 0,
-   "avg": 173.6
+   "avg": 185.1
   },
   "?": {
    "n": 1,
-   "score": 121.3605405621875,
-   "views": 19,
+   "score": 157.0,
+   "views": 20,
    "shares": 4,
    "saved": 0,
-   "avg": 121.4
-  },
-  "Bolaga tushuntirgandek": {
-   "n": 2,
-   "score": 218.27375674321758,
-   "views": 257,
-   "shares": 5,
-   "saved": 0,
-   "avg": 109.1
+   "avg": 157.0
   },
   "Tafakkur": {
-   "n": 5,
-   "score": 348.2455197510416,
-   "views": 352,
+   "n": 6,
+   "score": 828.3987662625578,
+   "views": 394,
    "shares": 12,
    "saved": 1,
-   "avg": 69.6
+   "avg": 138.1
+  },
+  "Bizning olimlar": {
+   "n": 10,
+   "score": 1151.0891011329281,
+   "views": 1004,
+   "shares": 19,
+   "saved": 0,
+   "avg": 115.1
   },
   "Koinot sirlari": {
    "n": 1,
-   "score": 0.0,
+   "score": 3.0,
    "views": 0,
    "shares": 0,
    "saved": 0,
-   "avg": 0.0
+   "avg": 3.0
+  },
+  "Hikmat durdonalari": {
+   "n": 1,
+   "score": 2.790215335277778,
+   "views": 0,
+   "shares": 0,
+   "saved": 0,
+   "avg": 2.8
   }
  },
- "updated": "2026-12-20T04:37:43.738891+00:00"
+ "updated": "2026-12-21T04:38:12.068710+00:00"
 }
