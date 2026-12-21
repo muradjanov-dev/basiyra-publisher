@@ -1,0 +1,26 @@
+{
+ "el_m0": {
+  "stt": "Navoiy o'z mablag'idan ko'priklar qurdirgan. Ma'nosi: O'zgalarning g'ami sizning g'amingiz.",
+  "show": "Navoiy o‘z mablag‘idan ko‘priklar qurdirgan. Ma’nosi: o‘zgalarning g‘ami — sizning g‘amingiz."
+ },
+ "el_m1": {
+  "stt": "Tog' yonida bog' bor. San'at va ne'mat haqida o'ylab ko'ring. G'alati tuyg'u.",
+  "show": "Tog‘ yonida bog‘ bor. San’at va ne’mat haqida o‘ylab ko‘ring, g‘alati tuyg‘u."
+ },
+ "el_f0": {
+  "stt": "Navoiy o'z mablag'idan ko'priklari qurdirgan. Ma'nosi: o'zgalarning g'ami sizning g'amingiz.",
+  "show": "Navoiy o‘z mablag‘idan ko‘priklar qurdirgan. Ma’nosi: o‘zgalarning g‘ami — sizning g‘amingiz."
+ },
+ "el_f1": {
+  "stt": "Tog' yonida bog' bor. San'at va ne'mat haqida o'ylab ko'ring. G'alati tuyg'u.",
+  "show": "Tog‘ yonida bog‘ bor. San’at va ne’mat haqida o‘ylab ko‘ring, g‘alati tuyg‘u."
+ },
+ "edge0": {
+  "stt": "Navoiy o'z mablag'idan ko'priklar qurdirgan. Ma'nosi: o'zgalarning g'ami sizning g'amingiz.",
+  "show": "Navoiy o‘z mablag‘idan ko‘priklar qurdirgan Ma’nosi o‘zgalarning g‘ami sizning g‘amingiz"
+ },
+ "edge1": {
+  "stt": "Tog' yonida bog' bor. San'at va ne'mat haqida o'ylab ko'ring. G'alati tuyg'u.",
+  "show": "Tog‘ yonida bog‘ bor San’at va ne’mat haqida o‘ylab ko‘ring g‘alati tuyg‘u"
+ }
+}
