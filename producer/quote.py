@@ -54,11 +54,26 @@ async def _frames(q, mp4):
         ff.stdin.close(); ff.wait(); await b.close()
 
 
+def reflect_music(dur, rng):
+    """iqtiboslarga faqat sokin, o'ylantiruvchi musiqa (quvnoq treklar yo'q)"""
+    pool = (audio.MUSIC.get("eleven") or {}).get("reflect") or []
+    if not pool:
+        return None
+    t = pool[int(rng.integers(len(pool)))]
+    f = ROOT / "producer" / "music" / t["file"]
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(f), "-f", "f32le", "-ac", "1", "-ar", str(audio.SR), "-"], capture_output=True, check=True).stdout
+    x = np.frombuffer(raw, np.float32).copy()
+    n = int(dur * audio.SR); off = int(rng.integers(0, max(1, len(x) - n))) if len(x) > n else 0
+    x = x[off:off + n]; x = x / (np.sqrt((x ** 2).mean()) + 1e-6) * .12
+    audio.LAST_TRACK.update(title=t["title"], credit=t.get("credit", ""))
+    return x
+
+
 def produce_quote(qpath, out):
     q = json.loads(Path(qpath).read_text(encoding="utf-8")); out = Path(out); out.mkdir(parents=True, exist_ok=True)
     silent = out / "silent.mp4"; asyncio.run(_frames(q, silent))
     rng = np.random.default_rng(abs(hash(q["id"])) % 2**32)
-    mus = audio.real_music(rng.choice(["calm", "wonder"]), DUR, rng)
+    mus = reflect_music(DUR, rng)
     sr = audio.SR; n = int(DUR * sr)
     mus = np.zeros(n, np.float32) if mus is None else np.resize(np.asarray(mus, np.float32), n)
     fade = np.ones(n, np.float32); k = int(1.5 * sr); fade[:int(.6 * sr)] = np.linspace(0, 1, int(.6 * sr)); fade[-k:] = np.linspace(1, 0, k)

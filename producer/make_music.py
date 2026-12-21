@@ -31,6 +31,31 @@ def compose(prompt, ms, out):
         out.write_bytes(f.read())
 
 
+REFLECT = [
+    ("reflect-ney-dusk", "Slow contemplative ambient: solo ney flute over soft sustained strings and a warm drone, 60 bpm, no drums, melancholic yet hopeful, spacious, meditative, instrumental, no vocals"),
+    ("reflect-piano-rain", "Sparse reflective solo piano with soft rain ambience and gentle cello, 62 bpm, no drums, introspective, quiet and tender, instrumental, no vocals"),
+    ("reflect-oud-night", "Calm oud improvisation with soft frame drum heartbeat far in the background and warm pad, 66 bpm, nostalgic, thoughtful, instrumental, no vocals"),
+    ("reflect-strings-light", "Slow cinematic strings swelling gently with a celesta melody, 58 bpm, no drums, wistful and uplifting, like a quiet realization, instrumental, no vocals"),
+    ("reflect-dutar-soft", "Soft fingerpicked dutar melody with a low drone and airy pad, 64 bpm, no percussion, peaceful Central Asian evening mood, instrumental, no vocals"),
+]
+
+
+def reflect():
+    OUT.mkdir(parents=True, exist_ok=True)
+    idx_p = ROOT / "music" / "index.json"; idx = json.loads(idx_p.read_text())
+    el = idx.setdefault("eleven", {}); lst = el.setdefault("reflect", [])
+    for slug, prompt in REFLECT:
+        f = OUT / f"{slug}.mp3"
+        if not f.exists():
+            try:
+                compose(prompt, 45000, f); print("yasaldi:", slug)
+            except urllib.error.HTTPError as e:
+                print("xato:", slug, e.code, e.read().decode()[:300]); continue
+        if not any(t["file"] == f"eleven/{slug}.mp3" for t in lst):
+            lst.append({"file": f"eleven/{slug}.mp3", "title": slug, "credit": ""})
+    idx_p.write_text(json.dumps(idx, ensure_ascii=False, indent=1))
+
+
 STINGS = [
     ("brand-sting-1", "Warm magical brand logo sting: a soft ney flute note rising into a bright chime sparkle, gentle and memorable, 2 seconds"),
     ("brand-sting-2", "Short uplifting sonic logo: plucked dutar arpeggio ending on a shimmering bell, friendly and warm, 2 seconds"),
@@ -86,5 +111,7 @@ def main():
 if __name__ == "__main__":
     if "--stings" in sys.argv:
         stings()
+    elif "--reflect" in sys.argv:
+        reflect()
     else:
         main()
