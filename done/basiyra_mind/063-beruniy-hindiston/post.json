@@ -1,0 +1,18 @@
+{
+  "caption": "Ming yil oldin bir olim boshqa xalqni tushunish uchun uning tilini o‘rganishga qaror qildi.\n\nBeruniy sanskrit tilini o‘rganib, \"Hindiston\" asarini yozgan — boshqa xalqni uning manbalari orqali tushunish namunasi.\n\n👇 Siz qaysi tilni o‘rganmoqchisiz? Izohda yozing.\n\n#bizningolimlar #tarix #ilm #oʻzbekiston #beruniy",
+  "share_to_feed": true,
+  "source": "063-beruniy-hindiston.json",
+  "sound": {
+    "music": "mystery",
+    "sfx": "medium",
+    "events": 14,
+    "track": "riddle-pulse",
+    "credit": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "male",
+    "voice": "RaNVfTYq3HYeFPLng6XN"
+  },
+  "look": "ukiyoe"
+}
