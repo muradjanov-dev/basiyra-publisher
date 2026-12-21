@@ -1,15 +1,15 @@
-"""Muzey kolleksiyalaridan erkin (CC0 / public domain) rasmlar: The Met Open Access API (kalitsiz).
+"""Muzey kolleksiyalaridan erkin (CC0) rasmlar: Cleveland Museum of Art Open Access API (kalitsiz). (The Met API endi 410 qaytaradi.)
 Har iqtibosning "art" maydoni: {"met_id": 451725} yoki {"q": "Gulistan of Sa'di", "dept": 14}.
 Natija: images/quotes/<id>.jpg + <id>.json (muallif, nom, sana — kredit uchun).
 """
 import json, urllib.parse, urllib.request
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
-API = "https://collectionapi.metmuseum.org/public/collection/v1"
+API = "https://openaccess-api.clevelandart.org/api/artworks/"
 USED = ROOT / "state" / "art_used.json"
 # payg'ambar tasviri, yalang'ochlik, zo'ravonlik — ishlatilmaydi
 BAD = ("prophet", "muhammad", "mi'raj", "miraj", "ascension", "nude", "venus", "bath", "battle", "execution", "death", "slay", "kill",
-       "crucifix", "madonna", "christ", "saint", "virgin", "wine", "drinking", "bacchus", "jesus")
+       "crucifix", "madonna", "christ", "saint", "virgin", "wine", "drinking", "bacchus", "jesus", "kills", "div", "demon", "slays", "dead", "blood", "torture")
 
 
 def get(url, tries=3):
@@ -34,7 +34,8 @@ def used():
 
 def ok(o):
     t = (o.get("title") or "").lower()
-    return o.get("isPublicDomain") and (o.get("primaryImage") or o.get("primaryImageSmall")) and not any(b in t for b in BAD)
+    img = ((o.get("images") or {}).get("print") or (o.get("images") or {}).get("web") or {}).get("url")
+    return (o.get("share_license_status") == "CC0") and img and not any(w in t for w in BAD)
 
 
 def fetch(q):
@@ -42,34 +43,26 @@ def fetch(q):
     if out.exists():
         return out
     art = q.get("art") or {}
-    ids = [art["met_id"]] if art.get("met_id") else []
-    if art.get("q"):
-        params = {"hasImages": "true", "q": art["q"]}
-        if art.get("dept"):
-            params["departmentId"] = art["dept"]
-        ids += json.loads(get(f"{API}/search?{urllib.parse.urlencode(params)}")).get("objectIDs") or []
-    print("muzey qidiruvi:", art, "natija:", len(ids))
+    params = {"q": art.get("q") or "landscape", "cc0": 1, "has_image": 1, "limit": 40}
+    if art.get("type"):
+        params["type"] = art["type"]
+    data = json.loads(get(API + "?" + urllib.parse.urlencode(params))).get("data") or []
+    print("muzey qidiruvi:", params["q"], "natija:", len(data))
     seen = used()
-    for oid in ids[:40]:
-        if oid in seen and not art.get("met_id"):
+    for o in data:
+        if o.get("id") in seen or not ok(o):
             continue
+        ims = o["images"]; url = (ims.get("print") or ims.get("web"))["url"]
         try:
-            o = json.loads(get(f"{API}/objects/{oid}", 2))
+            blob = get(url)
         except Exception:  # noqa: BLE001
             continue
-        if not ok(o):
-            print("  mos emas:", oid, (o.get("title") or "")[:60], o.get("isPublicDomain"))
-            continue
-        img = o.get("primaryImage") or o.get("primaryImageSmall")
-        try:
-            data = get(img)
-        except Exception:  # noqa: BLE001
-            data = get(o["primaryImageSmall"])
-        out.parent.mkdir(parents=True, exist_ok=True); out.write_bytes(data)
-        meta = {"met_id": oid, "title": o.get("title"), "artist": o.get("artistDisplayName"), "date": o.get("objectDate"),
-                "url": o.get("objectURL"), "license": "The Met Open Access (CC0)"}
+        out.parent.mkdir(parents=True, exist_ok=True); out.write_bytes(blob)
+        who = "; ".join((c.get("description") or "").split(" (")[0] for c in (o.get("creators") or [])[:2]) or None
+        meta = {"cma_id": o.get("id"), "title": o.get("title"), "artist": who, "date": o.get("creation_date"), "url": o.get("url"),
+                "license": "Cleveland Museum of Art, Open Access (CC0)"}
         out.with_suffix(".json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
-        seen.add(oid); USED.parent.mkdir(parents=True, exist_ok=True); USED.write_text(json.dumps(sorted(seen)))
-        print("rasm:", oid, o.get("title"))
+        seen.add(o.get("id")); USED.parent.mkdir(parents=True, exist_ok=True); USED.write_text(json.dumps(sorted(seen)))
+        print("rasm:", o.get("id"), o.get("title"))
         return out
     return None

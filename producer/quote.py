@@ -28,7 +28,7 @@ def credit_for(q):
         return ""
     d = json.loads(m.read_text(encoding="utf-8"))
     who = d.get("artist") or "noma'lum rassom"
-    return f"Rasm: {who}, {d.get('date') or ''} — The Met (CC0)".replace(", —", " —")
+    return f"Rasm: {who}, {d.get('date') or ''} — Cleveland Museum of Art (CC0)".replace(", —", " —")
 
 
 async def _frames(q, mp4):
