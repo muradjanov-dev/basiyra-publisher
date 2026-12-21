@@ -1,0 +1,18 @@
+{
+  "caption": "4-qism. Yulduzlar jadvalini qutqargan odam — Ali Qushchi, Ulug‘bekning shogirdi. Samarqand → Hirot → Tabriz → Istanbul. 🦅📜\n\nLekin jadvalning sayohati tugamadi...\n\n👇 Sizningcha, qaysi universitet? Izohda yozing.\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #yoqolganrasadxona #ulugbek #samarqand #tarix #oʻzbekiston\n\n🎵 Musiqa: Tanner Helland (CC BY 4.0)",
+  "share_to_feed": true,
+  "source": "01-rasadxona-04.json",
+  "sound": {
+    "music": "epic",
+    "sfx": "light",
+    "events": 11,
+    "track": "Nevermore",
+    "credit": "Musiqa: Tanner Helland (CC BY 4.0)"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "male",
+    "voice": "9TwIsobDB8LwfbmaVTlt"
+  },
+  "look": "blueprint"
+}
