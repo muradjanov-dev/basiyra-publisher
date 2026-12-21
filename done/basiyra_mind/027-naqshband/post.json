@@ -1,0 +1,15 @@
+{
+  "type": "carousel",
+  "images": [
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/a80d3ce2c8176871c018b9fb9edc05afd214e217/carousel/027-naqshband/01.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/a80d3ce2c8176871c018b9fb9edc05afd214e217/carousel/027-naqshband/02.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/a80d3ce2c8176871c018b9fb9edc05afd214e217/carousel/027-naqshband/03.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/a80d3ce2c8176871c018b9fb9edc05afd214e217/carousel/027-naqshband/04.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/a80d3ce2c8176871c018b9fb9edc05afd214e217/carousel/027-naqshband/05.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/a80d3ce2c8176871c018b9fb9edc05afd214e217/carousel/027-naqshband/06.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/a80d3ce2c8176871c018b9fb9edc05afd214e217/carousel/027-naqshband/07.jpg"
+  ],
+  "caption": "\"Dil ba yoru dast ba kor\" — qalbingiz Alloh bilan, qo‘lingiz ish bilan. 🤲\n\nBahouddin Naqshbandga nisbat beriladigan bu shior asrlar davomida mehnat va ma’naviyatni birlashtirgan.\n\n👉 Varaqlang — davomi keyingi sahifalarda. Qaysi sahifa sizni hayratlantirdi? Izohda yozing.\n\n#naqshband #buxoro #hikmat #tasavvuf #maʼnaviyat",
+  "source": "027-naqshband.json",
+  "palette": "gilded"
+}
