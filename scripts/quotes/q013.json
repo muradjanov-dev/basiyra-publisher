@@ -7,5 +7,9 @@
   "kind": "emblem",
   "paper": "sand",
   "image_prompt": "a calm still lake with a single stone ripple, dusk, photorealistic, minimal",
-  "caption": "«Kuchli odam kurashda yenguvchi emas, g‘azab paytida o‘zini tuta oluvchidir.»\n— Payg‘ambarimiz ﷺ, Imom Buxoriy va Muslim rivoyati\n\nOxirgi marta g‘azabingizni qanday yengdingiz? 👇 Izohda yozing.\n\n#hadis #gazab #sabr #tafakkur #kuch"
+  "caption": "«Kuchli odam kurashda yenguvchi emas, g‘azab paytida o‘zini tuta oluvchidir.»\n— Payg‘ambarimiz ﷺ, Imom Buxoriy va Muslim rivoyati\n\nOxirgi marta g‘azabingizni qanday yengdingiz? 👇 Izohda yozing.\n\n#hadis #gazab #sabr #tafakkur #kuch",
+  "art": {
+    "q": "lake landscape calm",
+    "dept": 11
+  }
 }

@@ -118,7 +118,7 @@ def main():
         feats = {}
     if not use_story and not preview and hour in feats.get("quote_hours", [2, 14, 18, 23]):
         import quote   # hikmat reeli (ovozsiz) — faqat real rasmi tayyor bo'lgan iqtiboslar
-        qs = [f for f in sorted((ROOT / "scripts" / "quotes").glob("*.json")) if quote.image_for(json.loads(f.read_text(encoding="utf-8"))) or not feats.get("quote_require_image", True)]
+        qs = [f for f in sorted((ROOT / "scripts" / "quotes").glob("*.json")) if quote.image_for(json.loads(f.read_text(encoding="utf-8")), fetch=True) or not feats.get("quote_require_image", True)][:1]
         if qs:
             quote.produce_quote(qs[0], q / qs[0].stem)
             done = qs[0].parent / "done"; done.mkdir(parents=True, exist_ok=True); shutil.move(str(qs[0]), done / qs[0].name)

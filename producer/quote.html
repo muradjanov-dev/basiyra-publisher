@@ -42,9 +42,13 @@ function medallion(x,y,r,kind,t){c.save();c.beginPath();c.arc(x,y,r,0,TAU);c.cli
  c.fillStyle='#2a221c';c.beginPath();c.arc(-18,-24,4.5,0,TAU);c.arc(18,-24,4.5,0,TAU);c.fill();
  c.restore();c.save();c.strokeStyle='rgba(255,250,240,.55)';c.lineWidth=3;c.beginPath();c.arc(x,y,r-2,0,TAU);c.stroke();c.restore()}
 function wrap(t,mw){const out=[];for(const para of String(t).split('\n')){const ws=para.split(/\s+/);let l='';for(const w of ws){const tt=l?l+' '+w:w;if(c.measureText(tt).width>mw&&l){out.push(l);l=w}else l=tt}out.push(l)}return out}
+function artPanel(t,reel){const maxW=W-140,maxH=reel?860:560,top=reel?170:110;const r=Math.min(maxW/IMG.width,maxH/IMG.height),w=IMG.width*r,h=IMG.height*r,x=(W-w)/2,y=top+(maxH-h)/2;
+ c.save();c.shadowColor='rgba(40,25,10,.35)';c.shadowBlur=30;c.shadowOffsetY=10;c.fillStyle='#f6f0e2';c.fillRect(x-18,y-18,w+36,h+36);c.restore();
+ c.save();c.beginPath();c.rect(x,y,w,h);c.clip();const z=1+.05*cl(t/(S.dur||12));c.translate(x+w/2,y+h/2);c.scale(z,z);c.drawImage(IMG,-w/2,-h/2,w,h);c.restore();
+ c.strokeStyle='rgba(60,45,30,.6)';c.lineWidth=2;c.strokeRect(x-6,y-6,w+12,h+12);return y+h+18}
 function frame(t){const reel=H>1500,cx=W/2;c.setTransform(1,0,0,1,0,0);
  const z=1+.035*cl(t/(S.dur||10));c.save();c.translate(cx,H/2);c.scale(z,z);c.translate(-cx,-H/2);c.drawImage(PAPER,0,0);c.restore();
- const R=IMG?(reel?260:190):(reel?190:150),my=IMG?(reel?600:350):(reel?560:330),a1=eo(cl(t/.9));c.globalAlpha=a1;medallion(cx,my,R,S.kind||'scholar',t);
+ const a1=eo(cl(t/.9));c.globalAlpha=a1;let R,my;if(IMG&&S.art_rect){const bottom=artPanel(t,reel);R=0;my=bottom-20}else{R=IMG?(reel?260:190):(reel?190:150);my=IMG?(reel?600:350):(reel?560:330);medallion(cx,my,R,S.kind||'scholar',t)}
  c.textAlign='center';c.fillStyle=P[2];c.font='600 38px "Fira Sans"';const name='©  '+S.author.toUpperCase();c.fillText(name,cx,my+R+90);
  if(S.source){c.font='italic 36px "Crimson Text"';c.globalAlpha=a1*.8;c.fillText(S.source,cx,my+R+140);c.globalAlpha=a1}
  // iqtibos — so'zma-so'z sekin paydo bo'ladi
@@ -54,7 +58,7 @@ function frame(t){const reel=H>1500,cx=W/2;c.setTransform(1,0,0,1,0,0);
  c.textAlign='center';c.globalAlpha=reel?cl((t-(1.4+(S.reveal||3.2)))/.8):1;
  if(S.reflect){c.font='italic 44px "Crimson Text"';c.fillStyle=P[2];const L2=wrap(S.reflect,W-240);L2.forEach((ln,i)=>c.fillText(ln,cx,top+L.length*fs*1.32+70+i*54))}
  // brend
- c.globalAlpha=1;const by=reel?H-330:H-120;c.font='900 30px Fraunces';c.fillStyle=P[2];c.fillText('B A S I Y R A   M I N D',cx,by);c.font='italic 30px "Crimson Text"';c.globalAlpha=.75;c.fillText('qalb ko‘zi bilan ko‘ring',cx,by+40);c.globalAlpha=1;
+ c.globalAlpha=1;if(S.credit){c.font='italic 24px "Crimson Text"';c.fillStyle=P[2];c.globalAlpha=.6;c.fillText(S.credit,cx,reel?H-250:H-60);c.globalAlpha=1}const by=reel?H-330:H-120;c.font='900 30px Fraunces';c.fillStyle=P[2];c.fillText('B A S I Y R A   M I N D',cx,by);c.font='italic 30px "Crimson Text"';c.globalAlpha=.75;c.fillText('qalb ko‘zi bilan ko‘ring',cx,by+40);c.globalAlpha=1;
  return cv.toDataURL('image/jpeg',.92)}
 window.setup=async(s,reel)=>{S=s;IMG=null;if(s.img){IMG=new Image();IMG.src=s.img;await IMG.decode()}P=PAPERS[s.paper]||PAPERS.cream;W=1080;H=reel?1920:1350;cv.width=W;cv.height=H;PAPER=paper()};
 window.frame=frame;document.fonts.ready.then(()=>{window.READY=true});

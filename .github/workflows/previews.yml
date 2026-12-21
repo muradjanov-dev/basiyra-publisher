@@ -25,10 +25,10 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           read N REDO < .previews-now || true
-          python3 producer/previews.py "${N:-3}" "${REDO:-}"
+          if [ "$N" = "quotes" ]; then python3 producer/previews.py quotes "${REDO:-3}"; else python3 producer/previews.py "${N:-3}" "${REDO:-}"; fi
       - name: Save state
         run: |
           git config user.name "publisher-bot"; git config user.email "publisher-bot@users.noreply.github.com"
-          git add state
+          git add state images
           git commit -m "Auto: previews queue" || exit 0
           for i in 1 2 3; do git pull --rebase --autostash -q origin main && git push -q origin HEAD:main && break; sleep 5; done

@@ -9,7 +9,22 @@ sys.path.insert(0, str(ROOT / "producer"))
 import next as nx, produce  # noqa: E402
 
 
+def quotes(n):
+    import quote
+    out = ROOT / "previews_out"; out.mkdir(exist_ok=True); files = []
+    for f in sorted((ROOT / "scripts" / "quotes").glob("*.json"))[:n]:
+        d = out / f.stem
+        quote.produce_quote(f, d)
+        shutil.copy(d / "video.mp4", out / f"quote-{f.stem}.mp4"); shutil.copy(d / "post.json", out / f"quote-{f.stem}.json")
+        files += [str(out / f"quote-{f.stem}.mp4"), str(out / f"quote-{f.stem}.json")]
+    if subprocess.run(["gh", "release", "view", "previews"], capture_output=True).returncode:
+        subprocess.run(["gh", "release", "create", "previews", "--title", "Previews", "--notes", "Ko'rib chiqish uchun"], check=True)
+    subprocess.run(["gh", "release", "upload", "previews", *files, "--clobber"], check=True)
+
+
 def main():
+    if len(sys.argv) > 1 and sys.argv[1] == "quotes":
+        return quotes(int(sys.argv[2]) if len(sys.argv) > 2 else 3)
     n = int(sys.argv[1]) if len(sys.argv) > 1 else 3
     redo = sys.argv[2].split(",") if len(sys.argv) > 2 and sys.argv[2] else []
     have = [u for u in nx.upcoming() if (ROOT / "scripts" / f"{u}.json").exists()]

@@ -7,5 +7,9 @@
   "kind": "roman",
   "paper": "linen",
   "image_prompt": "an antique hourglass on a stone windowsill at golden hour, sand falling, soft light through the window, photorealistic, cinematic",
-  "caption": "«Umrimiz qisqa emas — biz uning ko‘p qismini isrof qilamiz.»\n— Seneka, «Umrning qisqaligi haqida»\n\nBugungi kuningizning qancha qismi sizniki bo‘ldi? 👇 Izohda yozing.\n\n#vaqt #seneka #tafakkur #hikmat #hayot"
+  "caption": "«Umrimiz qisqa emas — biz uning ko‘p qismini isrof qilamiz.»\n— Seneka, «Umrning qisqaligi haqida»\n\nBugungi kuningizning qancha qismi sizniki bo‘ldi? 👇 Izohda yozing.\n\n#vaqt #seneka #tafakkur #hikmat #hayot",
+  "art": {
+    "q": "vanitas still life hourglass",
+    "dept": 11
+  }
 }

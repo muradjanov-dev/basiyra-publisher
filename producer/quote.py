@@ -11,9 +11,24 @@ PAGE = ROOT / "producer" / "quote.html"
 FPS, DUR = 30, 12.0
 
 
-def image_for(q):
+def image_for(q, fetch=False):
     f = ROOT / "images" / "quotes" / f"{q['id']}.jpg"
+    if not f.exists() and fetch and q.get("art"):
+        try:
+            import art
+            art.fetch(q)
+        except Exception as e:  # noqa: BLE001
+            print("muzey rasmi olinmadi:", str(e)[:150])
     return f if f.exists() else None
+
+
+def credit_for(q):
+    m = ROOT / "images" / "quotes" / f"{q['id']}.json"
+    if not m.exists():
+        return ""
+    d = json.loads(m.read_text(encoding="utf-8"))
+    who = d.get("artist") or "noma'lum rassom"
+    return f"Rasm: {who}, {d.get('date') or ''} — The Met (CC0)".replace(", —", " —")
 
 
 async def _frames(q, mp4):
@@ -23,7 +38,10 @@ async def _frames(q, mp4):
         pg = await b.new_page(viewport={"width": 1080, "height": 1920})
         await pg.goto(PAGE.as_uri()); await pg.wait_for_function("window.READY===true", timeout=60000)
         s = dict(q); s["dur"] = DUR; s["reveal"] = min(4.5, 1.2 + len(q["quote"].split()) * .22)
-        img = image_for(q)
+        img = image_for(q, fetch=True)
+        s["credit"] = credit_for(q)
+        if (ROOT / "images" / "quotes" / f"{q['id']}.json").exists():
+            s["art_rect"] = True
         if img:
             s["img"] = "data:image/jpeg;base64," + base64.b64encode(img.read_bytes()).decode()
         await pg.evaluate("([s,r])=>window.setup(s,r)", [s, True])
@@ -52,6 +70,8 @@ def produce_quote(qpath, out):
     cap = q["caption"]
     for a, b in (("«", '"'), ("»", '"'), ("“", '"'), ("”", '"')):
         cap = cap.replace(a, b)
+    if credit_for(q):
+        cap += "\n\n🖼 " + credit_for(q)
     credit = (audio.LAST_TRACK or {}).get("credit")
     if credit:
         cap += "\n\n" + (credit if credit.startswith("🎵") else ("🎵 " + credit if credit.startswith("Musiqa") else f"🎵 Musiqa: {credit}"))
