@@ -1,0 +1,119 @@
+{
+ "id": "174-zamaxshariy-qush",
+ "series": "Bizning olimlar",
+ "title": [
+  "ZAMAXSHARIY VA",
+  "QUSHCHA HIKOYASI"
+ ],
+ "theme": "desert",
+ "cover": {
+  "text": [
+   "BIR OYOQ BILAN",
+   "MAKKAGACHA",
+   "YETGAN OLIM"
+  ],
+  "icons": [
+   "🐦",
+   "🕋"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "🧳",
+    "🕋"
+   ],
+   "say": "Bir oyog‘idan ayrilgan olim Xorazmdan Makkagacha yetib borgan.",
+   "act": {
+    "type": "travel",
+    "icon": "🐫",
+    "from": "Xorazm",
+    "to": "Makka",
+    "pin2": "🕋"
+   }
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "👳",
+    "📚"
+   ],
+   "label": "Mahmud\nZamaxshariy",
+   "say": "Bu — Mahmud Zamaxshariy. Oyog‘idan ayrilishi sababini manbalar turlicha aytadi: qattiq sovuq yoki otdan yiqilish."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🐦",
+    "🧵"
+   ],
+   "text": "Qushcha,\nip va\npushaymonlik",
+   "say": "[whispers] Bir rivoyatda esa uning o‘zi eslaydi: bolaligida qushchaning oyog‘iga ip bog‘lagan, qushcha talpinib, oyog‘idan ayrilgan. Onasi bundan qattiq ranjigan.",
+   "act": {
+    "type": "fly",
+    "icon": "🐦"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🐦",
+    "💔"
+   ],
+   "text": "Kichik jonning\nog‘rig‘i — katta",
+   "say": "Ulug‘ olim bo‘lib ham, bitta qushchaning og‘rig‘ini unutmagan!"
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🕋",
+    "📖"
+   ],
+   "text": "«Jorulloh»",
+   "say": "U Makkada yillab yashab, ilm bilan shug‘ullangan va «Jorulloh», ya’ni «Allohning qo‘shnisi» degan nom olgan.",
+   "act": {
+    "type": "write",
+    "icon": "✒️"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🛗",
+    "📚"
+   ],
+   "text": "Bizga esa lift\nbuzilgani yetadi 🙂",
+   "say": "[laughs softly] Biz esa lift buzilsa, kutubxonani ertaga qoldiramiz."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🐫"
+   ],
+   "text": "Bu to‘siqmi\nyoki bahona?",
+   "say": "[warmly] Sizni to‘xtatib turgan narsa — to‘siqmi yoki bahona? O‘ylab ko‘ring."
+  }
+ ],
+ "caption": "Mahmud Zamaxshariy kim edi? Bir oyog‘idan ayrilgan olim hayotidan saboq 🐦\n\nXorazmdan Makkagacha yo‘l bosgan, «Jorulloh» nomini olgan alloma. Va bolalikdagi bir qushcha haqida rivoyat.\n\n👇 Sizni to‘xtatib turgan narsa to‘siqmi yoki bahona? Izohda yozing.\n\n#zamaxshariy #bizningolimlar #xorazm #ilm #saboq",
+ "dm": {
+  "keyword": "TANGA",
+  "reply": "Zamaxshariyning arab tili grammatikasiga oid «al-Mufassal» kitobi shu qadar qadrlanganki, Shom hukmdori Muzaffariddin Muso uni yod olganlarga besh ming kumush tanga mukofot va’da qilgan 📖 Tasavvur qiling: grammatika uchun mukofot!\n\n— Basiyra mind 🌙 Obuna bo‘lib turing, har kuni yangi sir.",
+  "public_reply": "DM’ga yubordik 📩",
+  "cta": {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🪙"
+   ],
+   "text": "Kitobini yodlaganga\nnima berishgan?",
+   "kw": [
+    "tanga"
+   ],
+   "say": "[warmly] Sizni to‘xtatib turgan narsa — to‘siqmi yoki bahona? Uning kitobini yodlaganga nima va’da qilishganini ham bilmoqchi bo‘lsangiz, izohga “TANGA” deb yozing — shaxsiy xabaringizga yuboramiz."
+  },
+  "caption_cta": "👇 Izohga «TANGA» deb yozing — bonus sirni DM’ga yuboramiz 📩"
+ }
+}

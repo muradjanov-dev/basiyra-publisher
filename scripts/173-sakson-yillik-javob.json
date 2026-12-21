@@ -1,0 +1,90 @@
+{
+ "id": "173-sakson-yillik-javob",
+ "series": "Tafakkur",
+ "title": [
+  "BAXTLI QARILIK",
+  "SIRI NIMADA?"
+ ],
+ "theme": "dusk",
+ "cover": {
+  "text": [
+   "SAKSON YOSHDA",
+   "SIZNI KIM",
+   "KUTADI?"
+  ],
+  "icons": [
+   "👴",
+   "🍵"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "🍵",
+    "👴"
+   ],
+   "say": "Qarigandagi holingizni bugungi dasturxoningiz atrofidagilar aytib berishi mumkin.",
+   "act": {
+    "type": "think",
+    "icon": "🍵"
+   }
+  },
+  {
+   "type": "number",
+   "value": 724,
+   "unit": "kishi",
+   "icon": "🔎",
+   "label": "1938-yildan buyon kuzatilgan hayotlar",
+   "say": "Garvard olimlari yetti yuz yigirma to‘rt erkakning hayotini o‘n yillab kuzatgan: ishi, oilasi, sog‘lig‘i."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🤝",
+    "❤️"
+   ],
+   "text": "Boylik emas.\nShuhrat emas.\nYaqinlik",
+   "say": "[amazed] Ellik yoshida yaqinlari bilan munosabatidan eng mamnun bo‘lganlar sakson yoshida eng sog‘lomlari bo‘lib chiqdi.",
+   "act": {
+    "type": "grow",
+    "icon": "🌳"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "👵",
+    "👴"
+   ],
+   "text": "Tortishsa ham —\nsuyanch",
+   "say": "[laughs softly] Xotirjam bo‘ling: ular orasida har kuni tortishadigan juftliklar ham bor edi. Muhimi, qiyin kunda bir-biriga suyana olgan."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🍵",
+    "📞"
+   ],
+   "text": "Yaqinlik ham\nyig‘iladi",
+   "say": "Biz qarilikka pul yig‘amiz. Yaqinlik ham shunday yig‘iladi: bir piyola choy, bir qo‘ng‘iroq, bir kechirim.",
+   "act": {
+    "type": "count",
+    "icon": "🍵",
+    "n": 12,
+    "text": "har kuni"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "📞",
+    "🤍"
+   ],
+   "text": "Sakson yoshda yoningizda\nkim bo‘lsin?",
+   "say": "[warmly] Sakson yoshingizda yoningizda kim o‘tirishini xohlaysiz? Unga bugun qo‘ng‘iroq qiling."
+  }
+ ],
+ "caption": "Baxtli qarilik siri: Garvardning eng uzoq tadqiqoti nimani ko‘rsatdi? 🍵\n\n1938-yildan beri davom etayotgan kuzatuvning asosiy xulosasi: yaxshi munosabatlar bizni baxtliroq va sog‘lomroq qiladi.\n\n👇 Sakson yoshingizda yoningizda kim o‘tirsin? Izohda yozing.\n\n#tafakkur #baxt #oila #munosabat #umr"
+}

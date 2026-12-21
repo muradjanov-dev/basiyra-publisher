@@ -1,0 +1,89 @@
+{
+ "id": "169-aytilmagan-rahmat",
+ "series": "Tafakkur",
+ "title": [
+  "AYTILMAGAN RAHMAT",
+  "QAYERGA KETADI?"
+ ],
+ "theme": "day",
+ "cover": {
+  "text": [
+   "ICHINGIZDA",
+   "QOLIB KETGAN",
+   "RAHMAT"
+  ],
+  "icons": [
+   "✉️",
+   "🤍"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "✉️",
+    "🤍"
+   ],
+   "say": "Hayotingizda bir odam bor: unga rahmat aytishingiz kerak edi, lekin haligacha aytmagansiz.",
+   "act": {
+    "type": "think",
+    "icon": "✉️"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🤔",
+    "💬"
+   ],
+   "text": "«O‘zi\nbiladi-ku...»",
+   "say": "[curious] Nega? «O‘zi biladi-ku» deymiz. Yoki: «Endi yozsam, g‘alati bo‘ladi»."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "✒️",
+    "📨"
+   ],
+   "text": "Minnatdorchilik\nxati",
+   "say": "Psixologlar buni tekshirib ko‘rgan: odamlar o‘zlariga yaxshilik qilgan insonga minnatdorchilik xati yozgan.",
+   "act": {
+    "type": "write",
+    "icon": "✒️"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "😬",
+    "🥹"
+   ],
+   "text": "Kutilganidan\nko‘proq\nquvonch",
+   "say": "Yozganlar noqulay bo‘ladi deb o‘ylagan. [amazed] Xatni olganlar esa ular kutganidan ancha ko‘proq quvongan!"
+  },
+  {
+   "type": "big",
+   "icons": [
+    "📭",
+    "🕊️"
+   ],
+   "text": "Yozilgan,\nlekin yuborilmagan\nmaktub",
+   "say": "Demak, ichda qolgan rahmat — yozilib, yuborilmagan maktub. Uni sizdan boshqa hech kim o‘qiy olmaydi.",
+   "act": {
+    "type": "fly",
+    "icon": "🕊️"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💌",
+    "🤍"
+   ],
+   "text": "Ikki qator yozing.\nU kim bo‘ladi?",
+   "say": "[warmly] Tilak kartochkasi tanlashga yarim soat ketadi, bunga esa ikki qator yetadi. Siz kimga yozasiz?"
+  }
+ ],
+ "caption": "Minnatdorchilik haqida tafakkur: nega rahmat aytishga uyalamiz? ✉️\n\nTadqiqotda (Kumar va Epley, 2018) xat yozganlar oluvchi qanchalik quvonishini yetarlicha baholamagan. Ko‘pincha bizni to‘xtatadigan noqulaylik faqat o‘z xayolimizda.\n\n👇 Bugun kimga ikki qator rahmat yozasiz? Ismini aytmasangiz ham bo‘ladi — kimligini yozing.\n\n#tafakkur #minnatdorchilik #shukr #munosabat #mehr"
+}

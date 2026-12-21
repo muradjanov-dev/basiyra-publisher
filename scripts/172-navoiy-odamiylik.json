@@ -1,0 +1,96 @@
+{
+ "id": "172-navoiy-odamiylik",
+ "series": "Hikmat durdonalari",
+ "title": [
+  "NAVOIY KIMNI",
+  "«ODAM» DEGAN?"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "NAVOIY HAMMANI",
+   "ODAM",
+   "DEMAGAN"
+  ],
+  "icons": [
+   "🪶",
+   "🤝"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "🪶",
+    "🤝"
+   ],
+   "say": "Navoiy «odam» degan nomni hammaga ham beravermagan.",
+   "act": {
+    "type": "write",
+    "icon": "🪶"
+   }
+  },
+  {
+   "type": "quote",
+   "icon": "🪶",
+   "text": "Odami ersang, demagil odami,\nOnikim, yo‘q xalq g‘amidin g‘ami",
+   "who": "Alisher Navoiy",
+   "say": "Uning mashhur bayti bor: «Odami ersang, demagil odami, onikim, yo‘q xalq g‘amidin g‘ami»."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "💔",
+    "🤲"
+   ],
+   "text": "O‘zganing dardi —\nmeniki ham",
+   "say": "Ya’ni: o‘zgalarning g‘amini his qilmaydigan kishini odam demang.",
+   "act": {
+    "type": "think",
+    "icon": "💔"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌉",
+    "🏥"
+   ],
+   "text": "O‘z mulkidan\nko‘prik qurdirgan",
+   "say": "[amazed] Bu quruq gap emas edi: Navoiy o‘z mablag‘idan ko‘priklar, karvonsaroylar, shifoxonalar qurdirgan.",
+   "act": {
+    "type": "build",
+    "icon": "🌉"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "☑️",
+    "🏘️"
+   ],
+   "text": "Ko‘k belgi —\nmehribonlarga",
+   "say": "[laughs softly] Bugun yashaganida, ko‘k tasdiq belgisini obunachisi ko‘pga emas, qo‘shnisining holini so‘raganga berardi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🥹",
+    "🤍"
+   ],
+   "text": "Mana shu —\nodamiylik",
+   "say": "[warmly] Begonaning ko‘z yoshini ko‘rib, siz ham jim qolgansiz-ku. Mana shu — odamiylik."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🤍"
+   ],
+   "text": "Odamni odam\nqiladigan nima?",
+   "say": "Sizningcha, odamni odam qiladigan narsa nima? Bir so‘z bilan yozing."
+  }
+ ],
+ "caption": "Alisher Navoiy hikmati: kim haqiqiy odam? 🪶\n\n«Odami ersang, demagil odami, onikim, yo‘q xalq g‘amidin g‘ami» — o‘zgalar dardiga befarq kishini odam demang.\n\n👇 Odamni odam qiladigan narsa nima? Bir so‘z bilan izohda yozing.\n\n#navoiy #hikmat #odamiylik #tafakkur #mehr"
+}

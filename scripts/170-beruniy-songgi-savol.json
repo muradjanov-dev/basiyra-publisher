@@ -1,0 +1,95 @@
+{
+ "id": "170-beruniy-songgi-savol",
+ "series": "Bizning olimlar",
+ "title": [
+  "BERUNIYNING",
+  "SO‘NGGI SAVOLI"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "O‘LIM OLDIDAN",
+   "BITTA SAVOL",
+   "BERGAN"
+  ],
+  "icons": [
+   "🕯️",
+   "📖"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "🕯️",
+    "📖"
+   ],
+   "say": "Beruniy so‘nggi nafasida vasiyat emas, savol aytgan.",
+   "act": {
+    "type": "think",
+    "icon": "🕯️"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🛏️",
+    "📜"
+   ],
+   "text": "«Meros masalasini\ntushuntiring»",
+   "say": "Rivoyat qilinishicha, u yetmish sakkiz yoshda, holsiz yotibdi. Ko‘rgani kelgan faqihdan murakkab bir meros masalasini so‘raydi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "😮"
+   ],
+   "text": "«Shunday\nholatda ham-a?»",
+   "say": "[curious] Mehmon hayron: «Shunday holatda ham-a?»"
+  },
+  {
+   "type": "quote",
+   "icon": "🕯️",
+   "text": "Dunyodan ushbu masalani bilib ketganim, uni bilmasdan ketganimdan yaxshiroq emasmi?",
+   "who": "Beruniy (Yoqut Hamaviy rivoyati)",
+   "say": "[whispers] «Dunyodan ushbu masalani bilib ketganim, uni bilmasdan ketganimdan yaxshiroq emasmi?»"
+  },
+  {
+   "type": "big",
+   "icons": [
+    "📖",
+    "🌙"
+   ],
+   "text": "Yodladi va\ntakrorlab berdi",
+   "say": "Faqih tushuntiradi, Beruniy takrorlab beradi. Mehmon ko‘chaga chiqqanida esa, uydan yig‘i ovozi eshitiladi.",
+   "act": {
+    "type": "write",
+    "icon": "✒️"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "📝",
+    "🌱"
+   ],
+   "text": "Imtihon tugadi,\nqiziqish — yo‘q",
+   "say": "Biz ko‘pincha «bu imtihonga tushadimi?» deb so‘raymiz. Beruniyga esa endi hech qanday baho kerak emas edi.",
+   "act": {
+    "type": "grow",
+    "icon": "🌱"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📖"
+   ],
+   "text": "Shunchaki bilish uchun\nnimani o‘rgandingiz?",
+   "say": "[warmly] Siz oxirgi marta baho uchun emas, shunchaki bilish uchun nimani o‘rgangansiz?"
+  }
+ ],
+ "caption": "Abu Rayhon Beruniy hayotidan saboq: olimning so‘nggi savoli nima edi? 🕯️\n\nYoqut Hamaviy «Mu’jam al-udabo» asarida faqih Valvolijiy tilidan keltirgan rivoyat: ilmga muhabbat so‘nggi nafasgacha.\n\n👇 Oxirgi marta shunchaki bilish uchun nimani o‘rgandingiz? Izohda yozing.\n\n#beruniy #ilm #tafakkur #bizningolimlar #saboq"
+}

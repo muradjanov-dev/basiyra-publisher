@@ -1,0 +1,91 @@
+{
+ "id": "175-sadiy-ikki-nemat",
+ "series": "Hikmat durdonalari",
+ "title": [
+  "BIR NAFASDA",
+  "IKKI NE’MAT"
+ ],
+ "theme": "forest",
+ "cover": {
+  "text": [
+   "BUGUN SIZGA",
+   "20 000 MARTA",
+   "HAYOT BERILDI"
+  ],
+  "icons": [
+   "🌬️",
+   "🌿"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "🌬️",
+    "🌿"
+   ],
+   "say": "Shu video tugaguncha taxminan o‘n marta nafas olasiz. Birortasini sezdingizmi?",
+   "act": {
+    "type": "count",
+    "icon": "🌬️",
+    "n": 10,
+    "text": "10"
+   }
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "📖",
+    "🌹"
+   ],
+   "label": "Sa’diy Sheroziy\n«Guliston»",
+   "say": "Sa’diy esa sezgan. U «Guliston» kitobining ilk satrlaridayoq nafas haqida yozadi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌬️",
+    "🤲"
+   ],
+   "text": "Olingan nafas —\numr.\nChiqqani — quvonch",
+   "say": "[curious] Mazmuni shunday: ichga olingan nafas umrni uzaytiradi, qaytib chiqqani jonga orom beradi. Demak, bir nafasda ikki ne’mat bor.",
+   "act": {
+    "type": "grow",
+    "icon": "🌿"
+   }
+  },
+  {
+   "type": "number",
+   "value": 20000,
+   "prefix": "≈ ",
+   "unit": "nafas",
+   "icon": "🌬️",
+   "label": "bir kunda — har birida ikki ne’mat",
+   "say": "Bir kunda esa taxminan yigirma ming nafas. Qirq ming ne’mat — birortasi uchun ham hisob kelmaydi!"
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🔋",
+    "🤧"
+   ],
+   "text": "Quvvat 10%?\nVahima!",
+   "say": "[laughs softly] Telefon quvvati o‘n foiz qolsa, vahimaga tushamiz. Nafasni esa faqat burun bitganda eslaymiz.",
+   "act": {
+    "type": "fall",
+    "icon": "🔋"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "🌿",
+    "🤲"
+   ],
+   "text": "Bitta nafas.\nBitta shukr.",
+   "say": "[warmly] Keling, hozir birga chuqur nafas olamiz. Shu nafas uchun nimaga shukr qilasiz?"
+  }
+ ],
+ "caption": "Sa’diy Sheroziy hikmati: bir nafasda nega ikki ne’mat bor? 🌿\n\n«Guliston»ning ilk satrlaridan: har nafas ikki ne’matdir va har ne’matga shukr lozim.\n\n👇 Bitta chuqur nafas oling va yozing: bugun nima uchun shukr qilasiz?\n\n#sadiy #guliston #shukr #hikmat #tafakkur"
+}

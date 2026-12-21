@@ -1,0 +1,127 @@
+{
+ "id": "176-bu-ham-otadi",
+ "series": "Tafakkur",
+ "title": [
+  "«BU HAM O‘TADI»",
+  "UZUK HIKOYASI"
+ ],
+ "theme": "desk",
+ "cover": {
+  "text": [
+   "PODSHOHNI",
+   "UCH SO‘Z",
+   "YUPATGAN"
+  ],
+  "icons": [
+   "💍",
+   "👑"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "👑",
+    "💍"
+   ],
+   "say": "Hamma narsasi bor podshoh bitta narsani topa olmagan: qayg‘uda taskinni.",
+   "act": {
+    "type": "think",
+    "icon": "👑"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "💍",
+    "🧙"
+   ],
+   "text": "«Shunday uzuk\ntopib keling...»",
+   "say": "Attor hikoya qiladi: podshoh donishmandlardan g‘amgin paytida ko‘nglini yoritadigan uzuk so‘raydi.",
+   "act": {
+    "type": "travel",
+    "icon": "💍",
+    "from": "Donolar",
+    "to": "Saroy",
+    "pin2": "🏰"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "💍",
+    "✨"
+   ],
+   "text": "«Bu ham\no‘tadi»",
+   "say": "Ular oddiygina uzuk keltirishadi. [whispers] Unda uch so‘z yozilgan: «Bu ham o‘tadi».",
+   "act": {
+    "type": "write",
+    "icon": "✒️"
+   }
+  },
+  {
+   "type": "compare",
+   "a": {
+    "label": "Qayg‘uli kunda",
+    "value": 1,
+    "text": "Taskin",
+    "icon": "🌧️"
+   },
+   "b": {
+    "label": "Quvonchli kunda",
+    "value": 1,
+    "text": "Shu damni qadrlang",
+    "icon": "☀️"
+   },
+   "badge": "3 SO‘Z",
+   "say": "Qiyin kunda bu — taskin. Quvonchli kunda esa — eslatma: shu damni qadrlang, u ham o‘tadi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🪑",
+    "⏳"
+   ],
+   "text": "Uzun majlisda\nham kerak 🙂",
+   "say": "[laughs softly] Rostini aytsak, uch soatlik majlisda ham bu uzuk juda asqotadi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌅",
+    "🤍"
+   ],
+   "text": "O‘tdi.\nSiz esa\nshu yerdasiz",
+   "say": "[warmly] Siz ham bir paytlar «bunga chidolmayman» degansiz. Mana, o‘tdi. Siz esa shu yerdasiz."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "💍"
+   ],
+   "text": "Uzugingizga qaysi\n3 so‘zni yozardingiz?",
+   "say": "O‘z uzugingizga qaysi uch so‘zni yozdirardingiz? Izohda yozing."
+  }
+ ],
+ "caption": "«Bu ham o‘tadi» iborasi qayerdan? Attor hikoyasi va sabr haqida tafakkur 💍\n\nUch so‘z: qayg‘uda taskin, quvonchda eslatma. Hozir nimadan o‘tayotgan bo‘lsangiz ham, yolg‘iz emassiz.\n\n👇 O‘z uzugingizga qaysi 3 so‘zni yozdirardingiz? Izohda yozing.\n\n#tafakkur #sabr #attor #hikmat #umid",
+ "dm": {
+  "keyword": "UZUK",
+  "reply": "1859-yil 30-sentabrda Avraam Linkoln ham bir nutqida shunga o‘xshash hikoyani aytgan: sharq hukmdori donishmandlardan har qanday vaziyatga to‘g‘ri keladigan jumla so‘ragan, ular «Bu ham o‘tadi» degan. Sharq hikmati okeanning narigi tomoniga ham yetib borgan 💍\n\n— Basiyra mind 🌙 Obuna bo‘lib turing, har kuni yangi sir.",
+  "public_reply": "DM’ga yubordik 📩",
+  "cta": {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "💍"
+   ],
+   "text": "Bu hikoyani qaysi\nprezident aytgan?",
+   "kw": [
+    "uzuk"
+   ],
+   "say": "O‘z uzugingizga qaysi uch so‘zni yozdirardingiz? Bu hikoyani qaysi mashhur prezident aytganini ham bilmoqchi bo‘lsangiz, izohga “UZUK” deb yozing — shaxsiy xabaringizga yuboramiz."
+  },
+  "caption_cta": "👇 Izohga «UZUK» deb yozing — bonus sirni DM’ga yuboramiz 📩"
+ }
+}

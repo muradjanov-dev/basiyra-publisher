@@ -1,0 +1,120 @@
+{
+ "id": "171-xira-kok-nuqta",
+ "series": "Koinot va inson",
+ "title": [
+  "BUTUN INSONIYAT",
+  "BITTA NUQTADA"
+ ],
+ "theme": "space",
+ "cover": {
+  "text": [
+   "HAMMAMIZ",
+   "BITTA NUQTAGA",
+   "SIG‘DIK"
+  ],
+  "icons": [
+   "🌍",
+   "📷"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "🌍",
+    "📷"
+   ],
+   "say": "Butun insoniyat bitta suratga tushgan. Va hammasi bir nuqtaga sig‘gan.",
+   "act": {
+    "type": "merge",
+    "icon": "🔵",
+    "n": 8
+   }
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "🛰️",
+    "🌍"
+   ],
+   "label": "«Voyajer-1»\n1990-yil, 14-fevral",
+   "say": "Bir ming to‘qqiz yuz to‘qsoninchi yil. «Voyajer bir» apparati taxminan olti milliard kilometr naridan ortiga o‘girilib, Yerni suratga oldi.",
+   "act": {
+    "type": "beam",
+    "icon": "🌍",
+    "target": "🛰️",
+    "text": "≈ 6 mlrd km"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🔵",
+    "✨"
+   ],
+   "text": "Yer — bor-yo‘g‘i\nbir piksel",
+   "say": "[amazed] Suratda Yer bir pikselcha xira ko‘k nuqta, xolos!"
+  },
+  {
+   "type": "big",
+   "icons": [
+    "📸",
+    "🙂"
+   ],
+   "text": "Hech kim\njilmaymagan 🙂",
+   "say": "[laughs softly] Eng katta jamoaviy suratimiz shu, lekin deyarli hech kim jilmaymagan: suratga tushayotganini bilmagan-da."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🏠",
+    "🤱"
+   ],
+   "text": "Hamma to‘ylar,\nhamma janjallar —\nshu yerda",
+   "say": "Hamma to‘ylar, urushlar, onalarning allasi, kechagi xafagarchiligingiz — hammasi shu nuqtada.",
+   "act": {
+    "type": "orbit",
+    "center": "☀️",
+    "icon": "🌍"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🤲",
+    "🌍"
+   ],
+   "text": "Bir nuqta.\nBir umr.\nOmonat",
+   "say": "[warmly] Bu bizni kichraytirmaydi. Aksincha: shunday cheksizlikda sizga bir uy, bir umr omonat berilgan."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🔵"
+   ],
+   "text": "Kechagi xafalik\nu yerdan ko‘rinadimi?",
+   "say": "Kechagi xafagarchiligingiz o‘sha masofadan ko‘rinarmikan? Izohda yozing."
+  }
+ ],
+ "caption": "Koinot va inson: «Xira ko‘k nuqta» surati bizga nima deydi? 🌍\n\n1990-yil 14-fevralda «Voyajer-1» Yerni taxminan 6 milliard kilometr uzoqdan suratga olgan. Hayotimizning hammasi — bir piksel ichida.\n\n👇 Kechagi xafagarchiligingiz u yerdan ko‘rinarmikan? Izohda yozing.\n\n#koinot #tafakkur #yer #voyajer #shukr",
+ "dm": {
+  "keyword": "NUQTA",
+  "reply": "O‘sha kuni «Voyajer-1» 60 ta kadr olgan: Quyosh tizimining «oilaviy portreti». Unga olti sayyora tushgan — Venera, Yer, Yupiter, Saturn, Uran va Neptun. Mars esa Quyosh nurida yo‘qolib qolgan. Shundan so‘ng kameralar butunlay o‘chirilgan: Yer uning so‘nggi suratlaridan biri bo‘lib qoldi 🌍\n\n— Basiyra mind 🌙 Obuna bo‘lib turing, har kuni yangi sir.",
+  "public_reply": "DM’ga yubordik 📩",
+  "cta": {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🔵"
+   ],
+   "text": "Suratdan keyin\nkameraga nima bo‘ldi?",
+   "kw": [
+    "nuqta"
+   ],
+   "say": "[warmly] Kechagi xafagarchiligingiz u yerdan ko‘rinarmikan? Suratdan keyin kameraga nima bo‘lganini ham bilmoqchi bo‘lsangiz, izohga “NUQTA” deb yozing — shaxsiy xabaringizga yuboramiz."
+  },
+  "caption_cta": "👇 Izohga «NUQTA» deb yozing — bonus sirni DM’ga yuboramiz 📩"
+ }
+}
