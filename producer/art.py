@@ -9,7 +9,7 @@ API = "https://openaccess-api.clevelandart.org/api/artworks/"
 USED = ROOT / "state" / "art_used.json"
 # payg'ambar tasviri, yalang'ochlik, zo'ravonlik — ishlatilmaydi
 BAD = ("prophet", "muhammad", "mi'raj", "miraj", "ascension", "nude", "venus", "bath", "battle", "execution", "death", "slay", "kill",
-       "crucifix", "madonna", "christ", "saint", "virgin", "wine", "drinking", "bacchus", "jesus", "kills", "div", "demon", "slays", "dead", "blood", "torture")
+       "crucifix", "madonna", "christ", "saint", "virgin", "wine", "drinking", "bacchus", "jesus", "kills", "div", "demon", "slays", "dead", "blood", "torture", "execut", "witch", "devil", "skull")
 
 
 def get(url, tries=3):
@@ -43,14 +43,23 @@ def fetch(q):
     if out.exists():
         return out
     art = q.get("art") or {}
+    if art.get("cma_id"):
+        o = json.loads(get(f"{API}{art['cma_id']}")).get("data") or {}
+        data = [o] if o else []
+        art = dict(art, q=f"id {art['cma_id']}")
+        return _save(q, out, data, exact=True)
     params = {"q": art.get("q") or "landscape", "cc0": 1, "has_image": 1, "limit": 40}
     if art.get("type"):
         params["type"] = art["type"]
     data = json.loads(get(API + "?" + urllib.parse.urlencode(params))).get("data") or []
     print("muzey qidiruvi:", params["q"], "natija:", len(data))
+    return _save(q, out, data)
+
+
+def _save(q, out, data, exact=False):
     seen = used()
     for o in data:
-        if o.get("id") in seen or not ok(o):
+        if (o.get("id") in seen and not exact) or not ok(o):
             continue
         ims = o["images"]; url = (ims.get("print") or ims.get("web"))["url"]
         try:
