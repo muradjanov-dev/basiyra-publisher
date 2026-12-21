@@ -1,0 +1,18 @@
+{
+  "caption": "Amir Temur o‘zidan ikki asr oldin yashagan Xoja Ahmad Yassaviyga ulkan maqbara qurdirgan. 🕌\n\nYassaviy hikmatlarini xalq tushunadigan turkiy tilda aytgan. Maqbarasi bugun YUNESKO merosi.\n\n👇 Yassaviyning qaysi hikmatini bilasiz? Izohda yozing.\n\n#yassaviy #turkiston #hikmat #tasavvuf #tarix",
+  "share_to_feed": true,
+  "source": "028-yassaviy.json",
+  "sound": {
+    "music": "calm",
+    "sfx": "medium",
+    "events": 28,
+    "track": "reflective-beat",
+    "credit": ""
+  },
+  "voice": {
+    "provider": "edge",
+    "gender": "male",
+    "voice": "uz-UZ-SardorNeural"
+  },
+  "look": "blueprint"
+}
