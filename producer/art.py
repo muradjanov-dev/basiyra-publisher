@@ -12,10 +12,17 @@ BAD = ("prophet", "muhammad", "mi'raj", "miraj", "ascension", "nude", "venus", "
        "crucifix", "madonna", "christ", "saint", "virgin", "wine", "drinking", "bacchus", "jesus")
 
 
-def get(url):
-    r = urllib.request.Request(url, headers={"User-Agent": "basiyra-publisher/1.0"})
-    with urllib.request.urlopen(r, timeout=60) as f:
-        return f.read()
+def get(url, tries=3):
+    import time
+    last = None
+    for i in range(tries):
+        try:
+            r = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) basiyra-publisher/1.0", "Accept": "*/*"})
+            with urllib.request.urlopen(r, timeout=60) as f:
+                return f.read()
+        except Exception as e:  # noqa: BLE001
+            last = e; print("  muzey so'rovi xatosi:", url[-70:], str(e)[:120]); time.sleep(2 + 3 * i)
+    raise last
 
 
 def used():
@@ -41,15 +48,17 @@ def fetch(q):
         if art.get("dept"):
             params["departmentId"] = art["dept"]
         ids += json.loads(get(f"{API}/search?{urllib.parse.urlencode(params)}")).get("objectIDs") or []
+    print("muzey qidiruvi:", art, "natija:", len(ids))
     seen = used()
     for oid in ids[:40]:
         if oid in seen and not art.get("met_id"):
             continue
         try:
-            o = json.loads(get(f"{API}/objects/{oid}"))
+            o = json.loads(get(f"{API}/objects/{oid}", 2))
         except Exception:  # noqa: BLE001
             continue
         if not ok(o):
+            print("  mos emas:", oid, (o.get("title") or "")[:60], o.get("isPublicDomain"))
             continue
         img = o.get("primaryImage") or o.get("primaryImageSmall")
         try:
