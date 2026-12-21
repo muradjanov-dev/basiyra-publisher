@@ -6,11 +6,12 @@
   "carousel_hours": [
     14
   ],
-  "quote_hours": [
+  "quote_hours": [],
+  "quote_require_image": true,
+  "quote_hours_pending": [
     2,
     14,
     18,
     23
-  ],
-  "quote_require_image": true
+  ]
 }
