@@ -1,0 +1,18 @@
+{
+  "caption": "Rumiyning \"Masnaviy\"sida qorong‘i xonadagi fil haqida bir hikoya bor.\n\nRumiyning \"Masnaviy\"sidagi hikoya: qorong‘ida har kim filning bir qismini ushlab, uni turlicha ta’riflaydi.\n\n👇 Siz qachon haqiqatning faqat bir qismini ko‘rgansiz? Izohda yozing.\n\n#hikmat #tasavvuf #adabiyot #maʼnaviyat #rumiy #masnaviy",
+  "share_to_feed": true,
+  "source": "040-h-fil-qorongu.json",
+  "sound": {
+    "music": "wonder",
+    "sfx": "none",
+    "events": 4,
+    "track": "dutar-groove",
+    "credit": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "male",
+    "voice": "9TwIsobDB8LwfbmaVTlt"
+  },
+  "look": "papercut"
+}
