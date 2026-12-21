@@ -235,7 +235,7 @@ function drawCard(g, s, title) {   // s: scale of the card about the window cent
   // title plaque under the window
   if (title > 0) { const y0 = 1180, ww = 860 * (.35 + .65 * eo(clamp(title * 2))); const pl = P2(q => q.rect(540 - ww / 2, y0, ww, 250)); g.fillStyle = VELL; g.fill(pl); rimShade(g, pl, '#c9b48a', 10); ink(g, pl, 3); maskErase(g, pl);
     g.save(); g.clip(pl); const wipe = clamp((title - .35) / .55); g.beginPath(); g.rect(540 - 430, y0, 860 * wipe, 250); g.clip();
-    g.fillStyle = VERM_D; g.textAlign = 'center'; g.font = '86px Uncial'; g.fillText('NEY NIMA', 540, y0 + 105); g.fillStyle = INK; g.font = '70px Uncial'; g.fillText('HIKOYA QILADI?', 540, y0 + 200); g.restore(); }
+    g.fillStyle = VERM_D; g.textAlign = 'center'; g.font = '86px Uncial'; g.fillText('NAY NIMA', 540, y0 + 105); g.fillStyle = INK; g.font = '70px Uncial'; g.fillText('HIKOYA QILADI?', 540, y0 + 200); g.restore(); }
   g.restore();
 }
 

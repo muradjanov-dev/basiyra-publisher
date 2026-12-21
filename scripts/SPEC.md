@@ -1,4 +1,6 @@
 # MISSIYA (eng muhim qoida)
+(O'zbekcha so'zlarni ishlating: «nay» — «ney» emas, «sakkizoyoq» — «ahtapot» emas; turkcha/forscha shakllarni emas.)
+
 @basiyra_mind — **tafakkur** sahifasi. Har bir post odamni o'ylashga undashi kerak: o'zi, hayoti, vaqti, niyati, sabr-shukri, ilm, Yaratganning belgilari, insonlar bilan munosabat haqida.
 - **Oddiy faktlar yo'q** («barmoq izlari har xil», «sakkizoyoqning 3 yuragi», «so'z qayerdan kelgan», jumboqlar, «bilasizmi»). Fakt faqat tafakkurga eshik bo'lsa ishlatiladi va undan keyin albatta «bu bizga nima deydi?» qismi bo'ladi.
 - Ruxsat etilgan seriyalar: **Tafakkur**, **Hikmat durdonalari** (tasavvuf, Rumiy, Attor, Naqshband, Yassaviy, Navoiy, Sa'diy…), **Bizning olimlar** (faqat hayotidan saboq bilan: sabr, ilmga muhabbat, xatodan o'rganish), **Hikoya** (davomli serial), **Koinot va inson** (hayrat → kamtarlik, shukr).
