@@ -1,0 +1,18 @@
+{
+  "caption": "Sharqda Forobiyni Arastudan keyingi \"ikkinchi muallim\" deb atashgan. 📚\n\nU falsafa, mantiq va musiqani o‘rgangan, \"Fozil odamlar shahri\" asarida adolatli jamiyat haqida yozgan.\n\n👇 Forobiyning yana qaysi asarini bilasiz? Izohda yozing.\n\n#forobiy #bizningolimlar #falsafa #tarix #ilm\n\n🎵 Musiqa: Tanner Helland (CC BY 4.0)",
+  "share_to_feed": true,
+  "source": "023-forobiy.json",
+  "sound": {
+    "music": "wonder",
+    "sfx": "light",
+    "events": 16,
+    "track": "From Here",
+    "credit": "Musiqa: Tanner Helland (CC BY 4.0)"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "male",
+    "voice": "9TwIsobDB8LwfbmaVTlt"
+  },
+  "look": "papercut"
+}
