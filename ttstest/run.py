@@ -25,3 +25,4 @@ for n,t in V.items():
     try: w=produce.tts(t,f,OUT/'x.srt','uz-UZ-SardorNeural');res[k]={'words':w,'stt':stt(f)}
     except Exception as e: res[k]={'err':str(e)[:300]}
 (OUT/'res.json').write_text(json.dumps(res,ensure_ascii=False,indent=1))
+# rerun
