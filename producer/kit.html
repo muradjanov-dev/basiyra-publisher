@@ -136,17 +136,21 @@ function grade(){c.save();c.globalCompositeOperation='overlay';c.globalAlpha=.55
 function wrap(t,mw){const ws=String(t).split(' '),out=[];let l='';for(const w of ws){const tt=l?l+' '+w:w;if(c.measureText(tt).width>mw&&l){out.push(l);l=w}else l=tt}if(l)out.push(l);return out}
 function stroked(txt,x,y,font,fill,lw=16,a=1){c.save();c.globalAlpha=cl(a);c.font=font;c.textAlign='center';c.lineJoin='round';c.lineWidth=lw;c.strokeStyle='rgba(10,8,6,.92)';c.strokeText(txt,x,y);c.fillStyle=fill;c.fillText(txt,x,y);c.restore()}
 function fitFont(lines,base,mw,fam=HF){if(['gilded','chalk','ink','blueprint','papercut','ukiyoe'].includes(LOOK))mw=Math.min(mw,880);let s=base;c.font=`${s}px ${fam}`;while(s>40&&Math.max(...lines.map(l=>c.measureText(l).width))>mw){s-=4;c.font=`${s}px ${fam}`}return s}
-function header(a,small){if(!S.title)return;const [t1,t2='']=S.title;const s=small?66:96;const y1=small?200:250,y2=small?280:362;
+function header(a,small){if(!S.title)return;const [t1,t2='']=S.title;const s=small?66:96;const y1=small?192:395,y2=small?266:507;
  const fs=fitFont([t1,t2],s,960);stroked(t1,W/2,y1,`${fs}px ${HF}`,'#fff',small?14:18,a);stroked(t2,W/2,y2,`${fs}px ${HF}`,HL,small?14:18,a)}
 function badge(a){if(!S.series)return;c.save();c.globalAlpha=cl(a);c.font='700 34px "Fira Sans"';const txt=S.series.toUpperCase(),w=c.measureText(txt).width+56;
  c.translate(W/2,112);c.rotate(-.02);c.fillStyle='#c8372d';rr(-w/2,-34,w,62,8);c.fill();c.fillStyle='#fff';c.textAlign='center';c.fillText(txt,0,10);c.restore()}
+/* Instagram lentasi videoni markazdan 4:5 qilib kesadi: faqat y 285..1635 ko'rinadi. Muhim matn shu oraliqda bo'lsin. */
+const CAP_Y=1540;
 function caption(si,ut){const cs=CAP[si];if(!cs||!cs.length)return;let cue=cs.find(([a,b])=>ut>=a&&ut<b);if(!cue)cue=ut<cs[0][0]?null:cs.filter(([a])=>a<=ut).pop();if(!cue)return;
  const words=cue[3]||cue[2].split(' ').map((w,i,arr)=>[cue[0]+(cue[1]-cue[0])*i/arr.length,cue[0]+(cue[1]-cue[0])*(i+1)/arr.length,w]);
- const fs=68;c.save();c.font=`${fs}px ${HF}`;const sp=c.measureText(' ').width*1.9;const ww=words.map(w=>c.measureText(w[2].toUpperCase()).width);
- // satrlarga bo'lish (max 900px)
- const lines=[[]];let lw=0;words.forEach((w,i)=>{if(lw+ww[i]>900&&lines[lines.length-1].length){lines.push([]);lw=0}lines[lines.length-1].push(i);lw+=ww[i]+sp});
- const pop=back(cl((ut-cue[0])/.18)),y0=1600-(lines.length-1)*42;
- lines.forEach((ln,li)=>{const tw=ln.reduce((s,i)=>s+ww[i],0)+sp*(ln.length-1);let x=W/2-tw/2;const y=y0+li*84;
+ c.save();let fs=72,sp,ww,lines;
+ // satrlarga bo'lish: ko'pi bilan 2 qator va 880px — sig'maguncha shrift kichrayadi
+ do{fs-=4;c.font=`${fs}px ${HF}`;sp=Math.max(c.measureText(' ').width*1.9,fs*.36);ww=words.map(w=>c.measureText(w[2].toUpperCase()).width);
+  lines=[[]];let lw=0;words.forEach((w,i)=>{if(lw+ww[i]>880&&lines[lines.length-1].length){lines.push([]);lw=0}lines[lines.length-1].push(i);lw+=ww[i]+sp});
+ }while(fs>40&&(lines.length>2||Math.max(...ww)>880));
+ const pop=back(cl((ut-cue[0])/.18)),lh=fs*1.235,y0=CAP_Y-(lines.length-1)*lh;
+ lines.forEach((ln,li)=>{const tw=ln.reduce((s,i)=>s+ww[i],0)+sp*(ln.length-1);let x=W/2-tw/2;const y=y0+li*lh;
   ln.forEach(i=>{const [a,b,w]=words[i],on=ut>=a-.03&&ut<b+.05,past=ut>=b,txt=w.toUpperCase(),hot=/\d/.test(w);
    const s=(on?1.07:1)*(.85+.15*pop);c.save();c.translate(x+ww[i]/2,y);c.scale(s,s);c.textAlign='center';c.lineJoin='round';c.lineWidth=14;c.strokeStyle='rgba(8,6,4,.95)';c.strokeText(txt,0,0);
    c.fillStyle=on?HL:hot?'#ffe27a':past?'#ffffff':'rgba(255,255,255,.82)';c.fillText(txt,0,0);c.restore();x+=ww[i]+sp})});
@@ -294,9 +298,9 @@ const SC={
   const lines=String(s.text||'').toUpperCase().split('\n').flatMap(l=>{c.font='100px Anton';return wrap(l,940)});const fs=fitFont(lines,104,940);
   lines.forEach((l,i)=>stroked(l,W/2,1060+i*(fs+16),`${fs}px ${HF}`,i===lines.length-1?HL:'#fff',18,cl((ut-.3-i*.25)/.3)));
   const st=Math.max(.8,d-1.5),a=cl((ut-st)/.12),sc=1+1.4*(1-eo(cl((ut-st)/.25)));
-  if(a>0){c.save();c.globalAlpha=a;c.translate(W/2,1500);c.rotate(-.06);c.scale(sc,sc);c.strokeStyle='#e0342a';c.lineWidth=10;c.font='92px Anton';const st1=s.stamp||'DAVOMI ERTAGA 20:00 DA',w=Math.min(980,c.measureText(st1).width+80);
+  if(a>0){c.save();c.globalAlpha=a;c.translate(W/2,1450);c.rotate(-.06);c.scale(sc,sc);c.strokeStyle='#e0342a';c.lineWidth=10;c.font='92px Anton';const st1=s.stamp||'DAVOMI ERTAGA 20:00 DA',w=Math.min(980,c.measureText(st1).width+80);
    rr(-w/2,-80,w,124,14);c.stroke();c.fillStyle='#e0342a';c.textAlign='center';let f=92;while(c.measureText(st1).width>w-60&&f>50){f-=4;c.font=f+'px Anton'}c.fillText(st1,0,f*.36);c.restore();
-   stroked(s.sub||'🔔 Obuna bo‘ling — davomini o‘tkazib yubormang',W/2,1650,'600 46px "Fira Sans"','#fff',9,cl((ut-st-.3)/.3))}},
+   stroked(s.sub||'🔔 Obuna bo‘ling — davomini o‘tkazib yubormang',W/2,1590,'600 42px "Fira Sans"','#fff',9,cl((ut-st-.3)/.3))}},
  cta(s,ut){if(S.dm_on){const ic=s.icons||['💬'];icons(ic.slice(0,2),W/2,600,200,ut,280);const L=String(s.text||'').toUpperCase().split('\n').flatMap(l=>{c.font='100px Anton';return wrap(l,920)});const fs=fitFont(L,96,920);L.forEach((l,i)=>stroked(l,W/2,880+i*(fs+16),`${fs}px ${HF}`,i?HL:'#fff',16,cl((ut-.2)/.3)));dmBadge(ut,1240,false);return}
   const ic=s.icons||['💬'];icons(ic.slice(0,2),W/2,700,230,ut,300);
   const lines=String(s.text||'Izohda yozing').toUpperCase().split('\n').flatMap(l=>{c.font='100px Anton';return wrap(l,920)});const fs=fitFont(lines,100,920);

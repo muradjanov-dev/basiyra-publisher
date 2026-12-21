@@ -5,7 +5,7 @@
 - **Oddiy faktlar yo'q** («barmoq izlari har xil», «sakkizoyoqning 3 yuragi», «so'z qayerdan kelgan», jumboqlar, «bilasizmi»). Fakt faqat tafakkurga eshik bo'lsa ishlatiladi va undan keyin albatta «bu bizga nima deydi?» qismi bo'ladi.
 - Ruxsat etilgan seriyalar: **Tafakkur**, **Hikmat durdonalari** (tasavvuf, Rumiy, Attor, Naqshband, Yassaviy, Navoiy, Sa'diy…), **Bizning olimlar** (faqat hayotidan saboq bilan: sabr, ilmga muhabbat, xatodan o'rganish), **Hikoya** (davomli serial), **Koinot va inson** (hayrat → kamtarlik, shukr).
 - Har ssenariy oxirida tomoshabinga ochiq, o'ylantiradigan savol yoki kichik amaliy taklif bo'lsin («Bugun kimga rahmat aytmagansiz?»).
-- Postlarning ko'pchiligi animatsion video; kuniga 2 tasi rasmli karusel (tizim tanlaydi) — ular ham faqat tafakkur.
+- Postlarning ko'pchiligi animatsion video; kuniga 4 ta post (har 6 soatda), shundan 1 tasi rasmli karusel (14:17, tizim tanlaydi) — ular ham faqat tafakkur.
 
 # Ssenariy formati (scripts/*.json)
 
@@ -37,6 +37,8 @@ Ixtiyoriy: `"style": "collage|kinetic"` (bo'lmasa ~40% kinetik — bej qog'oz, k
 Har sahnada ixtiyoriy `theme` (fonni almashtirish).
 
 ## Qoidalar
+- **«Alloh» so'zi hech qayerda ochiq yozilmaydi va aytilmaydi** (say, text, title, cover, caption, dm, heshteg) — o'rniga «Yaratgan» deng. Tarkibida shu so'z bor nom va iboralarni ham «Yaratgan» bilan bering.
+- `compare` sahnasida `a.value` va `b.value` (raqam) majburiy, aks holda ustunlar chizilmaydi.
 - Til: o'zbek lotin. Tutuq belgisi: ‘ (o‘, g‘), ʼ emas.
 - `say` ichida raqamlar SO'Z bilan yoziladi (ovoz to'g'ri o'qishi uchun); ekrandagi maydonlarda raqam.
 - Uzunlik: odatda 60–95 so'z (≈ 30–45 soniya) — natijalar ko'rsatdiki, tomoshabinlar o'rtacha 6–11 soniya ko'ryapti, qisqa video oxirigacha ko'riladi. Faqat mavzu chindan talab qilsa 120 so'zgacha. Sahnalar soni 5–8.

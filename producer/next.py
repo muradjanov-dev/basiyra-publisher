@@ -116,7 +116,7 @@ def main():
         feats = json.loads((ROOT / "config" / "features.json").read_text(encoding="utf-8"))
     except Exception:  # noqa: BLE001
         feats = {}
-    if not use_story and not preview and ("--carousel" in sys.argv or hour in feats.get("carousel_hours", [11, 17])):
+    if not use_story and not preview and ("--carousel" in sys.argv or hour in feats.get("carousel_hours", [14])):
         import carousel   # bir necha sahifali post (ovozsiz — ElevenLabs krediti tejaladi)
         if any((d / "post.json").exists() and json.loads((d / "post.json").read_text(encoding="utf-8")).get("type") == "carousel" for d in q.iterdir() if d.is_dir()):
             print("navbatda karusel bor (siz ko'rib chiqqan) — yangisi yasalmaydi"); return

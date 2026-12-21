@@ -71,8 +71,8 @@
     "🕋",
     "📖"
    ],
-   "text": "«Jorulloh»",
-   "say": "U Makkada yillab yashab, ilm bilan shug‘ullangan va «Jorulloh», ya’ni «Allohning qo‘shnisi» degan nom olgan.",
+   "text": "«Yaratganning\nqo‘shnisi»",
+   "say": "U Makkada yillab yashab, ilm bilan shug‘ullangan va «Yaratganning qo‘shnisi» degan faxriy nom olgan.",
    "act": {
     "type": "write",
     "icon": "✒️"
@@ -97,7 +97,7 @@
    "say": "[warmly] Sizni to‘xtatib turgan narsa — to‘siqmi yoki bahona? O‘ylab ko‘ring."
   }
  ],
- "caption": "Mahmud Zamaxshariy kim edi? Bir oyog‘idan ayrilgan olim hayotidan saboq 🐦\n\nXorazmdan Makkagacha yo‘l bosgan, «Jorulloh» nomini olgan alloma. Va bolalikdagi bir qushcha haqida rivoyat.\n\n👇 Sizni to‘xtatib turgan narsa to‘siqmi yoki bahona? Izohda yozing.\n\n#zamaxshariy #bizningolimlar #xorazm #ilm #saboq",
+ "caption": "Mahmud Zamaxshariy kim edi? Bir oyog‘idan ayrilgan olim hayotidan saboq 🐦\n\nXorazmdan Makkagacha yo‘l bosgan, «Yaratganning qo‘shnisi» nomini olgan alloma. Va bolalikdagi bir qushcha haqida rivoyat.\n\n👇 Sizni to‘xtatib turgan narsa to‘siqmi yoki bahona? Izohda yozing.\n\n#zamaxshariy #bizningolimlar #xorazm #ilm #saboq",
  "dm": {
   "keyword": "TANGA",
   "reply": "Zamaxshariyning arab tili grammatikasiga oid «al-Mufassal» kitobi shu qadar qadrlanganki, Shom hukmdori Muzaffariddin Muso uni yod olganlarga besh ming kumush tanga mukofot va’da qilgan 📖 Tasavvur qiling: grammatika uchun mukofot!\n\n— Basiyra mind 🌙 Obuna bo‘lib turing, har kuni yangi sir.",

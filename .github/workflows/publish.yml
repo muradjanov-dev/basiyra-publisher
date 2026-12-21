@@ -2,8 +2,9 @@ name: Instagram publish
 
 on:
   schedule:
-    # Har soatda, Toshkent vaqti bilan xx:17 — kuniga 24 ta post (20:17 — hikoya qismi)
-    - cron: "17 */3 * * *"
+    # Har 6 soatda: Toshkent 08:17, 14:17, 20:17, 02:17 — kuniga 4 ta post (20:17 — hikoya qismi).
+    # Asosiy soat — ticker.yml; bu zaxira. Bitta oraliqda ikkinchi post chiqmasligini slot.py ta'minlaydi.
+    - cron: "17 3,9,15,21 * * *"
   push:
     paths: [".publish-now", ".preview-now"]
   workflow_dispatch:
@@ -13,6 +14,10 @@ on:
         default: "publish"
         type: choice
         options: [publish, preview, check]
+      force:
+        description: "Shu 6 soatlik oraliqda post chiqqan bo'lsa ham joylash"
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -28,6 +33,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          # navbatda kutgan ish eskirgan holatni emas, oxirgi main'ni ko'rsin (aks holda takror post chiqadi)
+          ref: ${{ github.event_name == 'push' && github.sha || 'main' }}
           fetch-depth: 2
       - uses: actions/setup-python@v5
         with:
@@ -45,15 +52,18 @@ jobs:
           if [ -z "$mode" ]; then
             if [ "${{ github.event_name }}" = "push" ] && git diff --name-only HEAD~1 HEAD | grep -q '^.preview-now$'; then mode=preview; else mode=publish; fi
           fi
+          if [ "$mode" = "publish" ] && [ "${{ github.event_name }}" != "push" ] && [ "${{ github.event.inputs.force }}" != "true" ]; then
+            python publisher/slot.py || mode=skip
+          fi
           echo "mode=$mode" >> "$GITHUB_OUTPUT"; echo "mode=$mode"
       - name: Install tools
-        if: steps.m.outputs.mode != 'check'
+        if: steps.m.outputs.mode != 'check' && steps.m.outputs.mode != 'skip'
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
           pip install -q --upgrade edge-tts playwright numpy
       - name: Produce next video from the script bank
-        if: steps.m.outputs.mode != 'check'
+        if: steps.m.outputs.mode != 'check' && steps.m.outputs.mode != 'skip'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -65,7 +75,7 @@ jobs:
             python producer/next.py basiyra_mind
           fi
       - name: Publish
-        if: steps.m.outputs.mode != 'preview'
+        if: steps.m.outputs.mode != 'preview' && steps.m.outputs.mode != 'skip'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}

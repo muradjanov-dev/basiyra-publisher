@@ -1,6 +1,6 @@
 # Basiyra Publisher
 
-Instagram Reels'ni navbatdan avtomatik joylaydi: kuniga 3 marta (Toshkent 09:00, 13:00, 20:00).
+Instagram Reels'ni navbatdan avtomatik joylaydi: har 6 soatda, kuniga 4 marta (Toshkent 02:17, 08:17, 14:17 — karusel, 20:17 — hikoya qismi).
 
 ## Qanday ishlaydi
 1. Video `queue/<akkaunt>/<NNN-nom>/` papkasiga qo'yiladi: `video.mp4` + `post.json`.

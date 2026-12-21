@@ -217,6 +217,20 @@ def pick_gender(script):
 
 TAG = re.compile(r"\[[^\]]{1,40}\]")
 
+# o‘/g‘ talaffuzi: ssenariydagi ‘ (U+2018) ovoz modellari uchun tinish belgisi bo'lib ko'rinadi va
+# "o‘n" -> "on", "g‘oz" -> "goz" deb o'qiladi. Sinovda eng to'g'ri o'qilgan yozuvlar (2026-12-21):
+# ElevenLabs — o' g' (ASCII), edge-tts — oʻ gʻ (U+02BB).
+OG = re.compile(r"(?<=[oOgG])[‘ʻ`']")
+
+
+def speakable(text, provider):
+    return OG.sub("'" if provider == "eleven" else "ʻ", text)
+
+
+def display_words(words):
+    """ovozdan qaytgan so'zlarni ekranda yana ‘ bilan ko'rsatamiz"""
+    return [[a, b, OG.sub("‘", w)] for a, b, w in words]
+
 
 def strip_tags(text):
     return re.sub(r"\s{2,}", " ", TAG.sub("", text)).strip()
@@ -257,7 +271,7 @@ def narrate(script, work, fake):
                     mp3 = work / f"s{i}.mp3"
                     if not strip_tags(t):
                         silence(mp3); out.append((mp3, [])); continue
-                    out.append((mp3, drop_tag_words(eleven.tts(t, vid, mp3))))
+                    out.append((mp3, drop_tag_words(display_words(eleven.tts(speakable(t, "eleven"), vid, mp3)))))
                 eleven.record(need)
                 return out, {"provider": "elevenlabs", "gender": gender, "voice": vid}
             print("ElevenLabs: bugungi ulush tugadi yoki ovoz yo'q — bepul ovoz")
@@ -269,7 +283,7 @@ def narrate(script, work, fake):
         mp3, srt = work / f"s{i}.mp3", work / f"s{i}.srt"
         if not strip_tags(t):
             silence(mp3); out.append((mp3, [])); continue
-        out.append((mp3, (fake_tts if fake else tts)(strip_tags(t), mp3, srt, voice)))
+        out.append((mp3, display_words((fake_tts if fake else tts)(speakable(strip_tags(t), "edge"), mp3, srt, voice))))
     return out, {"provider": provider, "gender": gender, "voice": voice}
 
 
