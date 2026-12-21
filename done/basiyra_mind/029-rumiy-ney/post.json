@@ -1,0 +1,15 @@
+{
+  "type": "carousel",
+  "images": [
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/176bd5cdd3382fbf4837eb60d8e33f7dc917cfc8/carousel/029-rumiy-ney/01.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/176bd5cdd3382fbf4837eb60d8e33f7dc917cfc8/carousel/029-rumiy-ney/02.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/176bd5cdd3382fbf4837eb60d8e33f7dc917cfc8/carousel/029-rumiy-ney/03.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/176bd5cdd3382fbf4837eb60d8e33f7dc917cfc8/carousel/029-rumiy-ney/04.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/176bd5cdd3382fbf4837eb60d8e33f7dc917cfc8/carousel/029-rumiy-ney/05.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/176bd5cdd3382fbf4837eb60d8e33f7dc917cfc8/carousel/029-rumiy-ney/06.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/176bd5cdd3382fbf4837eb60d8e33f7dc917cfc8/carousel/029-rumiy-ney/07.jpg"
+  ],
+  "caption": "Rumiyning \"Masnaviy\"si qamish nayning ayriliqdan shikoyati bilan boshlanadi. 🎋\n\nNey qamishzordan kesib olingan — shuning uchun asliga qaytishni sog‘inadi. Rumiy uchun ney — inson qalbining ramzi.\n\n👉 Varaqlang — davomi keyingi sahifalarda. Qaysi sahifa sizni hayratlantirdi? Izohda yozing.\n\n#rumiy #masnaviy #hikmat #tasavvuf #adabiyot",
+  "source": "029-rumiy-ney.json",
+  "palette": "blueprint"
+}
