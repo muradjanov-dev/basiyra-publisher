@@ -1,0 +1,56 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:"Fira Sans";font-weight:600;src:url(fonts/FiraSans-SemiBold.ttf)}
+@font-face{font-family:"Fira Sans";font-weight:700;src:url(fonts/FiraSans-Bold.ttf)}
+@font-face{font-family:"Crimson Text";font-style:italic;src:url(fonts/CrimsonText-Italic.ttf)}
+@font-face{font-family:Fraunces;font-weight:100 900;src:url(fonts/fraunces-latin-900-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Fraunces;font-weight:100 900;src:url(fonts/fraunces-latin-ext-900-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF}
+html,body{margin:0;background:#000}canvas{display:block}
+</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<span style="font:600 10px 'Fira Sans';position:absolute;opacity:0">a‘</span><span style="font:700 10px 'Fira Sans';position:absolute;opacity:0">a</span><span style="font:italic 10px 'Crimson Text';position:absolute;opacity:0">a</span><span style="font:900 10px Fraunces;position:absolute;opacity:0">a</span>
+<script>
+/* Hikmat kartasi: qog'oz fon, dumaloq medalyon (chizilgan siymo), ism, iqtibos, brend. Reel (1080x1920) yoki rasm (1080x1350). */
+const cv=document.getElementById('c'),c=cv.getContext('2d');let W=1080,H=1920;const TAU=Math.PI*2;
+const mk=(w,h)=>{const x=document.createElement('canvas');x.width=w;x.height=h;return x};
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),eo=t=>1-Math.pow(1-t,3);
+function rng(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const PAPERS={cream:['#ece5d6','#d9cfbb','#2a241d'],linen:['#e7e1d4','#cfc6b3','#26221c'],ash:['#e3e1dc','#c9c5bd','#1f1e1c'],dusk:['#3a3530','#2a2622','#f1e9da'],sand:['#e9dcc3','#d6c39f','#2b2016']};
+let S=null,P=PAPERS.cream,PAPER=null;
+function paper(){const p=mk(W,H),g=p.getContext('2d'),R=rng(11);g.fillStyle=P[0];g.fillRect(0,0,W,H);
+ for(let i=0;i<60000;i++){const v=R();g.fillStyle=v<.5?`rgba(0,0,0,${.025+R()*.04})`:`rgba(255,255,255,${.03+R()*.05})`;g.fillRect(R()*W,R()*H,1+R()*1.6,1+R()*1.6)}
+ g.lineCap='round';for(let i=0;i<700;i++){g.strokeStyle=`rgba(${R()<.5?'90,70,50':'255,255,255'},${.05+R()*.08})`;g.lineWidth=.6+R()*1.2;const x=R()*W,y=R()*H,a=R()*TAU,l=8+R()*40;g.beginPath();g.moveTo(x,y);g.quadraticCurveTo(x+Math.cos(a)*l*.5+R()*6,y+Math.sin(a)*l*.5+R()*6,x+Math.cos(a)*l,y+Math.sin(a)*l);g.stroke()}
+ for(let i=0;i<14;i++){g.fillStyle=`rgba(40,30,20,${.25+R()*.4})`;g.beginPath();g.arc(R()*W,R()*H,1.5+R()*3.5,0,TAU);g.fill()}
+ const v=g.createRadialGradient(W/2,H*.45,H*.25,W/2,H/2,H*.8);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(60,45,30,.22)');g.fillStyle=v;g.fillRect(0,0,W,H);return p}
+// medalyon: chizilgan siymo (o'xshashlik emas — ramziy): salla/soqol yoki ochiq bosh
+function medallion(x,y,r,kind,t){c.save();c.beginPath();c.arc(x,y,r,0,TAU);c.clip();
+ const bg=c.createLinearGradient(x,y-r,x,y+r);bg.addColorStop(0,'#5b5146');bg.addColorStop(1,'#231e19');c.fillStyle=bg;c.fillRect(x-r,y-r,2*r,2*r);
+ const lg=c.createRadialGradient(x-r*.3,y-r*.5,10,x,y,r*1.2);lg.addColorStop(0,'rgba(255,230,190,.35)');lg.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=lg;c.fillRect(x-r,y-r,2*r,2*r);
+ const s=r/150,b=Math.sin(t*1.2)*2;c.translate(x,y+b);c.scale(s,s);
+ const skin='#c99a73',robe=kind==='roman'?'#e9e3d4':'#3d5a6b';
+ c.fillStyle=robe;c.beginPath();c.moveTo(-150,160);c.quadraticCurveTo(-130,60,-40,50);c.lineTo(40,50);c.quadraticCurveTo(130,60,150,160);c.fill();
+ if(kind==='roman'){c.strokeStyle='rgba(120,100,80,.6)';c.lineWidth=5;for(let k=0;k<4;k++){c.beginPath();c.moveTo(-90+k*40,70);c.quadraticCurveTo(-60+k*40,110,-80+k*45,160);c.stroke()}}
+ c.fillStyle=skin;c.fillRect(-22,10,44,45);c.beginPath();c.ellipse(0,-20,52,64,0,0,TAU);c.fill();
+ c.fillStyle='rgba(0,0,0,.18)';c.beginPath();c.ellipse(18,-15,34,58,0,0,TAU);c.fill();
+ if(kind!=='roman'){c.fillStyle='#e8e1d0';c.beginPath();c.moveTo(-50,10);c.quadraticCurveTo(-45,90,0,104);c.quadraticCurveTo(45,90,50,10);c.quadraticCurveTo(0,40,-50,10);c.fill();
+  c.fillStyle=kind==='dervish'?'#6e5642':'#efe9dc';if(kind==='dervish'){c.beginPath();c.moveTo(-46,-50);c.lineTo(-34,-150);c.quadraticCurveTo(0,-162,34,-150);c.lineTo(46,-50);c.fill()}
+  c.fillStyle=kind==='dervish'?'#efe9dc':'#efe9dc';c.beginPath();c.ellipse(0,-62,66,36,0,0,TAU);c.fill();c.strokeStyle='rgba(150,135,110,.7)';c.lineWidth=4;for(let k=-1;k<=1;k++){c.beginPath();c.ellipse(0,-62+k*10,60,22,-.15,.2,2.9);c.stroke()}}
+ else{c.fillStyle='#8a8378';c.beginPath();c.ellipse(0,-62,56,30,0,Math.PI,TAU);c.fill();c.fillStyle='#7c7a52';for(let k=-4;k<=4;k++){c.beginPath();c.ellipse(k*13,-70-Math.abs(k)*-2,7,13,k*.25,0,TAU);c.fill()}}
+ c.fillStyle='#2a221c';c.beginPath();c.arc(-18,-24,4.5,0,TAU);c.arc(18,-24,4.5,0,TAU);c.fill();
+ c.restore();c.save();c.strokeStyle='rgba(255,250,240,.55)';c.lineWidth=3;c.beginPath();c.arc(x,y,r-2,0,TAU);c.stroke();c.restore()}
+function wrap(t,mw){const out=[];for(const para of String(t).split('\n')){const ws=para.split(/\s+/);let l='';for(const w of ws){const tt=l?l+' '+w:w;if(c.measureText(tt).width>mw&&l){out.push(l);l=w}else l=tt}out.push(l)}return out}
+function frame(t){const reel=H>1500,cx=W/2;c.setTransform(1,0,0,1,0,0);
+ const z=1+.035*cl(t/(S.dur||10));c.save();c.translate(cx,H/2);c.scale(z,z);c.translate(-cx,-H/2);c.drawImage(PAPER,0,0);c.restore();
+ const R=reel?190:150,my=reel?560:330,a1=eo(cl(t/.9));c.globalAlpha=a1;medallion(cx,my,R,S.kind||'scholar',t);
+ c.textAlign='center';c.fillStyle=P[2];c.font='600 38px "Fira Sans"';const name='©  '+S.author.toUpperCase();c.fillText(name,cx,my+R+90);
+ if(S.source){c.font='italic 36px "Crimson Text"';c.globalAlpha=a1*.8;c.fillText(S.source,cx,my+R+140);c.globalAlpha=a1}
+ // iqtibos — so'zma-so'z sekin paydo bo'ladi
+ let fs=reel?58:52;c.font=`700 ${fs}px "Fira Sans"`;let L=wrap('“'+S.quote+'”',W-200);while(L.length>(reel?8:7)&&fs>40){fs-=3;c.font=`700 ${fs}px "Fira Sans"`;L=wrap('“'+S.quote+'”',W-200)}
+ const top=my+R+(S.source?230:200),words=L.join(' ').split(' ').length;let k=0;const rev=(reel?1.0+ (S.reveal||3.2)*cl((t-1.0)/(S.reveal||3.2)):99);
+ L.forEach((ln,i)=>{const ws=ln.split(' ');let x0=cx-c.measureText(ln).width/2;c.textAlign='left';ws.forEach(w=>{const tw=c.measureText(w+' ').width;const at=1.0+(k/words)*(S.reveal||3.2);c.globalAlpha=reel?cl((t-at)/.45):1;c.fillText(w,x0,top+i*fs*1.32);x0+=tw;k++})});
+ c.textAlign='center';c.globalAlpha=reel?cl((t-(1.4+(S.reveal||3.2)))/.8):1;
+ if(S.reflect){c.font='italic 44px "Crimson Text"';c.fillStyle=P[2];const L2=wrap(S.reflect,W-240);L2.forEach((ln,i)=>c.fillText(ln,cx,top+L.length*fs*1.32+70+i*54))}
+ // brend
+ c.globalAlpha=1;const by=reel?H-330:H-120;c.font='900 30px Fraunces';c.fillStyle=P[2];c.fillText('B A S I Y R A   M I N D',cx,by);c.font='italic 30px "Crimson Text"';c.globalAlpha=.75;c.fillText('qalb ko‘zi bilan ko‘ring',cx,by+40);c.globalAlpha=1;
+ return cv.toDataURL('image/jpeg',.92)}
+window.setup=(s,reel)=>{S=s;P=PAPERS[s.paper]||PAPERS.cream;W=1080;H=reel?1920:1350;cv.width=W;cv.height=H;PAPER=paper()};
+window.frame=frame;document.fonts.ready.then(()=>{window.READY=true});
+</script></body></html>
