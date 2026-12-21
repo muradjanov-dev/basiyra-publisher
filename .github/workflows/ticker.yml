@@ -44,6 +44,9 @@ jobs:
             if [ "$H" = "22" ] && [ "$M" -ge 47 ] && [ "$M" -lt 57 ] && [ "$last_pre" != "$D" ]; then   # 03:47 Toshkent — yangi ssenariylar videosi
               dispatch prerender.yml '{"ref":"main"}'; last_pre=$D
             fi
+            if [ "$H" = "13" ] && [ "$M" -ge 47 ] && [ "$M" -lt 57 ] && [ "$last_q" != "$D" ]; then   # 18:47 Toshkent — hikmat
+              dispatch publish.yml '{"ref":"main"}'; last_q=$D
+            fi
             if [ "$H" = "04" ] && [ "$M" -ge 37 ] && [ "$M" -lt 47 ] && [ "$last_an" != "$D" ]; then   # 09:37 Toshkent — natijalar
               dispatch analytics.yml '{"ref":"main"}'; last_an=$D
             fi

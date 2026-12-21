@@ -21,7 +21,12 @@ function paper(){const p=mk(W,H),g=p.getContext('2d'),R=rng(11);g.fillStyle=P[0]
  for(let i=0;i<14;i++){g.fillStyle=`rgba(40,30,20,${.25+R()*.4})`;g.beginPath();g.arc(R()*W,R()*H,1.5+R()*3.5,0,TAU);g.fill()}
  const v=g.createRadialGradient(W/2,H*.45,H*.25,W/2,H/2,H*.8);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(60,45,30,.22)');g.fillStyle=v;g.fillRect(0,0,W,H);return p}
 // medalyon: chizilgan siymo (o'xshashlik emas — ramziy): salla/soqol yoki ochiq bosh
+let IMG=null;
 function medallion(x,y,r,kind,t){c.save();c.beginPath();c.arc(x,y,r,0,TAU);c.clip();
+ if(IMG){const z=1.06+.04*cl(t/(S.dur||12)),s=Math.max(2*r/IMG.width,2*r/IMG.height)*z;c.drawImage(IMG,x-IMG.width*s/2,y-IMG.height*s/2,IMG.width*s,IMG.height*s);c.restore();
+  c.save();c.strokeStyle='rgba(255,250,240,.7)';c.lineWidth=4;c.beginPath();c.arc(x,y,r-2,0,TAU);c.stroke();c.restore();return}
+ if(kind==='emblem'){c.fillStyle='#2b2620';c.fillRect(x-r,y-r,2*r,2*r);c.translate(x,y);c.rotate(t*.05);c.strokeStyle='#d8b35e';c.lineWidth=5;
+  for(let k=0;k<2;k++){c.save();c.rotate(k*Math.PI/4);c.strokeRect(-r*.45,-r*.45,r*.9,r*.9);c.restore()}c.beginPath();c.arc(0,0,r*.22,0,TAU);c.stroke();c.restore();return}
  const bg=c.createLinearGradient(x,y-r,x,y+r);bg.addColorStop(0,'#5b5146');bg.addColorStop(1,'#231e19');c.fillStyle=bg;c.fillRect(x-r,y-r,2*r,2*r);
  const lg=c.createRadialGradient(x-r*.3,y-r*.5,10,x,y,r*1.2);lg.addColorStop(0,'rgba(255,230,190,.35)');lg.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=lg;c.fillRect(x-r,y-r,2*r,2*r);
  const s=r/150,b=Math.sin(t*1.2)*2;c.translate(x,y+b);c.scale(s,s);
@@ -39,7 +44,7 @@ function medallion(x,y,r,kind,t){c.save();c.beginPath();c.arc(x,y,r,0,TAU);c.cli
 function wrap(t,mw){const out=[];for(const para of String(t).split('\n')){const ws=para.split(/\s+/);let l='';for(const w of ws){const tt=l?l+' '+w:w;if(c.measureText(tt).width>mw&&l){out.push(l);l=w}else l=tt}out.push(l)}return out}
 function frame(t){const reel=H>1500,cx=W/2;c.setTransform(1,0,0,1,0,0);
  const z=1+.035*cl(t/(S.dur||10));c.save();c.translate(cx,H/2);c.scale(z,z);c.translate(-cx,-H/2);c.drawImage(PAPER,0,0);c.restore();
- const R=reel?190:150,my=reel?560:330,a1=eo(cl(t/.9));c.globalAlpha=a1;medallion(cx,my,R,S.kind||'scholar',t);
+ const R=IMG?(reel?260:190):(reel?190:150),my=IMG?(reel?600:350):(reel?560:330),a1=eo(cl(t/.9));c.globalAlpha=a1;medallion(cx,my,R,S.kind||'scholar',t);
  c.textAlign='center';c.fillStyle=P[2];c.font='600 38px "Fira Sans"';const name='©  '+S.author.toUpperCase();c.fillText(name,cx,my+R+90);
  if(S.source){c.font='italic 36px "Crimson Text"';c.globalAlpha=a1*.8;c.fillText(S.source,cx,my+R+140);c.globalAlpha=a1}
  // iqtibos — so'zma-so'z sekin paydo bo'ladi
@@ -51,6 +56,6 @@ function frame(t){const reel=H>1500,cx=W/2;c.setTransform(1,0,0,1,0,0);
  // brend
  c.globalAlpha=1;const by=reel?H-330:H-120;c.font='900 30px Fraunces';c.fillStyle=P[2];c.fillText('B A S I Y R A   M I N D',cx,by);c.font='italic 30px "Crimson Text"';c.globalAlpha=.75;c.fillText('qalb ko‘zi bilan ko‘ring',cx,by+40);c.globalAlpha=1;
  return cv.toDataURL('image/jpeg',.92)}
-window.setup=(s,reel)=>{S=s;P=PAPERS[s.paper]||PAPERS.cream;W=1080;H=reel?1920:1350;cv.width=W;cv.height=H;PAPER=paper()};
+window.setup=async(s,reel)=>{S=s;IMG=null;if(s.img){IMG=new Image();IMG.src=s.img;await IMG.decode()}P=PAPERS[s.paper]||PAPERS.cream;W=1080;H=reel?1920:1350;cv.width=W;cv.height=H;PAPER=paper()};
 window.frame=frame;document.fonts.ready.then(()=>{window.READY=true});
 </script></body></html>

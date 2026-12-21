@@ -116,6 +116,14 @@ def main():
         feats = json.loads((ROOT / "config" / "features.json").read_text(encoding="utf-8"))
     except Exception:  # noqa: BLE001
         feats = {}
+    if not use_story and not preview and hour in feats.get("quote_hours", [2, 14, 18, 23]):
+        import quote   # hikmat reeli (ovozsiz) — faqat real rasmi tayyor bo'lgan iqtiboslar
+        qs = [f for f in sorted((ROOT / "scripts" / "quotes").glob("*.json")) if quote.image_for(json.loads(f.read_text(encoding="utf-8"))) or not feats.get("quote_require_image", True)]
+        if qs:
+            quote.produce_quote(qs[0], q / qs[0].stem)
+            done = qs[0].parent / "done"; done.mkdir(parents=True, exist_ok=True); shutil.move(str(qs[0]), done / qs[0].name)
+            return
+        print("real rasmli hikmat yo'q — oddiy video chiqadi")
     if not use_story and not preview and ("--carousel" in sys.argv or hour in feats.get("carousel_hours", [14])):
         import carousel   # bir necha sahifali post (ovozsiz — ElevenLabs krediti tejaladi)
         if any((d / "post.json").exists() and json.loads((d / "post.json").read_text(encoding="utf-8")).get("type") == "carousel" for d in q.iterdir() if d.is_dir()):
