@@ -1,0 +1,18 @@
+{
+  "caption": "Miya tanangizdagi eng ochko‘z a’zo. Vazni kichik, lekin energiyani ko‘p talab qiladi.\n\nMiya tana vaznining ~2% ini tashkil qiladi, lekin tinch holatdagi energiyaning ~20% ini sarflaydi.\n\n👇 Bugun nima haqida ko‘p o‘yladingiz? Izohda yozing.\n\n#tafakkur #hikmat #rivojlanish #miya\n\n🎵 Musiqa: Tanner Helland (CC BY 4.0)",
+  "share_to_feed": true,
+  "source": "076-miya-energiya.json",
+  "sound": {
+    "music": "calm",
+    "sfx": "none",
+    "events": 1,
+    "track": "Nevermore",
+    "credit": "Musiqa: Tanner Helland (CC BY 4.0)"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "male",
+    "voice": "RaNVfTYq3HYeFPLng6XN"
+  },
+  "look": "ink"
+}
