@@ -1,0 +1,18 @@
+{
+  "caption": "5-qism. 1665-yil Oksfordda Ulug‘bekning 1018 yulduzlik katalogi lotin tilida nashr etildi. 🏰⭐\n\nLekin Samarqanddagi rasadxonaning o‘rnini hech kim bilmasdi...\n\n👇 Uni qanday topishgan deb o‘ylaysiz? Izohda yozing.\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #yoqolganrasadxona #ulugbek #samarqand #tarix #oʻzbekiston\n\n🎵 Musiqa: Tanner Helland (CC BY 4.0)",
+  "share_to_feed": true,
+  "source": "01-rasadxona-05.json",
+  "sound": {
+    "music": "mystery",
+    "sfx": "light",
+    "events": 9,
+    "track": "Nevermore",
+    "credit": "Musiqa: Tanner Helland (CC BY 4.0)"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "male",
+    "voice": "9TwIsobDB8LwfbmaVTlt"
+  },
+  "look": "blueprint"
+}
