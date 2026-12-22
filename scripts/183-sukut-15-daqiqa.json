@@ -1,0 +1,127 @@
+{
+ "id": "183-sukut-15-daqiqa",
+ "series": "Tafakkur",
+ "title": [
+  "15 DAQIQA O‘Z FIKRINGIZ",
+  "BILAN QOLA OLASIZMI?"
+ ],
+ "theme": "lab",
+ "cover": {
+  "text": [
+   "TOK URISHI",
+   "SUKUTDAN",
+   "OSONMI?"
+  ],
+  "icons": [
+   "⚡",
+   "🪑"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "⚡",
+    "🪑"
+   ],
+   "say": "Ko‘p odamlar o‘z fikri bilan yolg‘iz qolgandan ko‘ra, o‘zini tok bilan urishni tanladi.",
+   "act": {
+    "type": "explode",
+    "icon": "⚡",
+    "part": "✨"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🪑",
+    "⏳"
+   ],
+   "text": "Bo‘sh xona.\nTelefon yo‘q.\n15 daqiqa",
+   "say": "Virjiniya universitetida odamlarni bo‘sh xonada o‘n besh daqiqa yolg‘iz qoldirishdi. Telefon yo‘q. Faqat og‘riqli tok tugmasi.",
+   "act": {
+    "type": "count",
+    "icon": "⏳",
+    "n": 15,
+    "text": "15 daqiqa"
+   }
+  },
+  {
+   "type": "compare",
+   "a": {
+    "label": "Erkaklar",
+    "value": 67,
+    "unit": "%",
+    "text": "tugmani bosdi",
+    "icon": "👨"
+   },
+   "b": {
+    "label": "Ayollar",
+    "value": 25,
+    "unit": "%",
+    "text": "tugmani bosdi",
+    "icon": "👩"
+   },
+   "badge": "2014-YIL",
+   "say": "[amazed] Avval tokdan qochish uchun pul to‘lashga tayyor bo‘lganlar ham bosdi: erkaklarning oltmish yetti, ayollarning yigirma besh foizi."
+  },
+  {
+   "type": "quote",
+   "text": "Insonlarning barcha baxtsizligi bitta narsadan: xonada xotirjam o‘tira olmasligidan.",
+   "who": "Blez Paskal, «Fikrlar»",
+   "icon": "🪶",
+   "say": "Paskal buni uch asr avval yozgan edi: insonning barcha baxtsizligi — xonada xotirjam o‘tira olmasligidan."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "📱",
+    "🙂"
+   ],
+   "text": "Bizning «tok\ntugmamiz» — telefon 🙂",
+   "say": "[laughs softly] Bizga tok tugmasi kerak emas — telefon bor. Navbatda ikki daqiqa tursak, qo‘l darrov cho‘ntakka boradi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌿",
+    "🧠"
+   ],
+   "text": "Sukut —\ntafakkur eshigi",
+   "say": "[warmly] Holbuki, o‘zingiz bilan qolish — o‘zingiz bilan tanishish.",
+   "act": {
+    "type": "think",
+    "icon": "🧠"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🪑"
+   ],
+   "text": "Bugun 5 daqiqa\ntelefonsiz o‘tira olasizmi?",
+   "say": "Bugun besh daqiqa telefonsiz o‘tirib ko‘ring. Nimani payqadingiz? Izohda yozing."
+  }
+ ],
+ "caption": "15 daqiqa o‘z fikringiz bilan qola olasizmi? Sukut va tafakkur haqida tajriba 🪑\n\n2014-yilgi tajribada ko‘p ishtirokchilar bo‘sh xonada jim o‘tirgandan ko‘ra o‘zini tok bilan urishni tanlagan. Paskal esa buni uch asrdan ko‘proq avval yozgan edi.\n\n👇 Bugun 5 daqiqa telefonsiz o‘tirib ko‘ring — nimani payqadingiz? Izohda yozing.\n\n#tafakkur #sukut #paskal #psixologiya #ozinitanish",
+ "dm": {
+  "keyword": "SUKUT",
+  "reply": "Tinch o‘tira olmaslik haqida yozgan Blez Paskalning o‘zi juda faol bo‘lgan: o‘n sakkiz yoshida otasining soliq hisob-kitoblarini yengillatish uchun hisoblash mashinasini yasashga kirishgan. Uni bugun «Paskalina» deb atashadi — eng qadimgi mexanik kalkulyatorlardan biri 🙂\n\n— Basiyra mind 🌙 Obuna bo‘lib turing, har kuni yangi sir.",
+  "public_reply": "DM’ga yubordik 📩",
+  "cta": {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🧮"
+   ],
+   "text": "Paskal yoshligida\nnimani yasagan?",
+   "kw": [
+    "sukut"
+   ],
+   "say": "Bugun besh daqiqa telefonsiz o‘tirib ko‘ring. Paskal o‘n sakkiz yoshida nimani yasashga kirishganini bilmoqchi bo‘lsangiz, izohga “SUKUT” deb yozing — shaxsiy xabaringizga yuboramiz."
+  },
+  "caption_cta": "👇 Izohga «SUKUT» deb yozing — bonus sirni DM’ga yuboramiz 📩"
+ }
+}

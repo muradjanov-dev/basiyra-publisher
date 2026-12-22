@@ -1,0 +1,101 @@
+{
+ "id": "182-h-ibrohim-adham-tuya",
+ "series": "Hikmat durdonalari",
+ "title": [
+  "TOMDA TUYA",
+  "IZLAGAN ODAM"
+ ],
+ "theme": "desert",
+ "cover": {
+  "text": [
+   "TOMDA TUYA",
+   "QIDIRGAN",
+   "MEHMON"
+  ],
+  "icons": [
+   "🏰",
+   "🐫"
+  ],
+  "highlight": 0
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "🏰",
+    "🐫"
+   ],
+   "say": "Bir kecha Balx podshohining saroy tomida kimdir tuya qidirib yurardi.",
+   "act": {
+    "type": "climb",
+    "icon": "🧗"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "👑",
+    "😠"
+   ],
+   "text": "«Tomda tuya\nqidirasizmi?»",
+   "say": "Attor hikoya qiladi: podshoh Ibrohim Adham qichqiradi: «Ey nodon, tomda tuya qidirasizmi?»"
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌙",
+    "👑"
+   ],
+   "text": "«Siz-chi? Taxtda\nnimani izlaysiz?»",
+   "say": "[whispers] Javob keladi: «Siz-chi? Oltin taxtda, ipak kiyimda Yaratganni izlayapsizmi?»",
+   "act": {
+    "type": "think",
+    "icon": "🧠"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🛤️",
+    "🧥"
+   ],
+   "text": "Bitta savol —\nbutun hayot",
+   "say": "Bu savol podshohni tun bo‘yi uxlatmadi. Rivoyatga ko‘ra, u keyinroq taxtni tashlab, kamtar darvesh bo‘lib ketdi.",
+   "act": {
+    "type": "travel",
+    "icon": "🚶",
+    "from": "Balx",
+    "to": "Yo‘l",
+    "pin2": "🛤️"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "📱",
+    "🔑"
+   ],
+   "text": "Biz ham ba’zan\ntomga chiqamiz 🙂",
+   "say": "[laughs softly] Biz ham ba’zan tomda tuya qidiramiz: xotirjamlikni yangi telefondan, baxtni boshqalarning maqtovidan izlaymiz."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🤍",
+    "🧭"
+   ],
+   "text": "To‘g‘ri joyda\nizlayapsizmi?",
+   "say": "[warmly] Taxtdan voz kechish shart emas. Faqat ba’zan to‘xtab so‘rash kerak: men izlayotgan narsa shu yerdami?"
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🐫"
+   ],
+   "text": "Siz nimani «tomdan»\nizlagansiz?",
+   "say": "Siz qachondir nimanidir «tomdan» izlaganmisiz? Keyin uni qayerdan topdingiz? Izohda yozing."
+  }
+ ],
+ "caption": "Ibrohim Adham kim edi? Balx podshohini o‘zgartirgan bitta savol 🐫\n\nAttor rivoyat qiladi: saroy tomida tuya qidirgan notanish podshohga oddiy savol beradi — va u butun hayotini o‘zgartiradi.\n\n👇 Siz nimani «tomdan» izlagansiz? Izohda yozing.\n\n#hikmat #tasavvuf #attor #tafakkur #balx"
+}

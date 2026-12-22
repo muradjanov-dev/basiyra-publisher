@@ -1,0 +1,134 @@
+{
+ "id": "180-hamma-qarayaptimi",
+ "series": "Tafakkur",
+ "title": [
+  "HAMMA SIZGA",
+  "QARAYAPTIMI?"
+ ],
+ "theme": "day",
+ "cover": {
+  "text": [
+   "HAMMA SIZNI",
+   "KUZATMAYAPTI",
+   "(VA BU YAXSHI)"
+  ],
+  "icons": [
+   "👕",
+   "👀"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "👕",
+    "👀"
+   ],
+   "say": "Siz o‘ylagandan ancha kam odam sizning xatoingizni payqaydi.",
+   "act": {
+    "type": "think",
+    "icon": "👀"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "👕",
+    "🏫"
+   ],
+   "text": "Uyatli futbolka\nkiyib kiring",
+   "say": "Kornell universitetida talabalarga uyaltiradigan futbolka kiydirib, odam to‘la xonaga kiritishdi.",
+   "act": {
+    "type": "travel",
+    "icon": "🚶",
+    "from": "Eshik",
+    "to": "Xona",
+    "pin2": "🏫"
+   }
+  },
+  {
+   "type": "compare",
+   "a": {
+    "label": "O‘ylagani",
+    "value": 50,
+    "unit": "%",
+    "text": "payqaydi",
+    "icon": "😳"
+   },
+   "b": {
+    "label": "Aslida",
+    "value": 23,
+    "unit": "%",
+    "text": "payqadi",
+    "icon": "🙂"
+   },
+   "badge": "2 BARAVAR",
+   "say": "[amazed] Ular xonadagilarning yarmi payqaydi, deb o‘ylashdi. Aslida esa to‘rt kishidan biriga ham yetmadi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🎭",
+    "👤"
+   ],
+   "text": "Har kim o‘z\nsahnasida",
+   "say": "Sababi oddiy: har kim o‘z hayotining bosh qahramoni. Hamma o‘z «futbolkasi» haqida qayg‘uryapti.",
+   "act": {
+    "type": "split",
+    "icon": "👤",
+    "n": 6
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌙",
+    "🙈"
+   ],
+   "text": "Qoqilganingizni\nfaqat siz eslaysiz 🙂",
+   "say": "[laughs softly] O‘sha kuni zinada qoqilganingizni kechasi soat uchda faqat siz eslaysiz.",
+   "act": {
+    "type": "fall",
+    "icon": "👞"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🕊️",
+    "✨"
+   ],
+   "text": "Erkinroq\nyashang",
+   "say": "[warmly] Demak, savol bering, yangi ishni boshlang, xato qilishdan qo‘rqmang. Siz o‘ylagan «tomoshabinlar» aslida o‘z tashvishi bilan band."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "👀"
+   ],
+   "text": "«Odamlar nima deydi» deb\nnimadan voz kechgansiz?",
+   "say": "«Odamlar nima deydi» deb qaysi orzuingizni chetga surib qo‘ygansiz? Izohda yozing."
+  }
+ ],
+ "caption": "Spotlight effekti: hamma sizga qarayaptimi? Psixologiya va tafakkur 👀\n\nKornell tajribasi: «uyatli» futbolka kiygan talabalar xonaning yarmi payqaydi deb o‘ylagan, aslida to‘rtdan biriga ham yetmagan. Odamlar sizni o‘ylaganingizdan kamroq kuzatadi.\n\n👇 «Odamlar nima deydi» deb nimadan voz kechgansiz? Izohda yozing.\n\n#tafakkur #psixologiya #ozinitanish #qorquv #erkinlik",
+ "dm": {
+  "keyword": "NIGOH",
+  "reply": "Psixologlar bunga o‘xshash yana bir xatoni topgan: «shaffoflik illyuziyasi». Hayajonlanganimizda, bu yuzimizdan aniq ko‘rinib turibdi, deb o‘ylaymiz. Gilovich va hamkasblarining 1998-yilgi tadqiqotida odamlar o‘z hayajoni boshqalarga qanchalik sezilishini muntazam oshirib baholagan. Demak, nutq oldidan yuragingiz gupillasa ham, tinglovchilar buni siz o‘ylaganchalik sezmaydi 🙂\n\n— Basiyra mind 🌙 Obuna bo‘lib turing, har kuni yangi sir.",
+  "public_reply": "DM’ga yubordik 📩",
+  "cta": {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "😳"
+   ],
+   "text": "Hayajoningiz yuzingizda\nko‘rinadimi?",
+   "kw": [
+    "nigoh"
+   ],
+   "say": "«Odamlar nima deydi» deb qaysi orzuingizni chetga surgansiz? Hayajoningiz boshqalarga qanchalik ko‘rinishi haqidagi sirni bilmoqchi bo‘lsangiz, izohga “NIGOH” deb yozing — shaxsiy xabaringizga yuboramiz."
+  },
+  "caption_cta": "👇 Izohga «NIGOH» deb yozing — bonus sirni DM’ga yuboramiz 📩"
+ }
+}

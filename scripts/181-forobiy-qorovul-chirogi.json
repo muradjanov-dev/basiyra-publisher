@@ -1,0 +1,105 @@
+{
+ "id": "181-forobiy-qorovul-chirogi",
+ "series": "Bizning olimlar",
+ "title": [
+  "QOROVUL CHIROG‘IDA",
+  "O‘QIGAN FAYLASUF"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "CHIROG‘I YO‘Q",
+   "FAYLASUF",
+   "QANDAY O‘QIGAN?"
+  ],
+  "icons": [
+   "🏮",
+   "📜"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "🏮",
+    "📜"
+   ],
+   "say": "«Ikkinchi muallim» deb atalgan Forobiyning bir paytlar chiroq yoqishga ham puli bo‘lmagan.",
+   "act": {
+    "type": "think",
+    "icon": "🏮"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌳",
+    "🧑‍🌾"
+   ],
+   "text": "Damashqda —\nbog‘ qorovuli",
+   "say": "Tarixchi Ibn Abu Usaybi’a yozishicha, u Damashqda bir bog‘ning qorovuli bo‘lib ishlagan va falsafadan ajralmagan.",
+   "act": {
+    "type": "travel",
+    "icon": "🐫",
+    "from": "Forob",
+    "to": "Damashq",
+    "pin2": "🌳"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🏮",
+    "📖"
+   ],
+   "text": "Kechasi —\nqorovul chirog‘i",
+   "say": "[whispers] Kechalari esa qorovullar chirog‘i yonida o‘tirib, tong otguncha o‘qib-yozgan.",
+   "act": {
+    "type": "write",
+    "icon": "✒️"
+   }
+  },
+  {
+   "type": "number",
+   "value": 4,
+   "unit": "dirham",
+   "icon": "🪙",
+   "label": "Kuniga olgan haqi",
+   "say": "Keyin shuhrati oshdi, hukmdor Sayfuddavla unga homiy bo‘ldi. Lekin Forobiy barcha hadyalardan faqat kuniga to‘rt dirham olgan — eng zarur ehtiyojiga yetadigan."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "💡",
+    "📺"
+   ],
+   "text": "Bizda chiroq ko‘p —\nbahona ham 🙂",
+   "say": "[laughs softly] Bizning uyda o‘nta chiroq yonadi, lekin kitob ochishga negadir «yorug‘lik yetmaydi»."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🔥",
+    "❤️"
+   ],
+   "text": "Shavq —\neng yorqin chiroq",
+   "say": "[warmly] Ilmga shavq bo‘lsa, birovning chirog‘i ham yetarli. Shavq bo‘lmasa, quyosh ham kamlik qiladi.",
+   "act": {
+    "type": "beam",
+    "icon": "🏮",
+    "target": "📖"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🏮"
+   ],
+   "text": "Sizning «qorovul\nchirog‘ingiz» nima?",
+   "say": "Sizni qiyin kunlarda ham olg‘a yetaklagan «chiroq» nima bo‘lgan? Izohda yozing."
+  }
+ ],
+ "caption": "Forobiy kim edi va qanday o‘qigan? «Ikkinchi muallim»ning kamtar hayoti 🏮\n\nTarixchilar yozishicha, Forobiy Damashqda bog‘ qorovuli bo‘lib ishlagan va kechalari qorovullar chirog‘ida o‘qigan. Shuhrat kelganda ham kuniga to‘rt dirham bilan kifoyalangan.\n\n👇 Sizni olg‘a yetaklagan «chiroq» nima? Izohda yozing.\n\n#forobiy #bizningolimlar #ilm #kamtarlik #tarix"
+}

@@ -1,0 +1,127 @@
+{
+ "id": "179-okean-nafas",
+ "series": "Koinot va inson",
+ "title": [
+  "HAR IKKINCHI NAFASINGIZ",
+  "QAYERDAN KELADI?"
+ ],
+ "theme": "ocean",
+ "cover": {
+  "text": [
+   "HAR IKKINCHI",
+   "NAFASINGIZ",
+   "OKEANDAN"
+  ],
+  "icons": [
+   "🌊",
+   "🫁"
+  ],
+  "highlight": 2
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "🌊",
+    "🫁"
+   ],
+   "say": "Hozir olgan nafasingizning qariyb yarmini siz hech qachon ko‘rmagan jonzotlar tayyorlagan.",
+   "act": {
+    "type": "think",
+    "icon": "🫁"
+   }
+  },
+  {
+   "type": "compare",
+   "a": {
+    "label": "Okean",
+    "value": 50,
+    "unit": "%",
+    "text": "kislorod",
+    "icon": "🌊"
+   },
+   "b": {
+    "label": "Quruqlik",
+    "value": 50,
+    "unit": "%",
+    "text": "kislorod",
+    "icon": "🌳"
+   },
+   "badge": "TAXMINAN",
+   "say": "Olimlar hisobiga ko‘ra, Yerdagi kislorodning qariyb yarmini okeandagi mitti jonzotlar ishlab chiqaradi."
+  },
+  {
+   "type": "number",
+   "value": 20,
+   "unit": "%",
+   "icon": "🦠",
+   "label": "Proxlorokokk beradigan kislorod (20% gacha)",
+   "say": "Ulardan biri — proxlorokokk. Ko‘zga ko‘rinmaydigan bu jonzot sayyoradagi kislorodning beshdan biriga yaqinini beradi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌊",
+    "🧍"
+   ],
+   "text": "Ismini ham\nbilmasdik",
+   "say": "[amazed] Olimlar uni faqat o‘tgan asrning saksoninchi yillarida topdi. U esa undan ancha oldin ham jimgina bizga nafas berib kelgan.",
+   "act": {
+    "type": "beam",
+    "icon": "🌊",
+    "target": "🧍",
+    "text": "O₂"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "✉️",
+    "🦠"
+   ],
+   "text": "Rahmat xatini\nqayerga yozamiz? 🙂",
+   "say": "[laughs softly] Unga rahmat xati yozolmaysiz — pochta manzili yo‘q. Lekin shukr qilish uchun manzil kerak emas.",
+   "act": {
+    "type": "write",
+    "icon": "✒️"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🤲",
+    "🌍"
+   ],
+   "text": "Ko‘rinmas\nne’matlar",
+   "say": "[warmly] Qancha ne’mat bizga jimgina, minnatsiz xizmat qilyapti."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🌊"
+   ],
+   "text": "Yana qaysi ko‘rinmas\nne’matni sezmaymiz?",
+   "say": "Bugun qaysi ko‘rinmas ne’matni birinchi marta payqadingiz? Izohda yozing."
+  }
+ ],
+ "caption": "Kislorod qayerdan keladi? Har ikkinchi nafasingiz okeandan 🌊\n\nYerdagi kislorodning qariyb yarmini okeandagi mitti jonzotlar ishlab chiqaradi. Ulardan biri — ko‘zga ko‘rinmaydigan proxlorokokk. Ko‘rinmas ne’matlar haqida bir daqiqa tafakkur.\n\n👇 Bugun qaysi ko‘rinmas ne’matni payqadingiz? Izohda yozing.\n\n#koinotvainson #okean #shukr #tafakkur #tabiat",
+ "dm": {
+  "keyword": "OKEAN",
+  "reply": "Proxlorokokk shunchalik kichikki, eni bir mikrometrga ham yetmaydi — soch tolasidan taxminan yuz baravar ingichka. Bir millilitr dengiz suvida esa ulardan yuz mingdan ortig‘i bo‘lishi mumkin. Olimlar uni 1980-yillarda kashf etgan, ilk maqola 1988-yilda chiqqan 🌊\n\n— Basiyra mind 🌙 Obuna bo‘lib turing, har kuni yangi sir.",
+  "public_reply": "DM’ga yubordik 📩",
+  "cta": {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🦠"
+   ],
+   "text": "Bir millilitr suvda\nnechtasi yashaydi?",
+   "kw": [
+    "okean"
+   ],
+   "say": "Bugun qaysi ko‘rinmas ne’matni payqadingiz? Bir millilitr dengiz suvida bu jonzotlardan nechtasi yashashini bilmoqchi bo‘lsangiz, izohga “OKEAN” deb yozing — shaxsiy xabaringizga yuboramiz."
+  },
+  "caption_cta": "👇 Izohga «OKEAN» deb yozing — bonus sirni DM’ga yuboramiz 📩"
+ }
+}

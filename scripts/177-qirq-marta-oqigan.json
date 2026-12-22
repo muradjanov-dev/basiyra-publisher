@@ -1,0 +1,108 @@
+{
+ "id": "177-qirq-marta-oqigan",
+ "series": "Bizning olimlar",
+ "title": [
+  "40 MARTA O‘QIB",
+  "TUSHUNMAGAN KITOB"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "IBN SINO",
+   "40 MARTA O‘QIB",
+   "TUSHUNMAGAN"
+  ],
+  "icons": [
+   "📖",
+   "🤯"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "📖",
+    "🤯"
+   ],
+   "say": "Ibn Sino bitta kitobni qirq marta o‘qigan — va baribir tushunmagan.",
+   "act": {
+    "type": "count",
+    "icon": "📖",
+    "n": 20,
+    "text": "40"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "📜",
+    "🧠"
+   ],
+   "text": "Yod oldim.\nLekin tushunmadim",
+   "say": "O‘zi yozishicha, Arastuning «Metafizika»sini shunchalik ko‘p o‘qidiki, so‘zlari yodiga muhrlandi. Ma’nosi esa yopiqligicha qoldi.",
+   "act": {
+    "type": "think",
+    "icon": "🧠"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "📚",
+    "🪙"
+   ],
+   "text": "Uch dirhamga\nbir kitobcha",
+   "say": "Bir kuni kitob bozorida dallol unga arzimagan kitobchani taklif qildi — uch dirhamga. Muallifi — Forobiy.",
+   "act": {
+    "type": "travel",
+    "icon": "📚",
+    "from": "Bozor",
+    "to": "Uy",
+    "pin2": "🏠"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "💡",
+    "✨"
+   ],
+   "text": "Qirq marta yopiq\neshik ochildi!",
+   "say": "[amazed] O‘qidi-yu, qirq marta yopiq turgan eshik bir zumda ochildi.",
+   "act": {
+    "type": "explode",
+    "icon": "💡",
+    "part": "✨"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🤲",
+    "🍞"
+   ],
+   "text": "Shukrona —\nsadaqa",
+   "say": "Ibn Sino shunchalik quvondiki, shukrona uchun kambag‘allarga sadaqa ulashdi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "📖",
+    "🙂"
+   ],
+   "text": "Biz-chi? Ikkinchi\nmartaga erinamiz 🙂",
+   "say": "[laughs softly] Biz esa kitobni ikkinchi marta o‘qishga ham erinamiz. [warmly] Demak, nimanidir tushunmayotgan bo‘lsangiz, taslim bo‘lmang: sizning «uch dirhamlik kitobingiz» hali yo‘lda."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📖"
+   ],
+   "text": "Sizga qaysi kitob\neshik ochgan?",
+   "say": "Sizga qaysi kitob yoki qaysi inson tushunish eshigini ochgan? Izohda yozing."
+  }
+ ],
+ "caption": "Ibn Sino va Forobiy: 40 marta o‘qilgan kitob hikoyasi 📖\n\nIbn Sino o‘z tarjimai holida yozadi: Arastuning «Metafizika»sini qirq marta o‘qib ham tushunmagan, Forobiyning uch dirhamlik kitobchasi esa hammasini ochib bergan.\n\n👇 Sizga qaysi kitob tushunish eshigini ochgan? Izohda yozing.\n\n#ibnsino #forobiy #bizningolimlar #ilm #sabr"
+}

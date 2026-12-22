@@ -1,0 +1,92 @@
+{
+ "id": "178-h-rumiy-mehmonxona",
+ "series": "Hikmat durdonalari",
+ "title": [
+  "RUMIY: INSON —",
+  "MEHMONXONA"
+ ],
+ "theme": "dusk",
+ "cover": {
+  "text": [
+   "HAR TONG",
+   "YANGI MEHMON",
+   "KELADI"
+  ],
+  "icons": [
+   "🏠",
+   "🚪"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "🏠",
+    "🚪"
+   ],
+   "say": "Rumiyga ko‘ra, siz — mehmonxonasiz. Har tong eshigingizni kimdir taqillatadi.",
+   "act": {
+    "type": "build",
+    "icon": "🏠"
+   }
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "😊",
+    "😔",
+    "😠"
+   ],
+   "label": "Quvonch, g‘am,\nbir oz jahl",
+   "say": "Bugun — quvonch, ertaga — g‘am, indinga — kichkina bir jahl. Har kuni yangi holat, yangi fikr.",
+   "act": {
+    "type": "count",
+    "icon": "🚪",
+    "n": 7,
+    "text": "har tong"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🕊️",
+    "📜"
+   ],
+   "text": "Mehmonni\nyuk demang",
+   "say": "«Masnaviy»da Rumiy aytadi: kelgan mehmonni yuk deb bilmang — u tez orada uchib ketadi.",
+   "act": {
+    "type": "fly",
+    "icon": "🕊️"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🧹",
+    "🌸"
+   ],
+   "text": "G‘am uyni\ntozalab ketadi",
+   "say": "[warmly] Rumiyning fikricha, g‘am ham bekorga kelmaydi: u ko‘ngil uyini supurib, yangi quvonchga joy bo‘shatadi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "😠",
+    "🔑"
+   ],
+   "text": "Jahl — mehmon,\nijarachi emas 🙂",
+   "say": "[laughs softly] Faqat bitta shart bor: jahl mehmon bo‘lib kelsin-u, ijarachi bo‘lib qolib ketmasin."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🚪"
+   ],
+   "text": "Bugun sizga qaysi\nmehmon keldi?",
+   "say": "Bugun sizning eshigingizni qaysi mehmon taqillatdi? Uni qanday kutib oldingiz? Izohda yozing."
+  }
+ ],
+ "caption": "Rumiy hikmati: «Inson — mehmonxona» 🏠\n\n«Masnaviy»da Rumiy har kungi holatimizni mehmonga o‘xshatadi: quvonch ham, g‘am ham keladi va ketadi. Ularni yuk emas, mehmon deb biling.\n\n👇 Bugun sizga qaysi «mehmon» keldi? Izohda yozing.\n\n#rumiy #masnaviy #hikmat #tafakkur #qalb"
+}

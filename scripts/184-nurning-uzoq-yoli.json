@@ -1,0 +1,100 @@
+{
+ "id": "184-nurning-uzoq-yoli",
+ "series": "Koinot va inson",
+ "title": [
+  "YUZINGIZDAGI NUR",
+  "QANCHA YO‘L BOSGAN?"
+ ],
+ "theme": "space",
+ "cover": {
+  "text": [
+   "BU NUR",
+   "O‘N MINGLAB YIL",
+   "YO‘LDA EDI"
+  ],
+  "icons": [
+   "☀️",
+   "🙂"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "☀️",
+    "🙂"
+   ],
+   "say": "Yuzingizni isitayotgan quyosh nuri bu yerga yetib kelguncha o‘n minglab yil yo‘l yurgan.",
+   "act": {
+    "type": "fly",
+    "icon": "✨"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "☀️",
+    "🌀"
+   ],
+   "text": "Quyosh qa’ri —\ntiqilinch «bozor»",
+   "say": "Nur quyosh qa’rida tug‘iladi. U yer shunchalik zichki, nur har qadamda to‘qnashib, yo‘nalishini yo‘qotadi.",
+   "act": {
+    "type": "split",
+    "icon": "✨",
+    "n": 8
+   }
+  },
+  {
+   "type": "number",
+   "value": 170000,
+   "unit": "yilgacha",
+   "icon": "⏳",
+   "label": "Quyosh sirtiga chiqish yo‘li (ba’zi hisoblar)",
+   "say": "[amazed] Sirtga chiqishi uchun o‘n minglab, ba’zi hisoblarga ko‘ra yuz yetmish ming yilgacha vaqt ketadi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "☀️",
+    "🌍"
+   ],
+   "text": "Keyin esa —\natigi 8 daqiqa",
+   "say": "Sirtdan Yergacha esa — bor-yo‘g‘i sakkiz daqiqa.",
+   "act": {
+    "type": "beam",
+    "icon": "☀️",
+    "target": "🌍",
+    "text": "8 daqiqa"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🚗",
+    "🙂"
+   ],
+   "text": "Tirbandlikdan\nchiqqandek 🙂",
+   "say": "[laughs softly] Xuddi shahar tirbandligidan chiqib olgan mashinadek: yo‘lning eng uzun qismi — hovlidan chiqish."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌅",
+    "🤍"
+   ],
+   "text": "Shuncha yo‘l —\nsizning yuzingizgacha",
+   "say": "[warmly] Bu nur yo‘lga chiqqanda, bobolaringizning bobolari hali tug‘ilmagan edi. U shuncha yo‘l bosib, aynan bugun sizning yuzingizga tushdi."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "☀️"
+   ],
+   "text": "Ertaga quyoshga\nnima deysiz?",
+   "say": "Ertaga ertalab quyoshga bir daqiqa yuzingizni tutib ko‘ring. O‘sha damda nimaga shukr qilasiz? Izohda yozing."
+  }
+ ],
+ "caption": "Quyosh nuri Yerga qancha vaqtda yetib keladi? 8 daqiqa — bu faqat oxirgi qismi ☀️\n\nNur quyosh qa’ridan sirtiga chiqish uchun o‘n minglab yil yo‘l yuradi, keyin esa 8 daqiqada Yerga yetadi. Yuzingizdagi iliqlik — uzoq yo‘lning sovg‘asi.\n\n👇 Ertaga quyoshga yuzingizni tutib, nimaga shukr qilasiz? Izohda yozing.\n\n#koinotvainson #quyosh #tafakkur #shukr #hayrat"
+}
