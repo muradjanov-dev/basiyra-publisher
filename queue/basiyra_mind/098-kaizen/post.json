@@ -1,0 +1,14 @@
+{
+  "type": "carousel",
+  "images": [
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/c548d5ac2913a41159f10e6a7ebb478f84d0f930/carousel/098-kaizen/01.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/c548d5ac2913a41159f10e6a7ebb478f84d0f930/carousel/098-kaizen/02.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/c548d5ac2913a41159f10e6a7ebb478f84d0f930/carousel/098-kaizen/03.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/c548d5ac2913a41159f10e6a7ebb478f84d0f930/carousel/098-kaizen/04.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/c548d5ac2913a41159f10e6a7ebb478f84d0f930/carousel/098-kaizen/05.jpg",
+    "https://raw.githubusercontent.com/muradjanov-dev/basiyra-publisher/c548d5ac2913a41159f10e6a7ebb478f84d0f930/carousel/098-kaizen/06.jpg"
+  ],
+  "caption": "Katta o‘zgarish ko‘pincha bitta kichik, kulgili darajada oson qadamdan boshlanadi.\n\nKayzen — doimiy kichik yaxshilanish. Qadam qanchalik kichik bo‘lsa, davom ettirish shunchalik oson.\n\n👉 Varaqlang — davomi keyingi sahifalarda. Qaysi sahifa sizni hayratlantirdi? Izohda yozing.\n\n#tafakkur #hikmat #rivojlanish #kaizen #odat",
+  "source": "098-kaizen.json",
+  "palette": "papercut"
+}
