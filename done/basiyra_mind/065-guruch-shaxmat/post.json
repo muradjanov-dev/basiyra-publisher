@@ -1,0 +1,18 @@
+{
+  "caption": "Rivoyatga ko‘ra, shaxmatni ixtiro qilgan donishmand podshohdan oddiy mukofot so‘ragan.\n\nHar katakda don 2 barobar ko‘paysa, 64-katakka 9 kvintillion dondan ko‘p kerak — butun dunyo hosili ham yetmaydi.\n\n👇 Siz qanday mukofot so‘ragan bo‘lardingiz? Izohda yozing.\n\n#tafakkur #hikmat #rivojlanish",
+  "share_to_feed": true,
+  "source": "065-guruch-shaxmat.json",
+  "sound": {
+    "music": "mystery",
+    "sfx": "medium",
+    "events": 15,
+    "track": "desert-secret",
+    "credit": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "male",
+    "voice": "RaNVfTYq3HYeFPLng6XN"
+  },
+  "look": "chalk"
+}
