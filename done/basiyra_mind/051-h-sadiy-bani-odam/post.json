@@ -1,0 +1,18 @@
+{
+  "caption": "Sakkiz yuz yil oldin yozilgan satrlar bugun butun insoniyatga murojaat kabi yangraydi.\n\nSa’diyning \"Guliston\" asaridagi mashhur satrlar: odam bolalari bir tananing a’zolaridir.\n\n👇 Bu satrlar sizga nimani eslatadi? Izohda yozing.\n\n#hikmat #tasavvuf #adabiyot #maʼnaviyat #sadiy #guliston\n\n🎵 Musiqa: Tanner Helland (CC BY 4.0)",
+  "share_to_feed": true,
+  "source": "051-h-sadiy-bani-odam.json",
+  "sound": {
+    "music": "mystery",
+    "sfx": "rich",
+    "events": 16,
+    "track": "Nevermore",
+    "credit": "Musiqa: Tanner Helland (CC BY 4.0)"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "male",
+    "voice": "9TwIsobDB8LwfbmaVTlt"
+  },
+  "look": "blueprint"
+}
