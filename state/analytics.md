@@ -1,30 +1,30 @@
 # Natijalar (avtomatik)
-Yangilangan: 2026-12-21T04:38 UTC
+Yangilangan: 2026-12-22T04:37 UTC
 
 ## Seriyalar reytingi (o'rtacha ball: ko'rish + 25×ulashish + 15×saqlash + 8×izoh + 3×layk)
-- Bolaga tushuntirgandek: 227.0 (postlar 2, ko'rish 259, ulashish 5, saqlash 0)
-- Hikoya · Yo‘qolgan rasadxona: 185.1 (postlar 2, ko'rish 114, ulashish 9, saqlash 0)
-- ?: 157.0 (postlar 1, ko'rish 20, ulashish 4, saqlash 0)
-- Tafakkur: 138.1 (postlar 6, ko'rish 394, ulashish 12, saqlash 1)
-- Bizning olimlar: 115.1 (postlar 10, ko'rish 1004, ulashish 19, saqlash 0)
-- Koinot sirlari: 3.0 (postlar 1, ko'rish 0, ulashish 0, saqlash 0)
-- Hikmat durdonalari: 2.8 (postlar 1, ko'rish 0, ulashish 0, saqlash 0)
+- Tafakkur: 347.8 (postlar 6, ko'rish 413, ulashish 55, saqlash 1)
+- Bolaga tushuntirgandek: 325.5 (postlar 2, ko'rish 264, ulashish 12, saqlash 0)
+- Bizning olimlar: 317.4 (postlar 10, ko'rish 1118, ulashish 63, saqlash 0)
+- Hikoya · Yo‘qolgan rasadxona: 287.4 (postlar 4, ko'rish 371, ulashish 36, saqlash 0)
+- Hikmat durdonalari: 175.9 (postlar 8, ko'rish 536, ulashish 43, saqlash 1)
+- ?: 170.0 (postlar 1, ko'rish 22, ulashish 4, saqlash 0)
+- Koinot sirlari: 165.0 (postlar 1, ko'rish 3, ulashish 6, saqlash 0)
 
 ## Eng yaxshi postlar
-- MIYANGIZ SIZNI ALDAYAPTI [Tafakkur] — ko'rish 151, ulashish 12, saqlash 0, izoh 11, o'rtacha tomosha 8489 ms
-- ULUGʻBEK 1018 YULDUZNI QANDAY SANAGAN? [Bizning olimlar] — ko'rish 141, ulashish 10, saqlash 0, izoh 8, o'rtacha tomosha 6450 ms
-- YO‘QOLGAN RASADXONA SIRI [Hikoya · Yo‘qolgan rasadxona] — ko'rish 12, ulashish 9, saqlash 0, izoh 7, o'rtacha tomosha 9575 ms
-- ALGORITM SO‘ZI QAYERDAN KELGAN? [Bizning olimlar] — ko'rish 87, ulashish 6, saqlash 0, izoh 6, o'rtacha tomosha 5130 ms
-- NEGA OSMON KO‘K? [Bolaga tushuntirgandek] — ko'rish 119, ulashish 5, saqlash 0, izoh 4, o'rtacha tomosha 8048 ms
-- IBN SINO KITOBI NECHA ASR O‘QILGAN? [Bizning olimlar] — ko'rish 112, ulashish 3, saqlash 0, izoh 0, o'rtacha tomosha 6114 ms
-- INTERNET QANDAY ISHLAYDI? [Bolaga tushuntirgandek] — ko'rish 140, ulashish 0, saqlash 0, izoh 1, o'rtacha tomosha 9742 ms
-- 1% QOIDASI SIZNI O‘ZGARTIRADI [Tafakkur] — ko'rish 133, ulashish 0, saqlash 1, izoh 0, o'rtacha tomosha 10615 ms
-- 001-beruniy.json [?] — ko'rish 20, ulashish 4, saqlash 0, izoh 2, o'rtacha tomosha 9866 ms
-- FARG‘ONIY NIL DARYOSINI O‘LCHAGAN [Bizning olimlar] — ko'rish 129, ulashish 0, saqlash 0, izoh 0, o'rtacha tomosha 6493 ms
+- MIYANGIZ SIZNI ALDAYAPTI [Tafakkur] — ko'rish 155, ulashish 19, saqlash 0, izoh 12, o'rtacha tomosha 8341 ms
+- ULUGʻBEK 1018 YULDUZNI QANDAY SANAGAN? [Bizning olimlar] — ko'rish 144, ulashish 10, saqlash 0, izoh 8, o'rtacha tomosha 6323 ms
+- YO‘QOLGAN RASADXONA SIRI [Hikoya · Yo‘qolgan rasadxona] — ko'rish 14, ulashish 16, saqlash 0, izoh 7, o'rtacha tomosha 8452 ms
+- NEGA OSMON KO‘K? [Bolaga tushuntirgandek] — ko'rish 122, ulashish 12, saqlash 0, izoh 5, o'rtacha tomosha 7862 ms
+- SIZ HOZIR TEZ UCHYAPSIZ [Tafakkur] — ko'rish 111, ulashish 12, saqlash 0, izoh 3, o'rtacha tomosha 4042 ms
+- FOROBIYNI NEGA «IKKINCHI MUALLIM» DEYISHADI? [Bizning olimlar] — ko'rish 128, ulashish 11, saqlash 0, izoh 3, o'rtacha tomosha 6481 ms
+- 30 TA QUSH VA SIMURG‘ SIRI [Hikmat durdonalari] — ko'rish 144, ulashish 9, saqlash 1, izoh 3, o'rtacha tomosha 19796 ms
+- TURKIY TILDA HIKMAT AYTGAN ZOT [Hikmat durdonalari] — ko'rish 126, ulashish 10, saqlash 0, izoh 3, o'rtacha tomosha 8858 ms
+- BERUNIY HINDISTONNI QANDAY O‘RGANGAN? [Bizning olimlar] — ko'rish 122, ulashish 10, saqlash 0, izoh 2, o'rtacha tomosha 10907 ms
+- YO‘QOLGAN RASADXONA SIRI [Hikoya · Yo‘qolgan rasadxona] — ko'rish 126, ulashish 8, saqlash 0, izoh 6, o'rtacha tomosha 10613 ms
 
 ## Eng zaif postlar
-- SIZ QUYOSHNI O‘TMISHDA KO‘RYAPSIZ [Koinot sirlari] — ko'rish 0, o'rtacha tomosha 6408 ms, so'zlar 63
-- JAMSHID KOSHIY PI SONINI QANDAY TOPGAN? [Bizning olimlar] — ko'rish 0, o'rtacha tomosha 4557 ms, so'zlar 64
-- SABR TAGI — SARIQ OLTIN [Hikmat durdonalari] — ko'rish 0, o'rtacha tomosha None ms, so'zlar 52
-- SIZ YULDUZLARDAN YASALGANSIZ [Tafakkur] — ko'rish 0, o'rtacha tomosha 0 ms, so'zlar 70
-- UMR QISQA EMASMI? [Tafakkur] — ko'rish 0, o'rtacha tomosha 0 ms, so'zlar 59
+- SIZ QUYOSHNI O‘TMISHDA KO‘RYAPSIZ [Koinot sirlari] — ko'rish 3, o'rtacha tomosha 5976 ms, so'zlar 63
+- ENG KUCHLI 3 SO‘Z [Tafakkur] — ko'rish 5, o'rtacha tomosha None ms, so'zlar 50
+- SA’DIYNING MASHHUR SATRLARI [Hikmat durdonalari] — ko'rish 115, o'rtacha tomosha 8374 ms, so'zlar 53
+- SABR TAGI — SARIQ OLTIN [Hikmat durdonalari] — ko'rish 3, o'rtacha tomosha None ms, so'zlar 52
+- NEY NIMA HIKOYA QILADI? [Hikmat durdonalari] — ko'rish None, o'rtacha tomosha None ms, so'zlar 86
