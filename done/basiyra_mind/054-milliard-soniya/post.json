@@ -1,0 +1,18 @@
+{
+  "caption": "Bir million soniya o‘n bir kunga teng. Unda bir milliard soniya qancha?\n\n1 million soniya ≈ 11,6 kun, 1 milliard soniya ≈ 31,7 yil. Farq — ulkan.\n\n👇 Siz necha soniya yashadingiz? Izohda yozing.\n\n#tafakkur #hikmat #rivojlanish #vaqt\n\n🎵 Musiqa: Tanner Helland (CC BY 4.0)",
+  "share_to_feed": true,
+  "source": "054-milliard-soniya.json",
+  "sound": {
+    "music": "wonder",
+    "sfx": "none",
+    "events": 1,
+    "track": "From Here",
+    "credit": "Musiqa: Tanner Helland (CC BY 4.0)"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "female",
+    "voice": "132QLQIkg1RJGmpicuhR"
+  },
+  "look": "ink"
+}
