@@ -1,0 +1,18 @@
+{
+  "caption": "Ming yil oldin chizilgan bir xaritada dunyoning markazida Bolosog‘un shahri turadi.\n\nMahmud Qoshg‘ariyning \"Devonu lug‘otit turk\" asarida turkiy yerlar tasvirlangan aylana xarita bor.\n\n👇 Qaysi qadimiy so‘zni bilasiz? Izohda yozing.\n\n#bizningolimlar #tarix #ilm #oʻzbekiston #qoshgariy #til\n\n🎵 Musiqa: Tanner Helland (CC BY 4.0)",
+  "share_to_feed": true,
+  "source": "107-qoshgariy-xarita.json",
+  "sound": {
+    "music": "wonder",
+    "sfx": "light",
+    "events": 3,
+    "track": "Nevermore",
+    "credit": "Musiqa: Tanner Helland (CC BY 4.0)"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "male",
+    "voice": "RaNVfTYq3HYeFPLng6XN"
+  },
+  "look": "papercut"
+}
