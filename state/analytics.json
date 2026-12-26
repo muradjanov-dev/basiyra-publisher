@@ -463,7 +463,7 @@
    "voice": "elevenlabs",
    "metrics": {
     "views": 128,
-    "reach": 112,
+    "reach": 113,
     "saved": 0,
     "shares": 8,
     "likes": 6,
@@ -660,16 +660,16 @@
    "permalink": "https://www.instagram.com/reel/DhRBHu7ACWZ/",
    "voice": "elevenlabs",
    "metrics": {
-    "views": 137,
+    "views": 138,
     "reach": 120,
     "saved": 1,
     "shares": 1,
     "likes": 6,
     "comments": 0,
     "total_interactions": 8,
-    "ig_reels_avg_watch_time": 6683
+    "ig_reels_avg_watch_time": 6635
    },
-   "score": 195
+   "score": 196
   }
  },
  "series": {
@@ -699,11 +699,11 @@
   },
   "Tafakkur": {
    "n": 9,
-   "score": 2479.0,
-   "views": 729,
+   "score": 2480.0,
+   "views": 730,
    "shares": 56,
    "saved": 2,
-   "avg": 275.4
+   "avg": 275.6
   },
   "Hikmat durdonalari": {
    "n": 8,
@@ -730,5 +730,5 @@
    "avg": 171.0
   }
  },
- "updated": "2026-12-25T04:37:33.496935+00:00"
+ "updated": "2026-12-26T04:38:44.258862+00:00"
 }

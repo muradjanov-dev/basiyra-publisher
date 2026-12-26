@@ -1,11 +1,11 @@
 # Natijalar (avtomatik)
-Yangilangan: 2026-12-25T04:37 UTC
+Yangilangan: 2026-12-26T04:38 UTC
 
 ## Seriyalar reytingi (o'rtacha ball: ko'rish + 25×ulashish + 15×saqlash + 8×izoh + 3×layk)
 - Bolaga tushuntirgandek: 369.5 (postlar 2, ko'rish 277, ulashish 15, saqlash 0)
 - Hikoya · Yo‘qolgan rasadxona: 330.2 (postlar 5, ko'rish 493, ulashish 37, saqlash 0)
 - Bizning olimlar: 321.3 (postlar 10, ko'rish 1157, ulashish 63, saqlash 0)
-- Tafakkur: 275.4 (postlar 9, ko'rish 729, ulashish 56, saqlash 2)
+- Tafakkur: 275.6 (postlar 9, ko'rish 730, ulashish 56, saqlash 2)
 - Hikmat durdonalari: 239.8 (postlar 8, ko'rish 568, ulashish 43, saqlash 1)
 - ?: 171.0 (postlar 1, ko'rish 23, ulashish 4, saqlash 0)
 - Koinot sirlari: 171.0 (postlar 1, ko'rish 9, ulashish 6, saqlash 0)
