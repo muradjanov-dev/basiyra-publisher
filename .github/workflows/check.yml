@@ -28,3 +28,8 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python3 publisher/crosspost.py --check
+      - name: Recent posts
+        if: always()
+        env:
+          IG_TOKEN_MAIN: ${{ secrets.IG_TOKEN_MAIN }}
+        run: python3 publisher/recent.py

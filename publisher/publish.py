@@ -190,6 +190,10 @@ def _publish_once(acc, token, video, caption, story=False, url=None):
 
 
 def main():
+    import json as _j, pathlib as _pl
+    _f = _j.loads((_pl.Path(__file__).resolve().parent.parent / "config" / "features.json").read_text(encoding="utf-8"))
+    if _f.get("paused") and "--check" not in __import__("sys").argv and "--recent" not in __import__("sys").argv:
+        print("TO'XTATILGAN:", _f.get("paused_reason")); return
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--account")

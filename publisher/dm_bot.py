@@ -111,6 +111,10 @@ def check():
 
 
 def main():
+    import json as _j, pathlib as _pl
+    _f = _j.loads((_pl.Path(__file__).resolve().parent.parent / "config" / "features.json").read_text(encoding="utf-8"))
+    if _f.get("paused") and "--check" not in __import__("sys").argv and "--recent" not in __import__("sys").argv:
+        print("TO'XTATILGAN:", _f.get("paused_reason")); return
     if "--check" in sys.argv:
         return check()
     dry = "--dry-run" in sys.argv
