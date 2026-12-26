@@ -1,0 +1,16 @@
+name: Remove duplicate posts
+on:
+  push:
+    paths: [".dedupe-now"]
+  workflow_dispatch:
+jobs:
+  dedupe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          IG_TOKEN_MAIN: ${{ secrets.IG_TOKEN_MAIN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 publisher/dedupe.py
