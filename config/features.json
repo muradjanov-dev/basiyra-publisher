@@ -3,9 +3,7 @@
   "_izoh": "dm=true bo'lganda kalit so'zli CTA videolarga qo'shiladi. Faqat token'ga instagram_manage_comments va instagram_manage_messages ruxsatlari berilgach yoqing.",
   "brand_card": true,
   "tagline_say": "Basiyra mind. Qalb ko‘zi bilan ko‘ring.",
-  "carousel_hours": [
-    14
-  ],
+  "carousel_hours": [],
   "quote_hours": [],
   "quote_require_image": true,
   "quote_hours_pending": [
@@ -14,6 +12,9 @@
     18,
     23
   ],
-  "paused": true,
-  "paused_reason": "Instagram 2207051 activity restriction (26 Dec 2026)"
+  "paused": false,
+  "post_times_tashkent": [
+    "13:30",
+    "18:30"
+  ]
 }

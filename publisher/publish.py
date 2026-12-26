@@ -1,3 +1,4 @@
+import re
 """Navbatdagi Reels videoni Instagram'ga joylaydi (Meta Graph API, resumable upload).
 
 Har bir akkauntning navbati: queue/<akkaunt>/<NNN-nom>/video.mp4 + post.json
@@ -72,6 +73,8 @@ def next_item(name):
         meta_f, video = d / "post.json", d / "video.mp4"
         if not meta_f.exists():
             continue
+        if (ROOT / "done" / name / d.name).exists() or (ROOT / "failed" / name / d.name).exists():
+            print(f"  {d.name} allaqachon chiqqan — navbatdan olib tashlandi"); shutil.rmtree(d); continue
         meta = json.loads(meta_f.read_text(encoding="utf-8"))
         if meta.get("type") != "carousel" and not video.exists():
             continue
@@ -79,6 +82,23 @@ def next_item(name):
         if nb and dt.datetime.fromisoformat(nb) > now:
             continue
         return d, meta, video
+    return None
+
+
+def _norm(t):
+    return re.sub(r"\W+", "", (t or "").lower())[:80]
+
+
+def already_posted(acc, token, caption):
+    """Instagram'da shu matnli post bormi (takrorlanmaslik uchun) — oxirgi 50 ta post"""
+    try:
+        d = http("GET", f"{GRAPH}/{acc['ig_user_id']}/media", {"fields": "id,caption,permalink", "limit": 50, "access_token": token}).get("data", [])
+    except Exception as e:  # noqa: BLE001
+        print("  tekshirib bo'lmadi:", str(e)[:120]); return None
+    k = _norm(caption)
+    for m in d:
+        if k and _norm(m.get("caption")) == k:
+            return m["id"], m.get("permalink", "")
     return None
 
 
@@ -220,10 +240,28 @@ def main():
             d, meta, video = item
             import crosspost
             caption = crosspost.polish_caption(meta.get("caption", ""), d.name)
-            if meta.get("type") == "carousel":
-                media_id, link = publish_carousel(acc, token, meta["images"], caption); extra = {}
+            extra = {}
+            hit = already_posted(acc, token, caption)
+            if hit:
+                print(f"[{name}] {d.name} Instagram'da allaqachon bor — qayta joylanmaydi"); media_id, link = hit
             else:
-                media_id, link = publish_reel(acc, token, video, caption)
+                try:
+                    if meta.get("type") == "carousel":
+                        media_id, link = publish_carousel(acc, token, meta["images"], caption)
+                    else:
+                        media_id, link = publish_reel(acc, token, video, caption)
+                except Exception:
+                    time.sleep(40)   # Instagram ba'zan xato qaytaradi, lekin post chiqib ketgan bo'ladi
+                    hit = already_posted(acc, token, caption)
+                    if not hit:
+                        meta["attempts"] = meta.get("attempts", 0) + 1
+                        if meta["attempts"] >= 2:   # 2 marta chiqmasa — chetga, boshqa postlarni to'smasin
+                            f = ROOT / "failed" / name / d.name; f.parent.mkdir(parents=True, exist_ok=True); shutil.move(str(d), str(f))
+                        else:
+                            (d / "post.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
+                        raise
+                    print(f"[{name}] xato qaytdi, lekin post chiqqan ekan — qayd qilindi"); media_id, link = hit
+            if meta.get("type") != "carousel" and not hit:
                 try:
                     extra = crosspost.after_instagram(name, acc, token, video, caption, meta)
                 except Exception as e:  # noqa: BLE001

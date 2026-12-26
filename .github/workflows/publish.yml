@@ -95,6 +95,6 @@ jobs:
         run: |
           git config user.name "publisher-bot"
           git config user.email "publisher-bot@users.noreply.github.com"
-          find done -name "*.mp4" -delete 2>/dev/null; for p in queue done scripts preview state images; do [ -e "$p" ] && git add -A "$p"; done; true
+          find done -name "*.mp4" -delete 2>/dev/null; for p in queue done failed scripts preview state images; do [ -e "$p" ] && git add -A "$p"; done; true
           git diff --cached --quiet || git commit -m "Auto: ${{ steps.m.outputs.mode }}"
           for i in 1 2 3; do git pull --rebase --autostash -q origin main && git push origin HEAD:main && break; sleep 5; done

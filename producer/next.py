@@ -104,7 +104,7 @@ def main():
     # Davomli hikoya: har kuni STORY_HOUR (Toshkent vaqti) da navbatdagi qism chiqadi
     story = sorted((ROOT / "scripts" / "story").glob("*.json"))
     hour = (dt.datetime.utcnow() + dt.timedelta(hours=5)).hour
-    use_story = bool(story) and ("--story" in sys.argv or hour == int(os.environ.get("STORY_HOUR", "20")))
+    use_story = bool(story) and ("--story" in sys.argv or hour == int(os.environ.get("STORY_HOUR", "18")))
     bank = story if use_story else sorted((ROOT / "scripts").glob("*.json"))
     if use_story:
         print("hikoya qismi:", bank[0].name)

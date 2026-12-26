@@ -12,9 +12,9 @@
       "132QLQIkg1RJGmpicuhR"
     ],
     "settings": {
-      "stability": 0.5,
+      "stability": 0.0,
       "similarity_boost": 0.8,
-      "style": 0.2,
+      "style": 0.6,
       "use_speaker_boost": true
     },
     "names": {

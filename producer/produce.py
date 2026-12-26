@@ -13,9 +13,9 @@ sys.path.insert(0, str(ROOT / "producer"))
 KIT = ROOT / "producer" / "kit.html"
 VOICE = os.environ.get("VOICE", "uz-UZ-SardorNeural")
 EDGE_VOICES = {"male": "uz-UZ-SardorNeural", "female": "uz-UZ-MadinaNeural"}
-RATE = os.environ.get("VOICE_RATE", "+4%")
+RATE = os.environ.get("VOICE_RATE", "+12%")
 FPS = 30
-PAD, LEAD = 0.45, 0.25
+PAD, LEAD = 0.06, 0.04   # sahnalar orasida pauza bo'lmasin
 CHROME = os.environ.get("CHROME", shutil.which("google-chrome") or shutil.which("chromium") or "/usr/bin/google-chrome")
 
 
@@ -249,6 +249,19 @@ def drop_tag_words(words):
     return out
 
 
+def tighten(mp3, words, speed=None):
+    """ElevenLabs ovozining boshidagi/oxiridagi jimlikni kesadi va biroz tezlashtiradi; so'z vaqtlarini moslaydi"""
+    speed = float(speed or os.environ.get("VOICE_SPEED", "1.1"))
+    if not words:
+        return words
+    a = max(0.0, words[0][0] - 0.04); b = words[-1][1] + 0.10
+    tmp = str(mp3) + ".t.mp3"
+    run("ffmpeg", "-y", "-loglevel", "error", "-ss", f"{a:.3f}", "-to", f"{b:.3f}", "-i", str(mp3),
+        "-af", f"atempo={speed:.3f}", "-ar", "44100", "-b:a", "160k", tmp)
+    os.replace(tmp, mp3)
+    return [[round((w[0] - a) / speed, 3), round((w[1] - a) / speed, 3), *w[2:]] for w in words]
+
+
 def silence(mp3, d=1.6):
     run("ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", f"anullsrc=r=24000:cl=mono:d={d}", str(mp3))
 
@@ -270,8 +283,10 @@ def narrate(script, work, fake):
                 for i, t in enumerate(says):
                     mp3 = work / f"s{i}.mp3"
                     if not strip_tags(t):
-                        silence(mp3); out.append((mp3, [])); continue
-                    out.append((mp3, drop_tag_words(display_words(eleven.tts(speakable(t, "eleven"), vid, mp3)))))
+                        silence(mp3, 0.3); out.append((mp3, [])); continue
+                    if not t.lstrip().startswith("["):   # hissiyotli, quvnoq o'qish
+                        t = "[excited] " + t
+                    out.append((mp3, drop_tag_words(display_words(tighten(mp3, eleven.tts(speakable(t, "eleven"), vid, mp3))))))
                 eleven.record(need)
                 return out, {"provider": "elevenlabs", "gender": gender, "voice": vid}
             print("ElevenLabs: bugungi ulush tugadi yoki ovoz yo'q — bepul ovoz")
@@ -282,7 +297,7 @@ def narrate(script, work, fake):
     for i, t in enumerate(says):
         mp3, srt = work / f"s{i}.mp3", work / f"s{i}.srt"
         if not strip_tags(t):
-            silence(mp3); out.append((mp3, [])); continue
+            silence(mp3, 0.3); out.append((mp3, [])); continue
         out.append((mp3, display_words((fake_tts if fake else tts)(speakable(strip_tags(t), "edge"), mp3, srt, voice))))
     return out, {"provider": provider, "gender": gender, "voice": voice}
 
