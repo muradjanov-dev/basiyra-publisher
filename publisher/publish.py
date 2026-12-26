@@ -214,6 +214,15 @@ def main():
     _f = _j.loads((_pl.Path(__file__).resolve().parent.parent / "config" / "features.json").read_text(encoding="utf-8"))
     if _f.get("paused") and "--check" not in __import__("sys").argv and "--recent" not in __import__("sys").argv:
         print("TO'XTATILGAN:", _f.get("paused_reason")); return
+    _times = _f.get("post_times_tashkent")
+    if _times and "--check" not in sys.argv and os.environ.get("GITHUB_EVENT_NAME") != "push":
+        _now = dt.datetime.utcnow() + dt.timedelta(hours=5)
+        _ok = any(0 <= (_now - _now.replace(hour=int(t[:2]), minute=int(t[3:]), second=0)).total_seconds() < 50 * 60 for t in _times)
+        if not _ok:
+            print("Hozir post vaqti emas (", ", ".join(_times), "Toshkent) — o'tkazildi"); return
+        _last = max((json.loads(r.read_text()).get("published_at", "") for r in (ROOT / "done").glob("*/*/result.json")), default="")
+        if _last and dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(_last) < dt.timedelta(hours=3):
+            print("Bu slotda post allaqachon chiqqan — 1 slot = 1 post"); return
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--account")

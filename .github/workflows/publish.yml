@@ -4,7 +4,7 @@ on:
   schedule:
     # Har 6 soatda: Toshkent 08:17, 14:17, 20:17, 02:17 — kuniga 4 ta post (20:17 — hikoya qismi).
     # Asosiy soat — ticker.yml; bu zaxira. Bitta oraliqda ikkinchi post chiqmasligini slot.py ta'minlaydi.
-    - cron: "17 3,9,15,21 * * *"
+    - cron: "45 8,13 * * *"   # zaxira: 13:45 va 18:45 Toshkent (bir slotda faqat 1 post)
   push:
     paths: [".publish-now", ".preview-now"]
   workflow_dispatch:
