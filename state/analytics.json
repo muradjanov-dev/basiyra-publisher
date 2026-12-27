@@ -584,16 +584,16 @@
    "permalink": "https://www.instagram.com/reel/DhPEikioJhf/",
    "voice": "elevenlabs",
    "metrics": {
-    "views": 125,
-    "reach": 107,
+    "views": 126,
+    "reach": 108,
     "saved": 0,
     "shares": 1,
     "likes": 2,
     "comments": 3,
     "total_interactions": 6,
-    "ig_reels_avg_watch_time": 8331
+    "ig_reels_avg_watch_time": 8277
    },
-   "score": 180
+   "score": 181
   },
   "01-rasadxona-05": {
    "series": "Hikoya · Yo‘qolgan rasadxona",
@@ -603,16 +603,16 @@
    "permalink": "https://www.instagram.com/reel/DhQXODwgg81/",
    "voice": "elevenlabs",
    "metrics": {
-    "views": 111,
-    "reach": 95,
+    "views": 112,
+    "reach": 96,
     "saved": 0,
     "shares": 0,
     "likes": 3,
     "comments": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 5556
+    "ig_reels_avg_watch_time": 5516
    },
-   "score": 120
+   "score": 121
   },
   "054-milliard-soniya": {
    "series": "Tafakkur",
@@ -622,16 +622,16 @@
    "permalink": "https://www.instagram.com/reel/DhRpxrfpvER/",
    "voice": "elevenlabs",
    "metrics": {
-    "views": 149,
-    "reach": 124,
+    "views": 150,
+    "reach": 125,
     "saved": 0,
     "shares": 0,
     "likes": 5,
     "comments": 0,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 11245
+    "ig_reels_avg_watch_time": 11100
    },
-   "score": 164
+   "score": 165
   },
   "065-guruch-shaxmat": {
    "series": "Tafakkur",
@@ -641,16 +641,16 @@
    "permalink": "https://www.instagram.com/reel/DhP0P3ihIzB/",
    "voice": "elevenlabs",
    "metrics": {
-    "views": 3,
-    "reach": 2,
+    "views": 4,
+    "reach": 3,
     "saved": 0,
     "shares": 0,
     "likes": 1,
     "comments": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 2950
+    "ig_reels_avg_watch_time": 4418
    },
-   "score": 6
+   "score": 7
   },
   "076-miya-energiya": {
    "series": "Tafakkur",
@@ -660,16 +660,16 @@
    "permalink": "https://www.instagram.com/reel/DhRBHu7ACWZ/",
    "voice": "elevenlabs",
    "metrics": {
-    "views": 138,
+    "views": 140,
     "reach": 120,
     "saved": 1,
     "shares": 1,
     "likes": 6,
     "comments": 0,
     "total_interactions": 8,
-    "ig_reels_avg_watch_time": 6635
+    "ig_reels_avg_watch_time": 6695
    },
-   "score": 196
+   "score": 198
   }
  },
  "series": {
@@ -683,11 +683,11 @@
   },
   "Hikoya · Yo‘qolgan rasadxona": {
    "n": 5,
-   "score": 1651.0,
-   "views": 493,
+   "score": 1652.0,
+   "views": 494,
    "shares": 37,
    "saved": 0,
-   "avg": 330.2
+   "avg": 330.4
   },
   "Bizning olimlar": {
    "n": 10,
@@ -699,19 +699,19 @@
   },
   "Tafakkur": {
    "n": 9,
-   "score": 2480.0,
-   "views": 730,
+   "score": 2484.0,
+   "views": 734,
    "shares": 56,
    "saved": 2,
-   "avg": 275.6
+   "avg": 276.0
   },
   "Hikmat durdonalari": {
    "n": 8,
-   "score": 1918.0,
-   "views": 568,
+   "score": 1919.0,
+   "views": 569,
    "shares": 43,
    "saved": 1,
-   "avg": 239.8
+   "avg": 239.9
   },
   "?": {
    "n": 1,
@@ -730,5 +730,5 @@
    "avg": 171.0
   }
  },
- "updated": "2026-12-26T04:38:44.258862+00:00"
+ "updated": "2026-12-27T04:38:20.550629+00:00"
 }
