@@ -1,0 +1,18 @@
+{
+  "caption": "6-qism. Rasadxonani topgan odam — Vasiliy Vyatkin, Samarqand muzeyi asoschisi. 1908-yil u qo‘lyozmalar izidan borib, marmar yoyni topdi. 🧭⛏️\n\nLekin uning so‘nggi vasiyati hammani hayron qoldirdi...\n\n👇 Taxmin qiling: u nima deb vasiyat qildi?\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #yoqolganrasadxona #ulugbek #samarqand #tarix #oʻzbekiston",
+  "share_to_feed": true,
+  "source": "01-rasadxona-06.json",
+  "sound": {
+    "music": "epic",
+    "sfx": "light",
+    "events": 7,
+    "track": "golden-age",
+    "credit": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "male",
+    "voice": "9TwIsobDB8LwfbmaVTlt"
+  },
+  "look": "blueprint"
+}
