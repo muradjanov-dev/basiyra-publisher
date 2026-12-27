@@ -1,0 +1,18 @@
+{
+  "caption": "Rivoyatlarga ko‘ra, bir olim olti yuz ming rivoyatni o‘rganib, ulardan eng ishonchlilarini saralagan.\n\nRivoyatlarga ko‘ra, Imom Buxoriy 600 ming rivoyatni o‘rganib, eng ishonchlilarini saralagan.\n\n👇 Xabarni tarqatishdan oldin tekshirasizmi? Izohda yozing.\n\n#bizningolimlar #tarix #ilm #oʻzbekiston #imombuxoriy #buxoro\n\n🎵 Musiqa: Tanner Helland (CC BY 4.0)",
+  "share_to_feed": true,
+  "source": "118-buxoriy-hadis.json",
+  "sound": {
+    "music": "epic",
+    "sfx": "none",
+    "events": 3,
+    "track": "Nevermore",
+    "credit": "Musiqa: Tanner Helland (CC BY 4.0)"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "male",
+    "voice": "RaNVfTYq3HYeFPLng6XN"
+  },
+  "look": "collage"
+}
