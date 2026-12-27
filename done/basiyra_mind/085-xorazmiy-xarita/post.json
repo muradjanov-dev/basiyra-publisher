@@ -1,0 +1,18 @@
+{
+  "caption": "Xorazmiy faqat algebrani emas, dunyoni ham raqamlar bilan tasvirlagan.\n\nXorazmiyning \"Surat al-arz\" asarida minglab joylarning koordinatalari jadval qilib berilgan.\n\n👇 Telefoningizdagi xarita qanchalik aniq? Izohda yozing.\n\n#bizningolimlar #tarix #ilm #oʻzbekiston #xorazmiy #geografiya",
+  "share_to_feed": true,
+  "source": "085-xorazmiy-xarita.json",
+  "sound": {
+    "music": "epic",
+    "sfx": "light",
+    "events": 11,
+    "track": "rise-of-scholars",
+    "credit": ""
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "male",
+    "voice": "RaNVfTYq3HYeFPLng6XN"
+  },
+  "look": "poster"
+}
