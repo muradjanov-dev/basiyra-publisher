@@ -670,6 +670,44 @@
     "ig_reels_avg_watch_time": 6695
    },
    "score": 198
+  },
+  "01-rasadxona-06": {
+   "series": "Hikoya · Yo‘qolgan rasadxona",
+   "title": "YO‘QOLGAN RASADXONA SIRI",
+   "words": 79,
+   "published_at": "2026-12-27T13:38:16.843645+00:00",
+   "permalink": "https://www.instagram.com/reel/DhdDUUjztL3/",
+   "voice": "elevenlabs",
+   "metrics": {
+    "views": 14,
+    "reach": 11,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 6173
+   },
+   "score": 14
+  },
+  "085-xorazmiy-xarita": {
+   "series": "Bizning olimlar",
+   "title": "XORAZMIY DUNYO XARITASINI CHIZGANMI?",
+   "words": 54,
+   "published_at": "2026-12-27T08:31:43.250420+00:00",
+   "permalink": "https://www.instagram.com/reel/DhcgPm0B_eH/",
+   "voice": "elevenlabs",
+   "metrics": {
+    "views": 115,
+    "reach": 98,
+    "saved": 0,
+    "shares": 1,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 5295
+   },
+   "score": 143
   }
  },
  "series": {
@@ -681,21 +719,21 @@
    "saved": 0,
    "avg": 369.5
   },
+  "Bizning olimlar": {
+   "n": 11,
+   "score": 3332.791040673206,
+   "views": 1272,
+   "shares": 64,
+   "saved": 0,
+   "avg": 303.0
+  },
   "Hikoya · Yo‘qolgan rasadxona": {
-   "n": 5,
-   "score": 1652.0,
-   "views": 494,
+   "n": 6,
+   "score": 1660.747350845139,
+   "views": 508,
    "shares": 37,
    "saved": 0,
-   "avg": 330.4
-  },
-  "Bizning olimlar": {
-   "n": 10,
-   "score": 3213.0,
-   "views": 1157,
-   "shares": 63,
-   "saved": 0,
-   "avg": 321.3
+   "avg": 276.8
   },
   "Tafakkur": {
    "n": 9,
@@ -730,5 +768,5 @@
    "avg": 171.0
   }
  },
- "updated": "2026-12-27T04:38:20.550629+00:00"
+ "updated": "2026-12-28T04:38:00.494575+00:00"
 }

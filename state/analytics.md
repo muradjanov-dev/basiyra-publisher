@@ -1,10 +1,10 @@
 # Natijalar (avtomatik)
-Yangilangan: 2026-12-27T04:38 UTC
+Yangilangan: 2026-12-28T04:38 UTC
 
 ## Seriyalar reytingi (o'rtacha ball: ko'rish + 25×ulashish + 15×saqlash + 8×izoh + 3×layk)
 - Bolaga tushuntirgandek: 369.5 (postlar 2, ko'rish 277, ulashish 15, saqlash 0)
-- Hikoya · Yo‘qolgan rasadxona: 330.4 (postlar 5, ko'rish 494, ulashish 37, saqlash 0)
-- Bizning olimlar: 321.3 (postlar 10, ko'rish 1157, ulashish 63, saqlash 0)
+- Bizning olimlar: 303.0 (postlar 11, ko'rish 1272, ulashish 64, saqlash 0)
+- Hikoya · Yo‘qolgan rasadxona: 276.8 (postlar 6, ko'rish 508, ulashish 37, saqlash 0)
 - Tafakkur: 276.0 (postlar 9, ko'rish 734, ulashish 56, saqlash 2)
 - Hikmat durdonalari: 239.9 (postlar 8, ko'rish 569, ulashish 43, saqlash 1)
 - ?: 171.0 (postlar 1, ko'rish 23, ulashish 4, saqlash 0)
@@ -23,8 +23,8 @@ Yangilangan: 2026-12-27T04:38 UTC
 - YO‘QOLGAN RASADXONA SIRI [Hikoya · Yo‘qolgan rasadxona] — ko'rish 128, ulashish 8, saqlash 0, izoh 6, o'rtacha tomosha 10582 ms
 
 ## Eng zaif postlar
-- ENG KUCHLI 3 SO‘Z [Tafakkur] — ko'rish 12, o'rtacha tomosha None ms, so'zlar 50
 - SABR TAGI — SARIQ OLTIN [Hikmat durdonalari] — ko'rish 7, o'rtacha tomosha None ms, so'zlar 52
 - YO‘QOLGAN RASADXONA SIRI [Hikoya · Yo‘qolgan rasadxona] — ko'rish 112, o'rtacha tomosha 5516 ms, so'zlar 88
+- YO‘QOLGAN RASADXONA SIRI [Hikoya · Yo‘qolgan rasadxona] — ko'rish 14, o'rtacha tomosha 6173 ms, so'zlar 79
 - SHAXMAT TAXTASI VA GURUCH DONASI [Tafakkur] — ko'rish 4, o'rtacha tomosha 4418 ms, so'zlar 51
 - NEY NIMA HIKOYA QILADI? [Hikmat durdonalari] — ko'rish None, o'rtacha tomosha None ms, so'zlar 86
