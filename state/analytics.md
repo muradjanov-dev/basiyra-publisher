@@ -1,5 +1,5 @@
 # Natijalar (avtomatik)
-Yangilangan: 2026-12-28T04:38 UTC
+Yangilangan: 2026-12-28T04:45 UTC
 
 ## Seriyalar reytingi (o'rtacha ball: ko'rish + 25×ulashish + 15×saqlash + 8×izoh + 3×layk)
 - Bolaga tushuntirgandek: 369.5 (postlar 2, ko'rish 277, ulashish 15, saqlash 0)
@@ -25,6 +25,6 @@ Yangilangan: 2026-12-28T04:38 UTC
 ## Eng zaif postlar
 - SABR TAGI — SARIQ OLTIN [Hikmat durdonalari] — ko'rish 7, o'rtacha tomosha None ms, so'zlar 52
 - YO‘QOLGAN RASADXONA SIRI [Hikoya · Yo‘qolgan rasadxona] — ko'rish 112, o'rtacha tomosha 5516 ms, so'zlar 88
-- YO‘QOLGAN RASADXONA SIRI [Hikoya · Yo‘qolgan rasadxona] — ko'rish 14, o'rtacha tomosha 6173 ms, so'zlar 79
+- YO‘QOLGAN RASADXONA SIRI [Hikoya · Yo‘qolgan rasadxona] — ko'rish 14, o'rtacha tomosha 6108 ms, so'zlar 79
 - SHAXMAT TAXTASI VA GURUCH DONASI [Tafakkur] — ko'rish 4, o'rtacha tomosha 4418 ms, so'zlar 51
 - NEY NIMA HIKOYA QILADI? [Hikmat durdonalari] — ko'rish None, o'rtacha tomosha None ms, so'zlar 86
