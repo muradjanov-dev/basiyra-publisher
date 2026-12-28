@@ -1,0 +1,18 @@
+{
+  "caption": "Buxorolik bir yigit o‘n sakkiz yoshida podshohni davolab, uning kutubxonasiga kirish huquqini oldi.\n\nIbn Sino amirni davolagach, mukofotga saroy kutubxonasidan foydalanishni so‘ragan.\n\n👇 Siz bo‘lganingizda nimani so‘ragan bo‘lardingiz? Izohda yozing.\n\n#bizningolimlar #tarix #ilm #oʻzbekiston #ibnsino\n\n🎵 Musiqa: Tanner Helland (CC BY 4.0)",
+  "share_to_feed": true,
+  "source": "096-ibn-sino-yoshligi.json",
+  "sound": {
+    "music": "mystery",
+    "sfx": "none",
+    "events": 3,
+    "track": "Nevermore",
+    "credit": "Musiqa: Tanner Helland (CC BY 4.0)"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "male",
+    "voice": "9TwIsobDB8LwfbmaVTlt"
+  },
+  "look": "poster"
+}
