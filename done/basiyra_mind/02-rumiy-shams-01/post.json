@@ -1,0 +1,18 @@
+{
+  "caption": "1-qism. 1244-yil, Konya. Mashhur olim Jaloliddin Rumiyning yo‘lini qora kiyimli bir sayyoh to‘sadi va bitta savol beradi. ❓\n\nShu savol uning butun hayotini o‘zgartirdi.\n\n👇 Sizningcha, u nima so‘ragan? Izohda yozing.\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #rumiy #shamstabriziy #tasavvuf #hikmat #maʼnaviyat\n\n🎵 Musiqa: Tanner Helland (CC BY 4.0)",
+  "share_to_feed": true,
+  "source": "02-rumiy-shams-01.json",
+  "sound": {
+    "music": "epic",
+    "sfx": "medium",
+    "events": 14,
+    "track": "Destiny",
+    "credit": "Musiqa: Tanner Helland (CC BY 4.0)"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "female",
+    "voice": "dQR1p9Ft6NUixxE7xn1l"
+  },
+  "look": "silent"
+}
