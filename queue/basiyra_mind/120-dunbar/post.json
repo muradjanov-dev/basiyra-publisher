@@ -1,0 +1,18 @@
+{
+  "caption": "Bir olimning fikricha, miyamiz bir vaqtda faqat ma’lum sondagi yaqin munosabatni ko‘tara oladi.\n\nDanbar soni (~150) — mazmunli munosabatlarning taxminiy chegarasi; eng yaqin doira ~5 kishi. Bu gipoteza, olimlar hali bahslashadi.\n\n👇 Sizning eng yaqin 5 kishingiz kimlar? Izohda yozing.\n\n#tafakkur #hikmat #rivojlanish #munosabat\n\n🎵 Musiqa: Tanner Helland (CC BY 4.0)",
+  "share_to_feed": true,
+  "source": "120-dunbar.json",
+  "sound": {
+    "music": "mystery",
+    "sfx": "light",
+    "events": 3,
+    "track": "Nevermore",
+    "credit": "Musiqa: Tanner Helland (CC BY 4.0)"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "male",
+    "voice": "9TwIsobDB8LwfbmaVTlt"
+  },
+  "look": "collage"
+}
