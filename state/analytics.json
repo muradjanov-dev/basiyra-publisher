@@ -679,16 +679,16 @@
    "permalink": "https://www.instagram.com/reel/DhdDUUjztL3/",
    "voice": "elevenlabs",
    "metrics": {
-    "views": 14,
-    "reach": 11,
+    "views": 15,
+    "reach": 12,
     "saved": 0,
     "shares": 0,
     "likes": 0,
     "comments": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 6108
+    "ig_reels_avg_watch_time": 5801
    },
-   "score": 14
+   "score": 15
   },
   "085-xorazmiy-xarita": {
    "series": "Bizning olimlar",
@@ -708,6 +708,44 @@
     "ig_reels_avg_watch_time": 5295
    },
    "score": 143
+  },
+  "01-rasadxona-07": {
+   "series": "Hikoya · Yo‘qolgan rasadxona",
+   "title": "YO‘QOLGAN RASADXONA SIRI",
+   "words": 72,
+   "published_at": "2026-12-28T13:32:52.789292+00:00",
+   "permalink": "https://www.instagram.com/reel/DhfngA6Cqam/",
+   "voice": "elevenlabs",
+   "metrics": {
+    "views": 42,
+    "reach": 31,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4246
+   },
+   "score": 42
+  },
+  "118-buxoriy-hadis": {
+   "series": "Bizning olimlar",
+   "title": "IMOM BUXORIY QANDAY TANLAGAN?",
+   "words": 56,
+   "published_at": "2026-12-28T08:32:24.720728+00:00",
+   "permalink": "https://www.instagram.com/reel/DhfFH0PMRn8/",
+   "voice": "elevenlabs",
+   "metrics": {
+    "views": 120,
+    "reach": 95,
+    "saved": 1,
+    "shares": 0,
+    "likes": 2,
+    "comments": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 8971
+   },
+   "score": 141
   }
  },
  "series": {
@@ -720,20 +758,12 @@
    "avg": 369.5
   },
   "Bizning olimlar": {
-   "n": 11,
-   "score": 3333.5175991943865,
-   "views": 1272,
+   "n": 12,
+   "score": 3474.072937551007,
+   "views": 1392,
    "shares": 64,
-   "saved": 0,
-   "avg": 303.0
-  },
-  "Hikoya · Yo‘qolgan rasadxona": {
-   "n": 6,
-   "score": 1660.8184824486111,
-   "views": 508,
-   "shares": 37,
-   "saved": 0,
-   "avg": 276.8
+   "saved": 1,
+   "avg": 289.5
   },
   "Tafakkur": {
    "n": 9,
@@ -742,6 +772,14 @@
    "shares": 56,
    "saved": 2,
    "avg": 276.0
+  },
+  "Hikoya · Yo‘qolgan rasadxona": {
+   "n": 7,
+   "score": 1693.4070178084028,
+   "views": 551,
+   "shares": 37,
+   "saved": 0,
+   "avg": 241.9
   },
   "Hikmat durdonalari": {
    "n": 8,
@@ -768,5 +806,5 @@
    "avg": 171.0
   }
  },
- "updated": "2026-12-28T04:45:19.478185+00:00"
+ "updated": "2026-12-29T04:38:15.797355+00:00"
 }
