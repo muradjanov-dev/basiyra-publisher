@@ -1,0 +1,104 @@
+{
+ "id": "190-xorazmiy-kim-uchun",
+ "series": "Bizning olimlar",
+ "title": [
+  "XORAZMIY ALGEBRANI",
+  "KIM UCHUN YOZGAN?"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "ALGEBRA",
+   "IMTIHON UCHUN",
+   "YOZILMAGAN"
+  ],
+  "icons": [
+   "📐",
+   "🌾"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "📐",
+    "📜"
+   ],
+   "say": "Maktabda algebrani «hayotda kerak bo‘lmaydi» deganmiz. Uning muallifi esa uni aynan hayot uchun yozgan.",
+   "act": {
+    "type": "think",
+    "icon": "🧠"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "📖",
+    "✒️"
+   ],
+   "text": "Bag‘dod, IX asr —\n«Al-jabr» kitobi",
+   "say": "To‘qqizinchi asrda Bag‘dodda Muhammad al-Xorazmiy «Al-jabr val-muqobala» kitobini yozdi.",
+   "act": {
+    "type": "write",
+    "icon": "✒️"
+   }
+  },
+  {
+   "type": "steps",
+   "items": [
+    "Meros taqsimi",
+    "Savdo va da’volar",
+    "Yer o‘lchash",
+    "Kanal qazish"
+   ],
+   "say": "Muqaddimada u maqsadini aytadi: odamlarga doimo kerak bo‘ladigan eng oson va foydali hisoblar — meros, savdo, yer o‘lchash, kanal qazish uchun."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌾",
+    "🧑‍🌾"
+   ],
+   "text": "Ilm — dehqonga,\nsavdogarga xizmat",
+   "say": "[amazed] Ya’ni dunyoni o‘zgartirgan fan oddiy odamlarning kundalik tashvishini yengillatish uchun tug‘ilgan.",
+   "act": {
+    "type": "grow",
+    "icon": "🌾"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "📏",
+    "🙂"
+   ],
+   "text": "Yer bahsi?\nMarhamat, tenglama 🙂",
+   "say": "[laughs softly] Tasavvur qiling: qo‘shnilar meros yer ustida tortishyapti, Xorazmiy esa jimgina qalam olib, tenglama yozib beryapti."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "💡",
+    "❤️"
+   ],
+   "text": "Eng yaxshi ilm —\nnafi tekkani",
+   "say": "[warmly] Ilmning qadri — kimgadir nafi tekkanida. Sizning bilimingiz ham kimningdir muammosini yechishi mumkin.",
+   "act": {
+    "type": "beam",
+    "icon": "💡",
+    "target": "🧑"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📐"
+   ],
+   "text": "Bilimingiz kimga\nfoyda keltiradi?",
+   "say": "Siz bilgan qaysi narsa bugun kimgadir yordam berishi mumkin? Izohda yozing."
+  }
+ ],
+ "caption": "Xorazmiy kim edi va algebrani nima uchun yozgan? Ilm — odamlarga xizmat 📐\n\n«Al-jabr val-muqobala» muqaddimasida Xorazmiy kitobni meros, savdo, da’volar, yer o‘lchash va kanal qazish kabi odamlarga doim kerak bo‘ladigan hisoblar uchun yozganini aytadi.\n\n👇 Siz bilgan qaysi narsa kimgadir yordam berishi mumkin? Izohda yozing.\n\n#xorazmiy #bizningolimlar #algebra #ilm #tarix"
+}

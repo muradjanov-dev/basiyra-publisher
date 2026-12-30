@@ -1,0 +1,94 @@
+{
+ "id": "185-ertalabki-savol",
+ "series": "Tafakkur",
+ "title": [
+  "ERTALAB QAYSI SAVOL",
+  "KUNINGIZNI O‘ZGARTIRADI?"
+ ],
+ "theme": "day",
+ "cover": {
+  "text": [
+   "HAR TONG",
+   "1 TA SAVOL",
+   "BERING"
+  ],
+  "icons": [
+   "🌅",
+   "❓"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "🌅",
+    "❓"
+   ],
+   "say": "Bitta savol kuningizni boshidan oxirigacha o‘zgartirishi mumkin. Uni har tong o‘ziga bergan odam bor edi.",
+   "act": {
+    "type": "think",
+    "icon": "🧠"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌅",
+    "📜"
+   ],
+   "text": "«Bugun qanday\nyaxshilik qilaman?»",
+   "say": "Benjamin Franklin o‘z tarjimai holida kun tartibini yozib qoldirgan. Har tong u o‘zidan so‘ragan: «Bugun qanday yaxshilik qilaman?»",
+   "act": {
+    "type": "write",
+    "icon": "✒️"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌙",
+    "📖"
+   ],
+   "text": "Kechqurun —\nikkinchi savol",
+   "say": "Kechqurun esa ikkinchi savol: «Bugun qanday yaxshilik qildim?» Butun kun — shu ikki savol orasida.",
+   "act": {
+    "type": "orbit",
+    "center": "🌍",
+    "icon": "🌙"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "📱",
+    "🙂"
+   ],
+   "text": "Bizning tong savoli:\n«Telefonim qani?» 🙂",
+   "say": "[laughs softly] Bizning tongdagi birinchi savolimiz esa ko‘pincha boshqacha: «Telefonim qayerda qoldi?»"
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌱",
+    "❤️"
+   ],
+   "text": "Niyat —\nkunning urug‘i",
+   "say": "[warmly] Aslida bu savol — niyat. Ertalab ekilgan kichik niyat kechqurun kimningdir yuzidagi tabassumga aylanadi.",
+   "act": {
+    "type": "grow",
+    "icon": "🌱"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🌅"
+   ],
+   "text": "Ertaga qanday\nyaxshilik qilasiz?",
+   "say": "Ertaga tongda o‘zingizga shu savolni bering. Qanday yaxshilikni niyat qildingiz? Izohda yozing."
+  }
+ ],
+ "caption": "Har tong qaysi savolni berish kerak? Benjamin Franklin va niyat haqida tafakkur 🌅\n\nFranklin tarjimai holida yozishicha, u har tong «Bugun qanday yaxshilik qilaman?», kechqurun esa «Bugun qanday yaxshilik qildim?» deb o‘zidan so‘ragan.\n\n👇 Ertaga qanday yaxshilikni niyat qildingiz? Izohda yozing.\n\n#tafakkur #niyat #ertalab #franklin #ozinitanish"
+}

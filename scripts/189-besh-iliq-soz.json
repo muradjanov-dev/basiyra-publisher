@@ -1,0 +1,122 @@
+{
+ "id": "189-besh-iliq-soz",
+ "series": "Tafakkur",
+ "title": [
+  "BITTA ACHCHIQ SO‘ZNI",
+  "NECHTA ILIQ SO‘Z YOPADI?"
+ ],
+ "theme": "dusk",
+ "cover": {
+  "text": [
+   "1 ACHCHIQ SO‘Z",
+   "5 ILIQ SO‘ZGA",
+   "TENGMI?"
+  ],
+  "icons": [
+   "💬",
+   "💔"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "💬",
+    "💔"
+   ],
+   "say": "Bitta achchiq so‘zni yopish uchun kamida beshta iliq so‘z kerak bo‘lar ekan.",
+   "act": {
+    "type": "split",
+    "icon": "💬",
+    "n": 5
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🔬",
+    "👫"
+   ],
+   "text": "Bahs —\nkamera ostida",
+   "say": "Psixolog Jon Gotman er-xotinlarni laboratoriyada kuzatdi: ular o‘n besh daqiqa kelishmovchilikni hal qilishga urinishdi. Har bir tabassum, har bir zarda yozib borildi.",
+   "act": {
+    "type": "write",
+    "icon": "✒️"
+   }
+  },
+  {
+   "type": "compare",
+   "a": {
+    "label": "Iliq",
+    "value": 5,
+    "text": "tabassum, «tushunaman»",
+    "icon": "😊"
+   },
+   "b": {
+    "label": "Achchiq",
+    "value": 1,
+    "text": "zarda, ayblov",
+    "icon": "😠"
+   },
+   "badge": "SEHRLI NISBAT",
+   "say": "[amazed] Bahs paytida ham har bir achchiq gapga kamida beshta iliq munosabat bildirgan juftliklar olti yildan keyin ham baxtli birga edi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🤝",
+    "🙂"
+   ],
+   "text": "Tabassum ham\n«ball» beradi 🙂",
+   "say": "[laughs softly] Qizig‘i, buning uchun qimmat sovg‘a shart emas. Qo‘lga tegish, bir tabassum, «tushunaman» degan so‘z ham hisobga kiradi.",
+   "act": {
+    "type": "count",
+    "icon": "😊",
+    "n": 5,
+    "text": "5 : 1"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🧱",
+    "❤️"
+   ],
+   "text": "Munosabat\ng‘isht-g‘isht\nquriladi",
+   "say": "[warmly] Ehtimol, do‘stlik va ota-ona bilan munosabat ham shunday: ular kichik, iliq g‘ishtlardan quriladi.",
+   "act": {
+    "type": "build",
+    "icon": "🏛️"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "❤️"
+   ],
+   "text": "Bugun kimga 5 ta\niliq so‘z aytasiz?",
+   "say": "Bugun yaqin insoningizga beshta iliq so‘z ayting. Kimni tanladingiz? Izohda yozing."
+  }
+ ],
+ "caption": "Bitta achchiq so‘zni nechta iliq so‘z yopadi? Munosabatlardagi «sehrli nisbat» 💬\n\nPsixolog Jon Gotman kuzatuvlarida bahs paytida ham har bir salbiy munosabatga kamida beshta ijobiy munosabat bildirgan juftliklar yillar o‘tib ham baxtli birga qolgan.\n\n👇 Bugun kimga beshta iliq so‘z aytasiz? Izohda yozing.\n\n#tafakkur #munosabat #oila #psixologiya #mehr",
+ "dm": {
+  "keyword": "NISBAT",
+  "reply": "Bahs paytida nisbat kamida 5 ga 1 bo‘lishi kerak bo‘lsa, oddiy kundalik hayotda Gotman «muhabbat ustalari» deb atagan juftliklarda bu nisbat taxminan 20 ga 1 bo‘lgan 😊 Ya’ni ular har bir noxush lahzaga yigirmatacha iliq so‘z, tabassum va e’tibor qo‘shib yashaydi.\n\n— Basiyra mind 🌙 Obuna bo‘lib turing, har kuni yangi tafakkur.",
+  "public_reply": "DM’ga yubordik 📩",
+  "cta": {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🔑"
+   ],
+   "text": "Oddiy kunlarda\nnisbat qancha?",
+   "kw": [
+    "nisbat"
+   ],
+   "say": "Bugun yaqin insoningizga beshta iliq so‘z ayting. Oddiy kunlarda eng baxtli juftliklarda bu nisbat qanchaga yetganini bilmoqchi bo‘lsangiz, izohga “NISBAT” deb yozing — shaxsiy xabaringizga yuboramiz."
+  },
+  "caption_cta": "👇 Izohga «NISBAT» deb yozing — bonus sirni DM’ga yuboramiz 📩"
+ }
+}

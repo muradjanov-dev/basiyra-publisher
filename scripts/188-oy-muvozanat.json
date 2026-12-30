@@ -1,0 +1,110 @@
+{
+ "id": "188-oy-muvozanat",
+ "series": "Koinot va inson",
+ "title": [
+  "OY BO‘LMASA,",
+  "YER NIMA BO‘LARDI?"
+ ],
+ "theme": "space",
+ "cover": {
+  "text": [
+   "OY YERNI",
+   "MUVOZANATDA",
+   "USHLAB TURADI"
+  ],
+  "icons": [
+   "🌙",
+   "🌍"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "🌙",
+    "🌍"
+   ],
+   "say": "Har kecha ko‘radigan Oyimiz Yerni jimgina muvozanatda ushlab turadi.",
+   "act": {
+    "type": "orbit",
+    "center": "🌍",
+    "icon": "🌙"
+   }
+  },
+  {
+   "type": "number",
+   "value": 23.3,
+   "decimals": 1,
+   "unit": "°",
+   "icon": "🌍",
+   "label": "Yer o‘qining qiyaligi",
+   "say": "Yer o‘qi taxminan yigirma uch daraja qiyshaygan — fasllar shundan. Bu qiyalik juda kam o‘zgaradi."
+  },
+  {
+   "type": "compare",
+   "a": {
+    "label": "Oy bilan",
+    "value": 1.3,
+    "unit": "°",
+    "text": "tebranish",
+    "icon": "🌙"
+   },
+   "b": {
+    "label": "Oysiz",
+    "value": 85,
+    "unit": "°",
+    "text": "gacha tebranishi mumkin",
+    "icon": "🌪️"
+   },
+   "badge": "LASKAR, 1993",
+   "say": "[amazed] Fransuz olimi Jak Laskar hisoblariga ko‘ra, Oy bo‘lmasa, bu qiyalik deyarli noldan sakson besh darajagacha tartibsiz tebranishi mumkin edi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌡️",
+    "❄️"
+   ],
+   "text": "Fasllar\nto‘s-to‘polon\nbo‘lardi",
+   "say": "Iqlim keskin almashib turardi. Bu nozik muvozanat — tafakkurga arziydigan belgi.",
+   "act": {
+    "type": "explode",
+    "icon": "🌪️",
+    "part": "❄️"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌙",
+    "🙂"
+   ],
+   "text": "Oy hech qachon\n«rahmat» kutmaydi 🙂",
+   "say": "[laughs softly] Oy esa buning uchun hech qachon «rahmat» kutmaydi — kunduzi ham kamtarona rangpar turadi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "👵",
+    "❤️"
+   ],
+   "text": "Hayotingizdagi\n«Oy» kim?",
+   "say": "[warmly] Hayotimizda ham shunday insonlar bor: ona, ota, eski do‘st. Ko‘zga tashlanmaydi, lekin bizni muvozanatda ushlab turadi.",
+   "act": {
+    "type": "think",
+    "icon": "🧠"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🌙"
+   ],
+   "text": "Sizning «Oy»ingiz\nkim?",
+   "say": "Sizni jimgina muvozanatda ushlab turgan inson kim? Bugun unga rahmat ayting."
+  }
+ ],
+ "caption": "Oy bo‘lmasa, Yer nima bo‘lardi? Koinotdagi nozik muvozanat haqida tafakkur 🌙\n\nOlimlar hisobiga ko‘ra, Oy Yer o‘qining qiyaligini barqaror ushlab turadi. Usiz qiyalik keskin tebranib, iqlim to‘s-to‘polon bo‘lishi mumkin edi.\n\n👇 Hayotingizda sizni jimgina muvozanatda ushlab turgan inson kim? Izohda yozing.\n\n#koinot #oy #tafakkur #shukr #muvozanat"
+}

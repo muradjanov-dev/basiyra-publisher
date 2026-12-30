@@ -1,0 +1,101 @@
+{
+ "id": "187-h-rumiy-kemachi",
+ "series": "Hikmat durdonalari",
+ "title": [
+  "KEMACHI OLIMGA",
+  "NIMA DEB JAVOB BERDI?"
+ ],
+ "theme": "sea",
+ "cover": {
+  "text": [
+   "GRAMMATIKA",
+   "SUZISHNI",
+   "O‘RGATMAYDI"
+  ],
+  "icons": [
+   "⛵",
+   "📚"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "⛵",
+    "📚"
+   ],
+   "say": "Rumiy hikoya qiladi: bir mag‘rur olim qayiqqa o‘tirib, kemachidan so‘radi: «Nahv — grammatika ilmini o‘qiganmisiz?»",
+   "act": {
+    "type": "travel",
+    "icon": "⛵",
+    "from": "Qirg‘oq",
+    "to": "Narigi sohil",
+    "pin2": "🏝️"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🧑‍🏫",
+    "😏"
+   ],
+   "text": "«Unda umringizning\nyarmi behuda ketibdi»",
+   "say": "Kemachi «yo‘q» dedi. Olim kibr bilan: «Unda umringizning yarmi behuda ketibdi», dedi. Kemachi jim qoldi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌪️",
+    "🌊"
+   ],
+   "text": "Shamol qayiqni\ngirdobga otdi",
+   "say": "[whispers] Birdan shamol turdi, qayiq girdobga tushdi. Endi kemachi so‘radi: «Suzishni bilasizmi?»",
+   "act": {
+    "type": "fall",
+    "icon": "⛵"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🏊",
+    "🙂"
+   ],
+   "text": "«Unda umringiz\nbutunlay ketdi» 🙂",
+   "say": "[laughs softly] Olim «yo‘q» dedi. Kemachi: «Unda, ey olim, butun umringiz ketdi — qayiq cho‘kyapti!»"
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌊",
+    "✨"
+   ],
+   "text": "Bu yerda nahv emas,\nmahv kerak",
+   "say": "Rumiy so‘z o‘ynaydi: bu yerda nahv emas, «mahv» kerak — o‘zlikni, kibrni yo‘qotish. Kibridan xalos bo‘lgan odam suvdan qo‘rqmaydi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🤝",
+    "❤️"
+   ],
+   "text": "Har kimning o‘z\nilmi bor",
+   "say": "[warmly] Ehtimol, siz ham kimdir «oddiy» deb o‘ylagan insondan eng katta hayotiy saboqni olgansiz.",
+   "act": {
+    "type": "think",
+    "icon": "🧠"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "⛵"
+   ],
+   "text": "Kimdan kutilmagan\nsaboq olgansiz?",
+   "say": "«Oddiy» odamdan qanday kutilmagan saboq olgansiz? Izohda yozing."
+  }
+ ],
+ "caption": "Rumiy hikmati: olim va kemachi hikoyasi — «Masnaviy»dan saboq ⛵\n\nOlim kemachiga «umringizning yarmi behuda ketibdi» dedi. Girdobda esa kemachi so‘radi: «Suzishni bilasizmi?» Rumiy aytadi: bu yerda nahv emas, kibrni yo‘qotish — «mahv» kerak.\n\n👇 «Oddiy» odamdan qanday kutilmagan saboq olgansiz? Izohda yozing.\n\n#rumiy #masnaviy #hikmat #kamtarlik #tasavvuf"
+}

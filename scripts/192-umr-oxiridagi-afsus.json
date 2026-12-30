@@ -1,0 +1,117 @@
+{
+ "id": "192-umr-oxiridagi-afsus",
+ "series": "Tafakkur",
+ "title": [
+  "UMR OXIRIDA ODAMLAR",
+  "NIMADAN AFSUSLANADI?"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "UMR OXIRIDA",
+   "ENG KO‘P AFSUS",
+   "NIMA?"
+  ],
+  "icons": [
+   "🕯️",
+   "💭"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "🕯️",
+    "💭"
+   ],
+   "say": "Umr oxirida odamlar eng ko‘p nimadan afsuslanishini bir hamshira yillar davomida tinglagan.",
+   "act": {
+    "type": "think",
+    "icon": "🧠"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "👩‍⚕️",
+    "📝"
+   ],
+   "text": "Bronni Ver —\nparvarish hamshirasi",
+   "say": "Bronni Ver og‘ir bemorlarni so‘nggi haftalarida parvarish qilib, ularning e’tiroflarini blogida, keyin kitobida jamladi.",
+   "act": {
+    "type": "write",
+    "icon": "✒️"
+   }
+  },
+  {
+   "type": "steps",
+   "items": [
+    "O‘zimdek yashamadim",
+    "Ishga haddan ortiq berildim",
+    "Hislarimni aytmadim",
+    "Do‘stlardan uzoqlashdim"
+   ],
+   "say": "Eng ko‘p uchragani: «Boshqalar kutgandek emas, o‘zimdek yashashga jur’at qilmadim». Keyin: «Ishga haddan ortiq berildim», «Hislarimni aytmadim», «Do‘stlardan uzoqlashdim»."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🏆",
+    "🙂"
+   ],
+   "text": "Ro‘yxatda «mukofot\nolmadim» yo‘q 🙂",
+   "say": "[laughs softly] E’tibor bering: ro‘yxatda «yana bitta mukofot olmadim» degan afsus yo‘q."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "😊",
+    "🌿"
+   ],
+   "text": "«O‘zimga baxtli\nbo‘lishga ruxsat\nbermadim»",
+   "say": "Beshinchisi esa eng nozigi: «Qani endi o‘zimga baxtli bo‘lishga ruxsat bersam edi»."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "⏳",
+    "❤️"
+   ],
+   "text": "Hali vaqtingiz bor",
+   "say": "[warmly] Yaxshi xabar: siz bu ro‘yxatni hozir, oldindan o‘qiyapsiz. Demak, hali vaqtingiz bor.",
+   "act": {
+    "type": "grow",
+    "icon": "🌱"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🕯️"
+   ],
+   "text": "Qaysi afsusni\noldindan tuzatasiz?",
+   "say": "Qaysi biri sizga eng yaqin? Bugun uni tuzatish uchun qanday kichik qadam qo‘yasiz? Izohda yozing."
+  }
+ ],
+ "caption": "Umr oxirida odamlar nimadan afsuslanadi? Hamshira Bronni Ver yozib qoldirgan 5 ta afsus 🕯️\n\nEng ko‘p takrorlangani: «Boshqalar kutgandek emas, o‘zimdek yashashga jur’at qilmadim». Ro‘yxatda esa mukofot yoki boylik haqida birorta ham afsus yo‘q.\n\n👇 Qaysi afsusni bugundan tuzatishni boshlaysiz? Izohda yozing.\n\n#tafakkur #hayot #vaqt #afsus #ozinitanish",
+ "dm": {
+  "keyword": "AFSUS",
+  "reply": "Bronni Verning yozishicha, ikkinchi afsus — «Ishga haddan ortiq berildim» — u parvarish qilgan har bir erkak bemordan eshitilgan. Ular farzandlarining bolaligini va umr yo‘ldoshi bilan birga o‘tkazilmagan vaqtni sog‘inishgan. Bugun ishdan biroz erta qaytib, yaqinlaringiz bilan choy ichib ko‘ring ☕\n\n— Basiyra mind 🌙 Obuna bo‘lib turing, har kuni yangi tafakkur.",
+  "public_reply": "DM’ga yubordik 📩",
+  "cta": {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "🔑"
+   ],
+   "text": "Qaysi afsusni hamma\nerkak bemor aytgan?",
+   "kw": [
+    "afsus"
+   ],
+   "say": "Bu ro‘yxatdan qaysi biri sizga eng yaqin? Qaysi afsusni hamshira har bir erkak bemordan eshitganini bilmoqchi bo‘lsangiz, izohga “AFSUS” deb yozing — shaxsiy xabaringizga yuboramiz."
+  },
+  "caption_cta": "👇 Izohga «AFSUS» deb yozing — bonus sirni DM’ga yuboramiz 📩"
+ }
+}

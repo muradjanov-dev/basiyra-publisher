@@ -1,0 +1,131 @@
+{
+ "id": "186-beruniy-tog-yer",
+ "series": "Bizning olimlar",
+ "title": [
+  "BERUNIY YERNI",
+  "TOG‘ TEPASIDAN O‘LCHAGAN"
+ ],
+ "theme": "dusk",
+ "cover": {
+  "text": [
+   "BITTA TOG‘",
+   "YERNI O‘LCHADI",
+   "QANDAY?"
+  ],
+  "icons": [
+   "⛰️",
+   "🌍"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "⛰️",
+    "🌍"
+   ],
+   "say": "Butun Yer sharini o‘lchash uchun Beruniyga bitta tepalik va o‘tkir aql yetarli bo‘lgan.",
+   "act": {
+    "type": "climb",
+    "icon": "🧗"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🏰",
+    "📐"
+   ],
+   "text": "Nandana qal’asi —\ntog‘ va ufq",
+   "say": "Nandana qal’asi yonida u avval tepalik balandligini o‘lchadi, keyin cho‘qqiga chiqib, ufq qancha pastga «egilishini» kuzatdi.",
+   "act": {
+    "type": "measure",
+    "icon": "📏",
+    "text": "balandlik"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🧠",
+    "✍️"
+   ],
+   "text": "Burchak + geometriya\n= Yer radiusi",
+   "say": "[curious] Bitta kichik burchak, bir oz trigonometriya — va hisob tayyor.",
+   "act": {
+    "type": "write",
+    "icon": "✒️"
+   }
+  },
+  {
+   "type": "compare",
+   "a": {
+    "label": "Beruniy",
+    "value": 6340,
+    "unit": "km",
+    "text": "hisoblagan",
+    "icon": "📜"
+   },
+   "b": {
+    "label": "Bugun",
+    "value": 6371,
+    "unit": "km",
+    "text": "o‘rtacha radius",
+    "icon": "🛰️"
+   },
+   "badge": "FARQ 1% DAN KAM",
+   "say": "[amazed] U Yer radiusini olti ming uch yuz qirq kilometrga yaqin deb topdi. Bugungi o‘rtacha qiymat — olti ming uch yuz yetmish bir. Farq bir foizga ham yetmaydi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🛰️",
+    "🙂"
+   ],
+   "text": "Sun’iy yo‘ldoshsiz,\nfaqat sabr bilan 🙂",
+   "say": "Sun’iy yo‘ldosh yo‘q, kalkulyator yo‘q. Bizda esa smartfon bor-u, ba’zan to‘yxonani topolmay adashamiz."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌱",
+    "❤️"
+   ],
+   "text": "Kamchilik —\nbahona emas, yo‘l",
+   "say": "[warmly] Beruniy borini ishlatdi. Ehtimol, sizning «tog‘ingiz» ham yoningizdadir.",
+   "act": {
+    "type": "grow",
+    "icon": "🌱"
+   }
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "⛰️"
+   ],
+   "text": "Sizning «tog‘ingiz»\nnima?",
+   "say": "Qo‘lingizdagi qaysi oddiy imkoniyatni hali to‘liq ishlatmagansiz? Izohda yozing."
+  }
+ ],
+ "caption": "Beruniy Yerni qanday o‘lchagan? Bitta tepalik va geometriya bilan 🌍\n\nNandana qal’asi yonida Beruniy tepalik balandligini va uning cho‘qqisidan ufqning egilish burchagini o‘lchab, Yer radiusini bugungi qiymatdan bir foizdan kam farq bilan hisoblagan.\n\n👇 Qo‘lingizdagi qaysi imkoniyatni hali to‘liq ishlatmagansiz? Izohda yozing.\n\n#beruniy #bizningolimlar #ilm #astronomiya #tarix",
+ "dm": {
+  "keyword": "YER",
+  "reply": "Beruniy tepalik balandligini unga chiqmasdan turib o‘lchagan: tekislikda bir-biridan masofasi aniq ma’lum ikki nuqta tanlab, har biridan cho‘qqiga qarash burchagini o‘lchagan. Keyin geometriya balandlikni o‘zi «aytib bergan» 📐 Shundan keyingina u tepaga chiqib, ufqqa qaragan.\n\n— Basiyra mind 🌙 Obuna bo‘lib turing, har kuni yangi tafakkur.",
+  "public_reply": "DM’ga yubordik 📩",
+  "cta": {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "📐"
+   ],
+   "text": "Tog‘ balandligini\nchiqmasdan qanday o‘lchagan?",
+   "kw": [
+    "yer"
+   ],
+   "say": "Qo‘lingizdagi qaysi imkoniyatni hali ishlatmagansiz? Beruniy tepalik balandligini unga chiqmasdan qanday o‘lchaganini bilmoqchi bo‘lsangiz, izohga “YER” deb yozing — shaxsiy xabaringizga yuboramiz."
+  },
+  "caption_cta": "👇 Izohga «YER» deb yozing — bonus sirni DM’ga yuboramiz 📩"
+ }
+}

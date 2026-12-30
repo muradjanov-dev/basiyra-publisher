@@ -1,0 +1,98 @@
+{
+ "id": "191-h-sadiy-tomchi-dur",
+ "series": "Hikmat durdonalari",
+ "title": [
+  "TOMCHI QANDAY",
+  "DURGA AYLANDI?"
+ ],
+ "theme": "ocean",
+ "cover": {
+  "text": [
+   "BIR TOMCHI",
+   "DURGA AYLANDI",
+   "QANDAY?"
+  ],
+  "icons": [
+   "💧",
+   "🦪"
+  ],
+  "highlight": 1
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "💧",
+    "🦪"
+   ],
+   "say": "Bir tomchi yomg‘ir dengizga tushib, shohona durga aylandi. Sababi — bitta his.",
+   "act": {
+    "type": "fall",
+    "icon": "💧"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "☁️",
+    "🌊"
+   ],
+   "text": "«Dengiz bor joyda\nmen kimman?»",
+   "say": "Sa’diy «Bo‘ston»da hikoya qiladi: bahor bulutidan tushgan tomchi dengizning kengligini ko‘rib, uyalib ketdi: «Dengiz bor joyda men kimman?»"
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🦪",
+    "✨"
+   ],
+   "text": "Kamtarlik —\nsadafga yo‘l",
+   "say": "[whispers] O‘zini kichik ko‘rgani uchun sadaf uni bag‘riga oldi va jonidek asradi.",
+   "act": {
+    "type": "grow",
+    "icon": "🦪"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "👑",
+    "💎"
+   ],
+   "text": "Va u shohona\nmashhur durga aylandi",
+   "say": "[amazed] Vaqt o‘tib, u mashhur shohona durga aylandi. Sa’diy aytadi: kamtar bo‘lgani uchun yuksaldi.",
+   "act": {
+    "type": "climb",
+    "icon": "💎"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🦚",
+    "🙂"
+   ],
+   "text": "Biz esa bir tomchi\nbilib, dengizdek\ngapiramiz 🙂",
+   "say": "[laughs softly] Biz-chi? Ba’zan bir tomchi bilib, dengizdek gapiramiz."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🤲",
+    "❤️"
+   ],
+   "text": "Kichiklikni bilish —\nkattalik boshi",
+   "say": "Sa’diyning saboqi: o‘z kichikligini bilish — chinakam kattalikning boshlanishi."
+  },
+  {
+   "type": "cta",
+   "icons": [
+    "💬",
+    "💧"
+   ],
+   "text": "Qachon o‘zingizni\ntomchidek his qilgansiz?",
+   "say": "Qachon o‘zingizni ulkan dunyo oldida kichik tomchidek his qilgansiz? Bu sizga nimani o‘rgatdi? Izohda yozing."
+  }
+ ],
+ "caption": "Sa’diy hikmati: tomchi qanday durga aylandi? «Bo‘ston»dan kamtarlik saboqi 💧\n\nBahor bulutidan tushgan tomchi dengizni ko‘rib «Men kimman?» dedi. Kamtarligi uchun sadaf uni asradi va u shohona durga aylandi.\n\n👇 Qachon o‘zingizni tomchidek his qilgansiz? Izohda yozing.\n\n#sadiy #boston #hikmat #kamtarlik #tasavvuf"
+}
