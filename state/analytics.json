@@ -53,7 +53,7 @@
     "likes": 7,
     "comments": 1,
     "total_interactions": 9,
-    "ig_reels_avg_watch_time": 9492
+    "ig_reels_avg_watch_time": 9486
    },
    "score": 172
   },
@@ -300,7 +300,7 @@
     "likes": 5,
     "comments": 3,
     "total_interactions": 20,
-    "ig_reels_avg_watch_time": 6486
+    "ig_reels_avg_watch_time": 6451
    },
    "score": 449
   },
@@ -376,7 +376,7 @@
     "likes": 5,
     "comments": 2,
     "total_interactions": 18,
-    "ig_reels_avg_watch_time": 10821
+    "ig_reels_avg_watch_time": 10761
    },
    "score": 404
   },
@@ -395,7 +395,7 @@
     "likes": 5,
     "comments": 2,
     "total_interactions": 13,
-    "ig_reels_avg_watch_time": 8621
+    "ig_reels_avg_watch_time": 8594
    },
    "score": 259
   },
@@ -488,7 +488,7 @@
     "likes": 5,
     "comments": 3,
     "total_interactions": 20,
-    "ig_reels_avg_watch_time": 19743
+    "ig_reels_avg_watch_time": 19627
    },
    "score": 425
   },
@@ -699,7 +699,7 @@
    "voice": "elevenlabs",
    "metrics": {
     "views": 115,
-    "reach": 98,
+    "reach": 99,
     "saved": 0,
     "shares": 1,
     "likes": 1,
@@ -717,16 +717,16 @@
    "permalink": "https://www.instagram.com/reel/DhfngA6Cqam/",
    "voice": "elevenlabs",
    "metrics": {
-    "views": 42,
-    "reach": 31,
+    "views": 76,
+    "reach": 58,
     "saved": 0,
-    "shares": 0,
-    "likes": 0,
+    "shares": 1,
+    "likes": 1,
     "comments": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4246
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 5168
    },
-   "score": 42
+   "score": 104
   },
   "118-buxoriy-hadis": {
    "series": "Bizning olimlar",
@@ -736,16 +736,54 @@
    "permalink": "https://www.instagram.com/reel/DhfFH0PMRn8/",
    "voice": "elevenlabs",
    "metrics": {
-    "views": 120,
-    "reach": 95,
+    "views": 121,
+    "reach": 96,
     "saved": 1,
     "shares": 0,
-    "likes": 2,
+    "likes": 3,
     "comments": 0,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 8971
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 8859
    },
-   "score": 141
+   "score": 145
+  },
+  "02-rumiy-shams-01": {
+   "series": "Hikoya · Rumiy va Shams",
+   "title": "RUMIY VA SHAMS",
+   "words": 86,
+   "published_at": "2026-12-29T13:36:23.606649+00:00",
+   "permalink": "https://www.instagram.com/reel/DhiMsOyRzV8/",
+   "voice": "elevenlabs",
+   "metrics": {
+    "views": 5,
+    "reach": 6,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 1413
+   },
+   "score": 5
+  },
+  "096-ibn-sino-yoshligi": {
+   "series": "Bizning olimlar",
+   "title": "IBN SINO NECHA YOSHDA TABIB BO‘LGAN?",
+   "words": 55,
+   "published_at": "2026-12-29T08:31:19.453411+00:00",
+   "permalink": "https://www.instagram.com/reel/DhhpylNhN3q/",
+   "voice": "elevenlabs",
+   "metrics": {
+    "views": 14,
+    "reach": 10,
+    "saved": 0,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 6772
+   },
+   "score": 17
   }
  },
  "series": {
@@ -757,14 +795,6 @@
    "saved": 0,
    "avg": 369.5
   },
-  "Bizning olimlar": {
-   "n": 12,
-   "score": 3474.072937551007,
-   "views": 1392,
-   "shares": 64,
-   "saved": 1,
-   "avg": 289.5
-  },
   "Tafakkur": {
    "n": 9,
    "score": 2484.0,
@@ -773,13 +803,21 @@
    "saved": 2,
    "avg": 276.0
   },
+  "Bizning olimlar": {
+   "n": 13,
+   "score": 3515.2494174623844,
+   "views": 1407,
+   "shares": 64,
+   "saved": 1,
+   "avg": 270.4
+  },
   "Hikoya · Yo‘qolgan rasadxona": {
    "n": 7,
-   "score": 1693.4070178084028,
-   "views": 551,
-   "shares": 37,
+   "score": 1771.0,
+   "views": 585,
+   "shares": 38,
    "saved": 0,
-   "avg": 241.9
+   "avg": 253.0
   },
   "Hikmat durdonalari": {
    "n": 8,
@@ -804,7 +842,15 @@
    "shares": 6,
    "saved": 0,
    "avg": 171.0
+  },
+  "Hikoya · Rumiy va Shams": {
+   "n": 1,
+   "score": 3.1317370087962964,
+   "views": 5,
+   "shares": 0,
+   "saved": 0,
+   "avg": 3.1
   }
  },
- "updated": "2026-12-29T04:38:15.797355+00:00"
+ "updated": "2026-12-30T04:38:20.022161+00:00"
 }
