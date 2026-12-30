@@ -1,0 +1,18 @@
+{
+  "caption": "2-qism. Sayyohning ismi — Shams Tabriziy. Rivoyatga ko‘ra, Rumiy bilan qirq kun yolg‘iz suhbatlashgan, Rumiy darslarini ham to‘xtatgan. ☀️\n\nShogirdlar rashk qila boshladi. Va bir kuni ertalab...\n\n👇 Nima bo‘lgan deb o‘ylaysiz? Izohda yozing.\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #rumiy #shamstabriziy #tasavvuf #hikmat #maʼnaviyat\n\n🎵 Musiqa: Tanner Helland (CC BY 4.0)",
+  "share_to_feed": true,
+  "source": "02-rumiy-shams-02.json",
+  "sound": {
+    "music": "mystery",
+    "sfx": "medium",
+    "events": 7,
+    "track": "Nevermore",
+    "credit": "Musiqa: Tanner Helland (CC BY 4.0)"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "female",
+    "voice": "dQR1p9Ft6NUixxE7xn1l"
+  },
+  "look": "silent"
+}
