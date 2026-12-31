@@ -717,16 +717,16 @@
    "permalink": "https://www.instagram.com/reel/DhfngA6Cqam/",
    "voice": "elevenlabs",
    "metrics": {
-    "views": 76,
-    "reach": 58,
+    "views": 77,
+    "reach": 60,
     "saved": 0,
     "shares": 1,
     "likes": 1,
     "comments": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5168
+    "ig_reels_avg_watch_time": 5147
    },
-   "score": 104
+   "score": 105
   },
   "118-buxoriy-hadis": {
    "series": "Bizning olimlar",
@@ -737,7 +737,7 @@
    "voice": "elevenlabs",
    "metrics": {
     "views": 121,
-    "reach": 96,
+    "reach": 97,
     "saved": 1,
     "shares": 0,
     "likes": 3,
@@ -755,16 +755,16 @@
    "permalink": "https://www.instagram.com/reel/DhiMsOyRzV8/",
    "voice": "elevenlabs",
    "metrics": {
-    "views": 5,
-    "reach": 6,
+    "views": 6,
+    "reach": 7,
     "saved": 0,
     "shares": 0,
     "likes": 0,
     "comments": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 1413
+    "ig_reels_avg_watch_time": 2259
    },
-   "score": 5
+   "score": 6
   },
   "096-ibn-sino-yoshligi": {
    "series": "Bizning olimlar",
@@ -774,16 +774,54 @@
    "permalink": "https://www.instagram.com/reel/DhhpylNhN3q/",
    "voice": "elevenlabs",
    "metrics": {
-    "views": 14,
-    "reach": 10,
+    "views": 18,
+    "reach": 14,
     "saved": 0,
     "shares": 0,
     "likes": 1,
     "comments": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 6772
+    "ig_reels_avg_watch_time": 7440
    },
-   "score": 17
+   "score": 21
+  },
+  "02-rumiy-shams-02": {
+   "series": "Hikoya · Rumiy va Shams",
+   "title": "RUMIY VA SHAMS",
+   "words": 80,
+   "published_at": "2026-12-30T13:34:05.398701+00:00",
+   "permalink": "https://www.instagram.com/reel/DhkxOcugv-i/",
+   "voice": "elevenlabs",
+   "metrics": {
+    "views": 117,
+    "reach": 92,
+    "saved": 0,
+    "shares": 0,
+    "likes": 2,
+    "comments": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 5051
+   },
+   "score": 123
+  },
+  "120-dunbar": {
+   "series": "Tafakkur",
+   "title": "NECHTA DO‘STINGIZ BO‘LISHI MUMKIN?",
+   "words": 61,
+   "published_at": "2026-12-30T08:36:14.467973+00:00",
+   "permalink": "https://www.instagram.com/reel/DhkPF7YhpCP/",
+   "voice": "elevenlabs",
+   "metrics": {
+    "views": 4,
+    "reach": 3,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 1924
+   },
+   "score": 4
   }
  },
  "series": {
@@ -795,29 +833,29 @@
    "saved": 0,
    "avg": 369.5
   },
-  "Tafakkur": {
-   "n": 9,
-   "score": 2484.0,
-   "views": 734,
-   "shares": 56,
-   "saved": 2,
-   "avg": 276.0
-  },
   "Bizning olimlar": {
    "n": 13,
-   "score": 3515.2494174623844,
-   "views": 1407,
+   "score": 3522.0,
+   "views": 1411,
    "shares": 64,
    "saved": 1,
-   "avg": 270.4
+   "avg": 270.9
   },
   "Hikoya · Yo‘qolgan rasadxona": {
    "n": 7,
-   "score": 1771.0,
-   "views": 585,
+   "score": 1772.0,
+   "views": 586,
    "shares": 38,
    "saved": 0,
-   "avg": 253.0
+   "avg": 253.1
+  },
+  "Tafakkur": {
+   "n": 10,
+   "score": 2487.3377261394908,
+   "views": 738,
+   "shares": 56,
+   "saved": 2,
+   "avg": 248.7
   },
   "Hikmat durdonalari": {
    "n": 8,
@@ -844,13 +882,13 @@
    "avg": 171.0
   },
   "Hikoya · Rumiy va Shams": {
-   "n": 1,
-   "score": 3.1317370087962964,
-   "views": 5,
+   "n": 2,
+   "score": 83.1938232390625,
+   "views": 123,
    "shares": 0,
    "saved": 0,
-   "avg": 3.1
+   "avg": 41.6
   }
  },
- "updated": "2026-12-30T04:38:20.022161+00:00"
+ "updated": "2026-12-31T04:37:49.352586+00:00"
 }
