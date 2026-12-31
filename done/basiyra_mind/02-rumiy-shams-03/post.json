@@ -1,0 +1,18 @@
+{
+  "caption": "3-qism. Shams Konyani indamay tark etdi. Ayriliqdan Rumiy she’r yoza boshladi — olim shoirga aylandi. 💔✍️\n\nO‘g‘li Sulton Valad Shamsni Damashqdan qaytarib keldi. Lekin bu safar...\n\n👇 Nima bo‘ladi deb o‘ylaysiz? Izohda yozing.\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #rumiy #shamstabriziy #tasavvuf #hikmat #maʼnaviyat\n\n🎵 Musiqa: Tanner Helland (CC BY 4.0)",
+  "share_to_feed": true,
+  "source": "02-rumiy-shams-03.json",
+  "sound": {
+    "music": "mystery",
+    "sfx": "none",
+    "events": 8,
+    "track": "Nevermore",
+    "credit": "Musiqa: Tanner Helland (CC BY 4.0)"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "female",
+    "voice": "dQR1p9Ft6NUixxE7xn1l"
+  },
+  "look": "silent"
+}
