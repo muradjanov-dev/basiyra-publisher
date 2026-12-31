@@ -1,0 +1,18 @@
+{
+  "caption": "Besh yuz yil oldin bir shoir ona tilining boyligini isbotlash uchun butun bir kitob yozgan.\n\nNavoiy \"Muhokamat ul-lug‘atayn\"da turkiy tilning boyligini 100 ta nozik ma’noli fe’l bilan ko‘rsatgan.\n\n👇 Sevimli o‘zbekcha so‘zingiz qaysi? Izohda yozing.\n\n#bizningolimlar #tarix #ilm #oʻzbekiston #navoiy #ozbektili\n\n🎵 Musiqa: Tanner Helland (CC BY 4.0)",
+  "share_to_feed": true,
+  "source": "140-navoiy-muhokamat.json",
+  "sound": {
+    "music": "mystery",
+    "sfx": "light",
+    "events": 4,
+    "track": "Nevermore",
+    "credit": "Musiqa: Tanner Helland (CC BY 4.0)"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "male",
+    "voice": "RaNVfTYq3HYeFPLng6XN"
+  },
+  "look": "collage"
+}
