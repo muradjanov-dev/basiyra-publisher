@@ -8,16 +8,16 @@
    "permalink": "https://www.instagram.com/reel/DhIBMAQAHZN/",
    "voice": null,
    "metrics": {
-    "views": 23,
-    "reach": 11,
+    "views": 27,
+    "reach": 12,
     "saved": 0,
     "shares": 4,
     "likes": 8,
     "comments": 3,
     "total_interactions": 19,
-    "ig_reels_avg_watch_time": 8690
+    "ig_reels_avg_watch_time": 8530
    },
-   "score": 171
+   "score": 175
   },
   "002-ulugbek": {
    "series": "Bizning olimlar",
@@ -481,16 +481,16 @@
    "permalink": "https://www.instagram.com/reel/DhMvgIcPnGO/",
    "voice": "elevenlabs",
    "metrics": {
-    "views": 146,
-    "reach": 120,
+    "views": 147,
+    "reach": 121,
     "saved": 1,
     "shares": 9,
     "likes": 5,
     "comments": 3,
     "total_interactions": 20,
-    "ig_reels_avg_watch_time": 19627
+    "ig_reels_avg_watch_time": 19486
    },
-   "score": 425
+   "score": 426
   },
   "027-naqshband": {
    "series": "Hikmat durdonalari",
@@ -793,16 +793,16 @@
    "permalink": "https://www.instagram.com/reel/DhkxOcugv-i/",
    "voice": "elevenlabs",
    "metrics": {
-    "views": 117,
-    "reach": 92,
+    "views": 118,
+    "reach": 93,
     "saved": 0,
     "shares": 0,
     "likes": 2,
     "comments": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5051
+    "ig_reels_avg_watch_time": 5014
    },
-   "score": 123
+   "score": 124
   },
   "120-dunbar": {
    "series": "Tafakkur",
@@ -822,6 +822,44 @@
     "ig_reels_avg_watch_time": 1924
    },
    "score": 4
+  },
+  "02-rumiy-shams-03": {
+   "series": "Hikoya · Rumiy va Shams",
+   "title": "RUMIY VA SHAMS",
+   "words": 79,
+   "published_at": "2026-12-31T13:38:14.524659+00:00",
+   "permalink": "https://www.instagram.com/reel/DhnWfKsHw1X/",
+   "voice": "elevenlabs",
+   "metrics": {
+    "views": 72,
+    "reach": 63,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 3273
+   },
+   "score": 72
+  },
+  "129-bobur-boburnoma": {
+   "series": "Bizning olimlar",
+   "title": "BOBUR KUNDALIK YOZGANMI?",
+   "words": 55,
+   "published_at": "2026-12-31T08:31:53.409315+00:00",
+   "permalink": "https://www.instagram.com/reel/DhmzbhCqc4g/",
+   "voice": "elevenlabs",
+   "metrics": {
+    "views": 71,
+    "reach": 59,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4837
+   },
+   "score": 71
   }
  },
  "series": {
@@ -834,12 +872,12 @@
    "avg": 369.5
   },
   "Bizning olimlar": {
-   "n": 13,
-   "score": 3522.0,
-   "views": 1411,
+   "n": 14,
+   "score": 3581.4545386418054,
+   "views": 1482,
    "shares": 64,
    "saved": 1,
-   "avg": 270.9
+   "avg": 255.8
   },
   "Hikoya · Yo‘qolgan rasadxona": {
    "n": 7,
@@ -851,27 +889,27 @@
   },
   "Tafakkur": {
    "n": 10,
-   "score": 2487.3377261394908,
+   "score": 2488.0,
    "views": 738,
    "shares": 56,
    "saved": 2,
-   "avg": 248.7
+   "avg": 248.8
   },
   "Hikmat durdonalari": {
    "n": 8,
-   "score": 1919.0,
-   "views": 569,
+   "score": 1920.0,
+   "views": 570,
    "shares": 43,
    "saved": 1,
-   "avg": 239.9
+   "avg": 240.0
   },
   "?": {
    "n": 1,
-   "score": 171.0,
-   "views": 23,
+   "score": 175.0,
+   "views": 27,
    "shares": 4,
    "saved": 0,
-   "avg": 171.0
+   "avg": 175.0
   },
   "Koinot sirlari": {
    "n": 1,
@@ -882,13 +920,13 @@
    "avg": 171.0
   },
   "Hikoya · Rumiy va Shams": {
-   "n": 2,
-   "score": 83.1938232390625,
-   "views": 123,
+   "n": 3,
+   "score": 174.97433039,
+   "views": 196,
    "shares": 0,
    "saved": 0,
-   "avg": 41.6
+   "avg": 58.3
   }
  },
- "updated": "2026-12-31T04:37:49.352586+00:00"
+ "updated": "2027-01-01T04:37:43.721127+00:00"
 }
