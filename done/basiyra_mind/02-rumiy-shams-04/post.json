@@ -1,0 +1,18 @@
+{
+  "caption": "4-qism. 1248-yil. Rivoyatga ko‘ra, bir kecha eshik taqilladi. Shams chiqdi — va boshqa hech qachon qaytmadi. 🚪🌑\n\nRumiy uni izlab Damashqqa ketdi va u yerda bir haqiqatni angladi...\n\n👇 Qanday haqiqat deb o‘ylaysiz? Izohda yozing.\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #rumiy #shamstabriziy #tasavvuf #hikmat #maʼnaviyat\n\n🎵 Musiqa: Tanner Helland (CC BY 4.0)",
+  "share_to_feed": true,
+  "source": "02-rumiy-shams-04.json",
+  "sound": {
+    "music": "epic",
+    "sfx": "light",
+    "events": 19,
+    "track": "Destiny",
+    "credit": "Musiqa: Tanner Helland (CC BY 4.0)"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "female",
+    "voice": "dQR1p9Ft6NUixxE7xn1l"
+  },
+  "look": "silent"
+}
