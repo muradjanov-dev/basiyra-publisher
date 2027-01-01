@@ -1,0 +1,98 @@
+{
+ "id": "ilm-yoli-06",
+ "story": "ilm-yoli",
+ "episode": 6,
+ "series": "Hikoya · Ilm yo‘li",
+ "title": [
+  "IMOM BUXORIY:",
+  "ILM YO‘LI"
+ ],
+ "theme": "dusk",
+ "cover": {
+  "text": [
+   "AMIRGA",
+   "«YO‘Q»",
+   "DEGAN OLIM"
+  ],
+  "icons": [
+   "👑",
+   "✋"
+  ],
+  "episode": "6-QISM"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "icons": [
+    "📖",
+    "⏪"
+   ],
+   "text": "Buxoroga qaytgan olimga amir bitta talab yubordi",
+   "say": "Oldingi qismda: Buxoroga qaytgan olimga amir bitta talab yubordi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "👑",
+    "🏰"
+   ],
+   "label": "«Saroyga kelib,\nbolalarimga dars bering»",
+   "say": "Buxoro amiri Xolid ibn Ahmad xabar yubordi: «Saroyga kelib, faqat mening bolalarimga alohida dars bering.»",
+   "act": {
+    "type": "travel",
+    "icon": "📨",
+    "from": "Saroy",
+    "to": "Olim uyi"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "✋",
+    "📚"
+   ],
+   "text": "Ilmni eshikma-\neshik olib\nyurmayman",
+   "say": "Olim javob berdi: «Men ilmni xor qilmayman, uni odamlar eshigiga olib bormayman. Kerak bo‘lsa, masjidga yoki uyimga kelsinlar.»"
+  },
+  {
+   "type": "big",
+   "icons": [
+    "⚖️",
+    "👥"
+   ],
+   "text": "Ilm oldida\nhamma\nteng",
+   "say": "[warmly] Uning nazarida ilm oldida amirning bolasi ham, dehqonning bolasi ham teng edi.",
+   "act": {
+    "type": "merge",
+    "icon": "👥",
+    "n": 6
+   }
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "🚪",
+    "🐪"
+   ],
+   "label": "Buxorodan\nchiqarib yuborildi",
+   "say": "Amir g‘azablanib, olimni shahardan chiqarib yubordi. [whispers] U o‘z ona shahridan quvilgan edi.",
+   "act": {
+    "type": "travel",
+    "icon": "🐪",
+    "from": "Buxoro",
+    "to": "Samarqand"
+   }
+  },
+  {
+   "type": "cliff",
+   "icons": [
+    "🏘️",
+    "❓"
+   ],
+   "text": "Yo‘lda u kichik\nXartang qishlog‘ida\nto‘xtadi…",
+   "say": "U Samarqand tomon yo‘lga chiqdi va kichik Xartang qishlog‘ida to‘xtadi. U yerda uni nima kutayotgan edi?",
+   "stamp": "DAVOMI ERTAGA 20:00 DA"
+  }
+ ],
+ "caption": "6-qism. Buxoro amiri Imom Buxoriyni saroyga chaqirib, faqat o‘z bolalariga dars berishni talab qildi. Olim «yo‘q» dedi: ilm oldida hamma teng. ⚖️\n\nBuning uchun u ona shahridan quvildi…\n\n👇 Siz o‘rnida bo‘lsangiz, nima qilardingiz? Izohda yozing.\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #imombuxoriy #ilmyoli #buxoro #tarix"
+}

@@ -1,0 +1,103 @@
+{
+ "id": "ilm-yoli-02",
+ "story": "ilm-yoli",
+ "episode": 2,
+ "series": "Hikoya · Ilm yo‘li",
+ "title": [
+  "IMOM BUXORIY:",
+  "ILM YO‘LI"
+ ],
+ "theme": "desert",
+ "cover": {
+  "text": [
+   "18 YOSHDA",
+   "OY NURIDA",
+   "KITOB YOZDI"
+  ],
+  "icons": [
+   "🌙",
+   "✒️"
+  ],
+  "episode": "2-QISM"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "icons": [
+    "📖",
+    "⏪"
+   ],
+   "text": "O‘n olti yoshli Muhammad safardan onasi va akasi bilan birga qaytmadi",
+   "say": "Oldingi qismda: O‘n olti yoshli Muhammad safardan onasi va akasi bilan birga qaytmadi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "🕋",
+    "📚"
+   ],
+   "label": "Ilm uchun\nMakkada qoldi",
+   "say": "U ilm uchun Makkada qoldi. Onasi o‘g‘lini duo bilan qoldirib ketdi. Bu ona uchun ham katta sabr edi.",
+   "act": {
+    "type": "travel",
+    "icon": "🐪",
+    "from": "Buxoro",
+    "to": "Makka",
+    "pin2": "🕋"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌙",
+    "✒️"
+   ],
+   "text": "18 yoshida\nilk kitobini\nyoza boshladi",
+   "say": "O‘n sakkiz yoshida Madinada ilk kitoblarini yoza boshladi. Rivoyat qilinishicha, oydin kechalarda, oy nurida yozgan.",
+   "act": {
+    "type": "write",
+    "icon": "✒️"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "💡",
+    "😅"
+   ],
+   "text": "Bizda chiroq\no‘chsa — ish\nertaga qoladi",
+   "say": "[laughs softly] Bizda esa chiroq o‘chsa, ish darrov ertaga qoladi-ku.",
+   "act": {
+    "type": "think",
+    "icon": "💡"
+   }
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "🗺️",
+    "🐪"
+   ],
+   "label": "Shom, Misr, Basra,\nKufa, Bag‘dod",
+   "say": "Keyin Shom, Misr, Basra, Kufa, Bag‘dod… U ustoz izlab shaharma-shahar yurdi.",
+   "act": {
+    "type": "travel",
+    "icon": "🐪",
+    "from": "Madina",
+    "to": "Bag‘dod",
+    "pin2": "🏛️"
+   }
+  },
+  {
+   "type": "cliff",
+   "icons": [
+    "🏛️",
+    "🪤"
+   ],
+   "text": "Bag‘dodda unga\ntuzoq tayyorlab\nqo‘yishgan edi…",
+   "say": "Bag‘dod olimlari yosh mehmonning shuhratini eshitib, uni sinamoqchi bo‘ldi. Ular ayyorona tuzoq tayyorlashdi. U bu sinovdan o‘ta olarmidi?",
+   "stamp": "DAVOMI ERTAGA 20:00 DA"
+  }
+ ],
+ "caption": "2-qism. Muhammad ilm uchun Makkada qoldi, 18 yoshida esa oy nurida ilk kitoblarini yoza boshladi. 🌙✒️\n\nBag‘dodda esa uni tuzoq kutayotgan edi…\n\n👇 Sizningcha, qanday tuzoq? Izohda yozing.\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #imombuxoriy #ilmyoli #buxoro #tarix"
+}

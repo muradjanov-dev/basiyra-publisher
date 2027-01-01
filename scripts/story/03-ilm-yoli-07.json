@@ -1,0 +1,94 @@
+{
+ "id": "ilm-yoli-07",
+ "story": "ilm-yoli",
+ "episode": 7,
+ "series": "Hikoya · Ilm yo‘li",
+ "title": [
+  "IMOM BUXORIY:",
+  "ILM YO‘LI"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "SAROY",
+   "UNUTILDI,",
+   "ISM QOLDI"
+  ],
+  "icons": [
+   "📘",
+   "🌙"
+  ],
+  "episode": "7-QISM"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "icons": [
+    "📖",
+    "⏪"
+   ],
+   "text": "Ona shahridan quvilgan olim Xartang qishlog‘ida to‘xtadi",
+   "say": "Oldingi qismda: Ona shahridan quvilgan olim Xartang qishlog‘ida to‘xtadi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "🏘️",
+    "🤲"
+   ],
+   "label": "Xartangda\nqarindoshlari kutdi",
+   "say": "Xartangda uni qarindoshlari kutib oldi. Samarqand ham uni chaqirdi. Lekin u qattiq betob bo‘lib qoldi.",
+   "act": {
+    "type": "travel",
+    "icon": "🐪",
+    "from": "Buxoro",
+    "to": "Xartang"
+   }
+  },
+  {
+   "type": "number",
+   "icon": "🌙",
+   "value": 870,
+   "unit": "yil, hayit kechasi",
+   "label": "Imom Buxoriy Xartangda vafot etdi",
+   "say": "Sakkiz yuz yetmishinchi yil, Ramazon hayiti kechasi u qariyb oltmish yoshida olamdan o‘tdi va Xartangda dafn etildi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "📘",
+    "🌍"
+   ],
+   "text": "Kitobi bugun\nbutun dunyoda\no‘qiladi",
+   "say": "Bugun uning kitobi dunyoning turli burchaklarida o‘qiladi. Qabri yonida esa ulkan majmua qad rostlagan.",
+   "act": {
+    "type": "build",
+    "icon": "🕌"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "👑",
+    "🍂"
+   ],
+   "text": "Saroy unutildi.\nQuvilgan olimning\nnomi qoldi",
+   "say": "[warmly] O‘sha amirning saroyini bugun kim eslaydi? Quvilgan olimning nomi esa o‘n ikki asrdan beri yashab kelyapti.",
+   "act": {
+    "type": "fall",
+    "icon": "🍂"
+   }
+  },
+  {
+   "type": "cliff",
+   "icons": [
+    "📖",
+    "✨"
+   ],
+   "text": "Sizdan keyin\nnima qoladi?",
+   "stamp": "YANGI HIKOYA — ERTAGA 20:00",
+   "say": "Sizdan keyin qaysi ishingiz yashab qoladi? «Ilm yo‘li» shu yerda tugadi. Ertaga esa yangi hikoya boshlanadi."
+  }
+ ],
+ "caption": "7-qism, final. Imom Buxoriy 870-yil hayit kechasi Samarqand yaqinidagi Xartangda vafot etdi. Saroy unutildi, quvilgan olimning nomi esa 12 asrdan beri yashayapti. 📘🌙\n\n👇 Sizdan keyin qaysi ishingiz yashab qoladi? Izohda yozing.\n🔔 Yangi hikoya ertaga soat 20:00 da.\n\n#hikoya #imombuxoriy #ilmyoli #buxoro #tarix"
+}

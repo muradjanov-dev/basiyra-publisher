@@ -1,0 +1,92 @@
+{
+ "id": "ilm-yoli-05",
+ "story": "ilm-yoli",
+ "episode": 5,
+ "series": "Hikoya · Ilm yo‘li",
+ "title": [
+  "IMOM BUXORIY:",
+  "ILM YO‘LI"
+ ],
+ "theme": "sea",
+ "cover": {
+  "text": [
+   "MING TILLANI",
+   "DENGIZGA",
+   "OTDI"
+  ],
+  "icons": [
+   "🌊",
+   "💰"
+  ],
+  "episode": "5-QISM"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "icons": [
+    "📖",
+    "⏪"
+   ],
+   "text": "Dengiz safarida bir yo‘lovchi Muhammadning ming dinoriga ko‘z tikdi",
+   "say": "Oldingi qismda: Dengiz safarida bir yo‘lovchi Muhammadning ming dinoriga ko‘z tikdi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "🧔",
+    "🤝"
+   ],
+   "label": "Yo‘lovchi\ndo‘st bo‘lib oldi",
+   "say": "Rivoyatga ko‘ra, o‘sha yo‘lovchi avval unga mehribon do‘st bo‘lib oldi. Muhammad unga pulini aytib qo‘ydi.",
+   "act": {
+    "type": "merge",
+    "icon": "🤝",
+    "n": 2
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "😱"
+   ],
+   "text": "«Hamyonim\no‘g‘irlandi!»",
+   "say": "Bir tongda u yo‘lovchi baqirib qoldi: «Ming dinorim o‘g‘irlandi!» Kemada hammani tintuv qila boshlashdi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🌊",
+    "💰"
+   ],
+   "text": "Hamyon jimgina\ndengizga\nketdi",
+   "say": "Muhammad esa hamyonini jimgina dengizga tashladi. Tintuvda undan hech narsa topilmadi.",
+   "act": {
+    "type": "fall",
+    "icon": "💰"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🤍"
+   ],
+   "text": "Pul topiladi.\nIshonch esa\nqaytmaydi",
+   "say": "[warmly] Keyin u o‘sha odamga aytdi: «Butun umrim ishonchli nom qozonish bilan o‘tdi. Uni ming dinorga almashmayman.»",
+   "act": {
+    "type": "think",
+    "icon": "🧠"
+   }
+  },
+  {
+   "type": "cliff",
+   "icons": [
+    "🏙️",
+    "👑"
+   ],
+   "text": "U Buxoroga qaytdi.\nAmir esa bitta\ntalab qo‘ydi…",
+   "say": "Yillar o‘tib, u ona shahri Buxoroga qaytdi. Xalq uni quchoq ochib kutib oldi. Lekin amir unga bitta talab yubordi…",
+   "stamp": "DAVOMI ERTAGA 20:00 DA"
+  }
+ ],
+ "caption": "5-qism. Rivoyatga ko‘ra, Imom Buxoriy ming dinorini dengizga tashlagan — o‘g‘ri degan nom olmaslik uchun. 🌊💰\n\nPul topiladi, ishonch esa qaytmaydi.\n\n👇 Siz nimani hech narsaga almashmaysiz? Izohda yozing.\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #imombuxoriy #ilmyoli #buxoro #tarix"
+}

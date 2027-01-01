@@ -1,0 +1,103 @@
+{
+ "id": "ilm-yoli-04",
+ "story": "ilm-yoli",
+ "episode": 4,
+ "series": "Hikoya · Ilm yo‘li",
+ "title": [
+  "IMOM BUXORIY:",
+  "ILM YO‘LI"
+ ],
+ "theme": "parchment",
+ "cover": {
+  "text": [
+   "600 MINGDAN",
+   "ATIGI",
+   "7 MINGI QOLDI"
+  ],
+  "icons": [
+   "📜",
+   "📘"
+  ],
+  "episode": "4-QISM"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "icons": [
+    "📖",
+    "⏪"
+   ],
+   "text": "Bag‘dod sinovidan o‘tgan Muhammadning asosiy ishi hali oldinda edi",
+   "say": "Oldingi qismda: Bag‘dod sinovidan o‘tgan Muhammadning asosiy ishi hali oldinda edi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "⏳",
+    "📜"
+   ],
+   "label": "16 yil,\n600 ming rivoyat",
+   "say": "O‘n olti yil. U «Sahih» kitobini shuncha vaqt tuzgan — olti yuz ming rivoyat ichidan eng ishonchlilarini saralab.",
+   "act": {
+    "type": "count",
+    "icon": "📜",
+    "n": 16,
+    "text": "16 yil"
+   }
+  },
+  {
+   "type": "compare",
+   "a": {
+    "label": "To‘plangan",
+    "value": 600000,
+    "text": "600 ming",
+    "icon": "📜"
+   },
+   "b": {
+    "label": "Kitobga kirgan",
+    "value": 7000,
+    "text": "7 mingdan ortiq",
+    "icon": "📘"
+   },
+   "badge": "ELAK",
+   "say": "Kitobga takrorlari bilan yetti mingdan sal ko‘proq hadis kirdi. Qolgani elakdan o‘tmadi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "💧",
+    "🤲"
+   ],
+   "text": "Har hadisdan\noldin — g‘usl\nva ikki rakat",
+   "say": "Rivoyatga ko‘ra, har bir hadisni yozishdan oldin u g‘usl qilib, ikki rakat namoz o‘qigan.",
+   "act": {
+    "type": "write",
+    "icon": "✒️"
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "📱",
+    "😅"
+   ],
+   "text": "Biz-chi?\nTekshirmay\nulashamiz",
+   "say": "[laughs softly] Biz esa bir xabarni o‘qib ulgurmay, o‘nta guruhga tarqatamiz. U esa o‘n olti yil tekshirdi.",
+   "act": {
+    "type": "think",
+    "icon": "🧠"
+   }
+  },
+  {
+   "type": "cliff",
+   "icons": [
+    "⛵",
+    "💰"
+   ],
+   "text": "Kemada uning\nming dinoriga\nko‘z tikishdi…",
+   "say": "Bir kuni u dengiz safarida edi, yonida ming dinor bor edi. Kemadagi bir yo‘lovchi esa shu pulga ko‘z tikkan edi…",
+   "stamp": "DAVOMI ERTAGA 20:00 DA"
+  }
+ ],
+ "caption": "4-qism. Imom Buxoriy «Sahih»ni 16 yil tuzgan: 600 ming rivoyatdan takrorlari bilan 7 mingdan sal ko‘prog‘i kitobga kirgan. 📜➡️📘\n\nKemada esa uning ming dinoriga ko‘z tikishdi…\n\n👇 Siz xabarni ulashishdan oldin tekshirasizmi? Izohda yozing.\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #imombuxoriy #ilmyoli #buxoro #tarix"
+}

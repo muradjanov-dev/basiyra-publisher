@@ -1,0 +1,93 @@
+{
+ "id": "ilm-yoli-03",
+ "story": "ilm-yoli",
+ "episode": 3,
+ "series": "Hikoya · Ilm yo‘li",
+ "title": [
+  "IMOM BUXORIY:",
+  "ILM YO‘LI"
+ ],
+ "theme": "night",
+ "cover": {
+  "text": [
+   "10 OLIM,",
+   "100 TA TUZOQ",
+   "BITTA YIGIT"
+  ],
+  "icons": [
+   "👥",
+   "📜"
+  ],
+  "episode": "3-QISM"
+ },
+ "scenes": [
+  {
+   "type": "recap",
+   "icons": [
+    "📖",
+    "⏪"
+   ],
+   "text": "Bag‘dod olimlari yosh Muhammadni sinash uchun tuzoq tayyorlashdi",
+   "say": "Oldingi qismda: Bag‘dod olimlari yosh Muhammadni sinash uchun tuzoq tayyorlashdi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "👥",
+    "🔀"
+   ],
+   "label": "10 kishi × 10 hadis\nzanjirlar aralash",
+   "say": "Rivoyatga ko‘ra, o‘n kishi har biri o‘ntadan hadis o‘qidi. Har birining roviylar zanjiri ataylab aralashtirilgan edi.",
+   "act": {
+    "type": "split",
+    "icon": "📜",
+    "n": 10
+   }
+  },
+  {
+   "type": "big",
+   "icons": [
+    "🤔"
+   ],
+   "text": "«Bu hadisni\nbilmayman»",
+   "say": "Har safar u xotirjam javob berdi: «Bu hadisni bilmayman.» Odamlar bir-biriga qaradi: shu ham olimmi?",
+   "act": {
+    "type": "think",
+    "icon": "🧠"
+   }
+  },
+  {
+   "type": "number",
+   "icon": "📜",
+   "value": 100,
+   "unit": "hadis",
+   "label": "Hammasini to‘g‘ri zanjiri bilan qaytardi",
+   "say": "Keyin u har biriga o‘girilib, yuzta hadisning hammasini to‘g‘ri zanjiri bilan qaytarib berdi."
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "🔗",
+    "✅"
+   ],
+   "label": "Shoshmadi —\navval tingladi",
+   "say": "[amazed] Chalkash zanjirlar o‘z joyiga tushdi. Uning siri oddiy edi: shoshmadi, oxirigacha tingladi.",
+   "act": {
+    "type": "merge",
+    "icon": "📜",
+    "n": 10
+   }
+  },
+  {
+   "type": "cliff",
+   "icons": [
+    "📚",
+    "⏳"
+   ],
+   "text": "Lekin asosiy ishi\nhali oldinda edi.\nQancha yil?",
+   "say": "Lekin asosiy ishi hali oldinda edi: yillar davom etadigan ulkan ish. Qancha yil, deb o‘ylaysiz?",
+   "stamp": "DAVOMI ERTAGA 20:00 DA"
+  }
+ ],
+ "caption": "3-qism. Bag‘dod sinovi: 10 olim 100 ta hadisning zanjirini ataylab aralashtirdi. Imom Buxoriy hammasini o‘z joyiga qaytardi. 🔗\n\nSiri — shoshmaslik va oxirigacha tinglash.\n\n👇 Asosiy ishi necha yil davom etgan deb o‘ylaysiz? Izohda yozing.\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #imombuxoriy #ilmyoli #buxoro #tarix"
+}

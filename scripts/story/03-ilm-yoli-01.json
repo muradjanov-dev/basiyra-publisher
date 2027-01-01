@@ -1,0 +1,84 @@
+{
+ "id": "ilm-yoli-01",
+ "story": "ilm-yoli",
+ "episode": 1,
+ "series": "Hikoya · Ilm yo‘li",
+ "title": [
+  "IMOM BUXORIY:",
+  "ILM YO‘LI"
+ ],
+ "theme": "day",
+ "cover": {
+  "text": [
+   "OTASIZ O‘SGAN",
+   "BUXOROLIK BOLA",
+   "NEGA QAYTMADI?"
+  ],
+  "icons": [
+   "👶",
+   "🏙️"
+  ],
+  "episode": "1-QISM"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "icons": [
+    "👶",
+    "🏙️"
+   ],
+   "say": "Buxoroda bir chaqaloq tug‘iladi va otasidan juda erta ayriladi. O‘n ikki asr o‘tib ham uning ismini millionlab odam tilga oladi.",
+   "act": {
+    "type": "count",
+    "icon": "⏳",
+    "n": 12,
+    "text": "12 asr"
+   }
+  },
+  {
+   "type": "number",
+   "icon": "📅",
+   "value": 810,
+   "unit": "yil, Buxoro",
+   "label": "Muhammad ibn Ismoil tug‘iladi",
+   "say": "Sakkiz yuz o‘ninchi yil. Bolaning ismi Muhammad. Otasi Ismoil olim edi, lekin erta vafot etdi."
+  },
+  {
+   "type": "big",
+   "icons": [
+    "👩",
+    "🤲"
+   ],
+   "text": "Onaning sabri\nbolani\no‘stirdi",
+   "say": "[warmly] Bolani yolg‘iz onasi sabr bilan o‘stirdi. Ehtimol, sizni ham kimdir xuddi shunday, tunlari uxlamay katta qilgandir.",
+   "act": {
+    "type": "grow",
+    "icon": "🌱"
+   }
+  },
+  {
+   "type": "icons",
+   "icons": [
+    "📜",
+    "🧒"
+   ],
+   "label": "10 yoshida\nhadis yodlay boshladi",
+   "say": "O‘n yoshida u hadis yodlay boshladi. Tengdoshlari yong‘oq o‘ynaganda, u ustoz oldiga shoshardi.",
+   "act": {
+    "type": "write",
+    "icon": "✒️"
+   }
+  },
+  {
+   "type": "cliff",
+   "icons": [
+    "🐪",
+    "❓"
+   ],
+   "text": "16 yoshida uzoq\nsafarga chiqdi…\nlekin qaytmadi",
+   "say": "O‘n olti yoshida u onasi va akasi bilan uzoq safarga chiqdi. Onasi va akasi uyga qaytdi. U esa qaytmadi. Nega?",
+   "stamp": "DAVOMI ERTAGA 20:00 DA"
+  }
+ ],
+ "caption": "1-qism. Imom Buxoriy kim edi? 810-yil, Buxoro. Otasiz o‘sgan bola 10 yoshida hadis yodlay boshlaydi. 📜\n\n16 yoshida onasi bilan uzoq safarga chiqdi — va uyga qaytmadi…\n\n👇 Sizningcha, nega qaytmadi? Izohda yozing.\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #imombuxoriy #ilmyoli #buxoro #tarix"
+}
