@@ -1,15 +1,15 @@
 # Natijalar (avtomatik)
-Yangilangan: 2027-01-01T04:37 UTC
+Yangilangan: 2027-01-02T04:37 UTC
 
 ## Seriyalar reytingi (o'rtacha ball: ko'rish + 25×ulashish + 15×saqlash + 8×izoh + 3×layk)
 - Bolaga tushuntirgandek: 369.5 (postlar 2, ko'rish 277, ulashish 15, saqlash 0)
-- Bizning olimlar: 255.8 (postlar 14, ko'rish 1482, ulashish 64, saqlash 1)
 - Hikoya · Yo‘qolgan rasadxona: 253.1 (postlar 7, ko'rish 586, ulashish 38, saqlash 0)
 - Tafakkur: 248.8 (postlar 10, ko'rish 738, ulashish 56, saqlash 2)
+- Bizning olimlar: 248.4 (postlar 15, ko'rish 1617, ulashish 64, saqlash 2)
 - Hikmat durdonalari: 240.0 (postlar 8, ko'rish 570, ulashish 43, saqlash 1)
 - ?: 175.0 (postlar 1, ko'rish 27, ulashish 4, saqlash 0)
 - Koinot sirlari: 171.0 (postlar 1, ko'rish 9, ulashish 6, saqlash 0)
-- Hikoya · Rumiy va Shams: 58.3 (postlar 3, ko'rish 196, ulashish 0, saqlash 0)
+- Hikoya · Rumiy va Shams: 83.2 (postlar 4, ko'rish 350, ulashish 1, saqlash 0)
 
 ## Eng yaxshi postlar
 - MIYANGIZ SIZNI ALDAYAPTI [Tafakkur] — ko'rish 158, ulashish 19, saqlash 0, izoh 12, o'rtacha tomosha 8317 ms
