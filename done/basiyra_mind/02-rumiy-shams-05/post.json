@@ -1,0 +1,18 @@
+{
+  "caption": "5-qism. Rumiy Damashqda Shamsni topmadi — lekin uni o‘z ichida topdi. Minglab g‘azallarini Shams nomi bilan atadi, keyin \"Masnaviy\"ni yozdi. 🪞☀️\n\nEng hayratlisi esa — u o‘z o‘limini qanday atagani...\n\n👇 Taxmin qiling: nima deb atagan?\n🔔 Davomi ertaga soat 20:00 da.\n\n#hikoya #rumiy #shamstabriziy #tasavvuf #hikmat #maʼnaviyat\n\n🎵 Musiqa: Tanner Helland (CC BY 4.0)",
+  "share_to_feed": true,
+  "source": "02-rumiy-shams-05.json",
+  "sound": {
+    "music": "epic",
+    "sfx": "rich",
+    "events": 15,
+    "track": "Nevermore",
+    "credit": "Musiqa: Tanner Helland (CC BY 4.0)"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "gender": "female",
+    "voice": "dQR1p9Ft6NUixxE7xn1l"
+  },
+  "look": "silent"
+}
